@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.45 — 2026-11-29
+- Fixed: when Kiki hands your request to a team member, it now writes down the context from your conversation that the job needs, instead of assuming the member can see that conversation.
+- Fixed: task titles, step names and outside agent cards no longer show English when Kiki speaks Chinese to you.
+- Improved: a member's report, plan card and "stuck" card are now written for you by the same model that did the work, so they read more naturally and cost less.
+
 ## 0.8.44 — 2026-11-28
 - Fixed: when a member helps another member who is waiting on them, the rest of the work now goes straight back to the waiting member instead of starting extra side tasks, so one request no longer fans out into a pile of cards.
 
