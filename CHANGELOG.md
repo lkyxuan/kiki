@@ -6,6 +6,12 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.46 — 2026-11-29
+- Added: when Kiki hands a job to a team member, it now also brings along a few relevant notes from earlier work: results of past jobs and your standing preferences. A small model picks them (Settings › Models › Memory recall), and Kiki still hands off the job if picking fails.
+- Improved: on the overview, each task's second line now says in one sentence where it stands (waiting on you, in progress, failed, or done, with the step and who has it) instead of a row of red and green dots; click it to open that conversation.
+- Added: a "Model" section at the bottom of each member's right-hand panel lets you pick the member's harness (Kiki, Claude Code, Codex…) and model, so conversations Kiki hands to that member run on what you chose.
+- Changed: Settings › Models now has a single "Kiki" row with a harness and a model; subscription and API models are labeled separately, and members without their own choice follow Kiki.
+
 ## 0.8.45 — 2026-11-29
 - Fixed: when Kiki hands your request to a team member, it now writes down the context from your conversation that the job needs, instead of assuming the member can see that conversation.
 - Fixed: task titles, step names and outside agent cards no longer show English when Kiki speaks Chinese to you.
