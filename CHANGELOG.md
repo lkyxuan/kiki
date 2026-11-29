@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.50 — 2026-11-29
+- Added: Japanese interface. Pick Japanese in Settings › General › Language, or let Kiki follow your Mac's system language. Buttons, titles and labels are in Japanese now; longer text still shows in English for the moment.
+- Improved: For members running on Claude Code, hand-in details, plans and the questions they ask you are now written from a copy of that member's own Claude Code session, which reuses its cache, instead of a cheaper model rewording them. `npm run fork-report` shows what these rewrites cost and how often they hit the cache.
+
 ## 0.8.49 — 2026-11-29
 - Fixed: In dark mode, switches in Settings that are turned off now show their track, so they no longer look like a lone white dot.
 
