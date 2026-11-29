@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.48 — 2026-11-29
+- Added: when Kiki hands off a job, it can now name up to 3 earlier sessions whose results the job needs, and their latest conclusions always go along with the job.
+
 ## 0.8.47 — 2026-11-29
 - Improved: In the trace timeline, finished tickets now show a small end marker on their own card instead of all lines running into one shared end box.
 - Fixed: when a member stops to ask you something, the question, the buttons and the line under each button are now written in your language, and the notice waits until that version is ready instead of arriving in English first.
