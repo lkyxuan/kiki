@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.49 — 2026-11-29
+- Fixed: In dark mode, switches in Settings that are turned off now show their track, so they no longer look like a lone white dot.
+
 ## 0.8.48 — 2026-11-29
 - Added: when Kiki hands off a job, it can now name up to 3 earlier sessions whose results the job needs, and their latest conclusions always go along with the job.
 
