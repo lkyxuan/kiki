@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.52 — 2026-11-29
+- Removed: the Codex section of the "connect cloud" card. Codex cloud tasks cannot report to Kiki for now: in a real Codex cloud environment the hooks never run.
+
 ## 0.8.51 — 2026-11-29
 - Added: Codex cloud tasks can now report to Kiki. The "connect cloud" card has a Codex section with the setup line, the secret to add and an optional startup note.
 
