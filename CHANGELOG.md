@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.54 — 2026-11-30
+- Improved: when a job passes through several members, the home page now shows one card for the whole job instead of one per member, with the people it went through listed underneath.
+
 ## 0.8.53 — 2026-11-30
 - Changed: steps that can't be undone (like formatting a disk or running as administrator) now show you a confirmation card that says in plain words what will be lost. Tap "Allow this once" and the member does it itself; there is no "always allow" for these.
 - Fixed: after you answered a member that had taken over someone else's job, internal English text no longer shows up in the conversation.
