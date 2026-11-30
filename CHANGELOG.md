@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.56 — 2026-11-30
+- Changed: Kiki's short updates in the main chat and messages on a member's page are now written straight from the conversation that did the work, or translated directly, instead of being rewritten by a separate model.
+
 ## 0.8.55 — 2026-11-30
 - Improved: documents a team member hands in are now written in your language at hand-in time, so they open right away instead of showing "rewriting in your language".
 
