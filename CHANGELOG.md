@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.72 — 2026-12-01
+- Changed: when Kiki splits your request into parts that run at the same time, it now always adds a final step where one member combines the results into a single answer for you.
+
 ## 0.8.71 — 2026-12-01
 - Improved: when work is split into parallel parts and one part fails, the person combining the results still gets the parts that worked, along with which one failed and why, instead of the whole job failing.
 
