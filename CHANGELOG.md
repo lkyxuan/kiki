@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.63 — 2026-12-01
+- Fixed: when a member asks for a follow-up from someone who already finished an earlier part (like fixing a cover they made), the follow-up now goes straight to that member instead of bouncing to HR in a loop.
+
 ## 0.8.62 — 2026-12-01
 - Improved: when you use Kiki from another computer, pictures a member hands in now show up much faster: the chat shows a small preview first and loads the full picture only when you open it.
 
