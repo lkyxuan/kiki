@@ -6,6 +6,14 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.58 — 2026-11-30
+- Added: Things a member hands in now open in one viewer beside the conversation, like Claude's artifacts: documents, images, videos, web pages and PDFs show right there, while PowerPoint, Keynote and Word files open in the app on your Mac.
+- Added: The viewer lets you flip through everything in that hand-in, download a copy, and refreshes on its own when the member edits the file.
+- Added: Click anywhere on an image, or select a passage in a document, to leave a comment that goes straight into the conversation, so the member knows exactly what you mean.
+- Added: Images a member hands in show as thumbnails in the conversation.
+- Fixed: A hand-in no longer lists the same files twice.
+- Fixed: When another company's AI sends a hand-in back for fixes, the member's page now says so in one plain line instead of showing the raw English review.
+
 ## 0.8.57 — 2026-11-30
 - Changed: Everything Kiki shows you is now either a direct translation (short titles) or written alongside the original conversation; the separate "retell" rewrite step is gone, so English source text never shows up and stop notices, summaries and member notes stay consistent.
 
