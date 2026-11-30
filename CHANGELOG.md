@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.64 — 2026-12-01
+- Fixed: members running on Claude Code can now click buttons a page hides from them (like Xiaohongshu's Publish button) by the words on them or by their spot on a screenshot; publishing still asks you first.
+
 ## 0.8.63 — 2026-12-01
 - Fixed: when a member asks for a follow-up from someone who already finished an earlier part (like fixing a cover they made), the follow-up now goes straight to that member instead of bouncing to HR in a loop.
 
