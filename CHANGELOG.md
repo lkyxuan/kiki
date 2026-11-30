@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.61 — 2026-11-30
+- Improved: Members running on OpenCode or Kilo now write what you see (hand-ins, plan cards, questions) by forking their own conversation, instead of a line-by-line translation.
+
 ## 0.8.60 — 2026-11-30
 - Changed: writing members' results in your language no longer stops when the daily background budget runs out, and Kiki skips the expensive rewrite when the conversation has gone cold, translating instead.
 
