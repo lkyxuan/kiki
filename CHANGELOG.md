@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.66 — 2026-12-01
+- Removed: the unused "Thread grouping" background job is gone from Settings › Models and background jobs.
+
 ## 0.8.65 — 2026-12-01
 - Fixed: Kiki's two-line summary on her page no longer disappears when a member's work takes more than five minutes to come back.
 
