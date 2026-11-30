@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.70 — 2026-12-01
+- Improved: summaries written for you now come from the member's own conversation even when the work has been idle for a while, instead of falling back to a plain translation.
+
 ## 0.8.69 — 2026-12-01
 - Changed: documents members hand in are put into your language right when they are handed in, so opening one never waits on a model; documents without a version in your language say so instead of showing the original.
 
