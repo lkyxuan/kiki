@@ -6,6 +6,14 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.59 — 2026-11-30
+- Fixed: short labels that are just a name or a command no longer stay as "…" forever, and they no longer hold up other labels waiting to be translated.
+- Fixed: the one-line summary under each conversation, on the overview and on the wall now shows in your language instead of the member's English question.
+- Fixed: notices for background tasks that finished, failed or need something no longer paste the member's English title and result.
+- Fixed: a member's reply that finished while you were offline now shows after reconnecting, instead of staying on "putting this into plain words".
+- Fixed: documents full of names and commands no longer stay on "putting this into your language" forever; after a few tries Kiki says it couldn't and stops spending.
+- Fixed: approval prompts from coding engines now show in your language, keeping the Allow and Deny buttons as they are.
+
 ## 0.8.58 — 2026-11-30
 - Added: Things a member hands in now open in one viewer beside the conversation, like Claude's artifacts: documents, images, videos, web pages and PDFs show right there, while PowerPoint, Keynote and Word files open in the app on your Mac.
 - Added: The viewer lets you flip through everything in that hand-in, download a copy, and refreshes on its own when the member edits the file.
