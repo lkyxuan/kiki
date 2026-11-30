@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.55 — 2026-11-30
+- Improved: documents a team member hands in are now written in your language at hand-in time, so they open right away instead of showing "rewriting in your language".
+
 ## 0.8.54 — 2026-11-30
 - Improved: when a job passes through several members, the home page now shows one card for the whole job instead of one per member, with the people it went through listed underneath.
 
