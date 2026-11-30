@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.60 — 2026-11-30
+- Changed: writing members' results in your language no longer stops when the daily background budget runs out, and Kiki skips the expensive rewrite when the conversation has gone cold, translating instead.
+
 ## 0.8.59 — 2026-11-30
 - Fixed: short labels that are just a name or a command no longer stay as "…" forever, and they no longer hold up other labels waiting to be translated.
 - Fixed: the one-line summary under each conversation, on the overview and on the wall now shows in your language instead of the member's English question.
