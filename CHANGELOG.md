@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.81 — 2026-12-01
+- Fixed: titles, checklist steps and other short lines already written in your language are found again after you switch the app language and switch back, instead of showing "(not translated)".
+
 ## 0.8.80 — 2026-12-01
 - Changed: when a member asks you to pick between options, it now carries on with its recommended option instead of stopping to wait. If you later pick something else, it changes course (or follows up after it's done). It still stops and waits for things only you have, like a verification code or a login, and for steps that can't be undone.
 
