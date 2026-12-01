@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.86 — 2026-12-01
+- Fixed: when you tap a button on a question a member asked, the member now also gets its own wording of that option, so it no longer has to guess which one you picked from the translated label.
+
 ## 0.8.85 — 2026-12-01
 - Fixed: when several members work on parts of one job and you add a message in a part that already finished, the final summary now waits for that follow-up and uses its result instead of the older one.
 
