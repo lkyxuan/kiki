@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.84 — 2026-12-01
+- Fixed: when you tell a member a finished job was not theirs and it gets handed to someone else, the weekly routing review now records the original job as misrouted instead of your complaint.
+
 ## 0.8.83 — 2026-12-01
 - Fixed: a member that doesn't know who should take the rest of a job now describes the kind of member needed and lets Kiki find one, instead of trying to look up the team with a tool it doesn't have.
 
