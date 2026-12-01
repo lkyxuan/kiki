@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.82 — 2026-12-01
+- Security: members running on the built-in engine are now blocked from directly editing the saved text that Kiki shows on their cards; they can still read it.
+
 ## 0.8.81 — 2026-12-01
 - Fixed: titles, checklist steps and other short lines already written in your language are found again after you switch the app language and switch back, instead of showing "(not translated)".
 
