@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.73 — 2026-12-01
+- Changed: Text written for you about a member's work (hand-ins, results sent into their chat, documents they hand in, and Kiki's "details") is now stored in a folder next to that conversation, together with a record of each side question asked to write it. It survives restarts, and opening a page only reads it. Text written before this update is not carried over and shows the "no version in your language" line.
+
 ## 0.8.72 — 2026-12-01
 - Changed: when Kiki splits your request into parts that run at the same time, it now always adds a final step where one member combines the results into a single answer for you.
 
