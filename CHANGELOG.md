@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.79 — 2026-12-01
+- Fixed: tasks done by team members running on Claude Code now record their token use, and what they cost when Claude Code is billed through an API key, instead of always showing no spend. With a Claude subscription login the figure is only an estimate, so it is kept apart and not counted as money spent.
+
 ## 0.8.78 — 2026-12-01
 - Fixed: when a job had been passed between members so many times that the leftover work could no longer be handed on, it used to be marked as finished with the leftover silently dropped. It now stops and asks you what to do.
 
