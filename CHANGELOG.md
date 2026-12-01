@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.78 — 2026-12-01
+- Fixed: when a job had been passed between members so many times that the leftover work could no longer be handed on, it used to be marked as finished with the leftover silently dropped. It now stops and asks you what to do.
+
 ## 0.8.77 — 2026-12-01
 - Fixed: a finished task you reopen by typing in its conversation now comes back to your queue for review when the new round is done, instead of disappearing.
 
