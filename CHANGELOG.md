@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.89 — 2026-12-01
+- Added: "Kiki in motion", an optional download under Settings › General › On-demand installs. Once installed, Kiki on the desk pet, the sidebar card and the full-page view breathes, blinks, smiles at you and does her signature move for each outfit.
+
 ## 0.8.88 — 2026-12-01
 - Improved: Members running on Codex now write what you see (hand-ins, plan cards, questions) by forking their own conversation, instead of a line-by-line translation.
 
