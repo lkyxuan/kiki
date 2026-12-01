@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.77 — 2026-12-01
+- Fixed: a finished task you reopen by typing in its conversation now comes back to your queue for review when the new round is done, instead of disappearing.
+
 ## 0.8.76 — 2026-12-01
 - Changed: Kiki no longer pauses work or switches to cheaper models because of spending. The daily background budget and the per-task spending cap are gone; every call is still recorded, so you can see what was spent on the Usage page.
 
