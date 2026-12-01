@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.87 — 2026-12-01
+- Changed: on the Kiki page, clicking any card, teammate or Kiki's words now takes you straight to that conversation in the full view, where you handle everything; the page itself no longer has buttons or chat.
+
 ## 0.8.86 — 2026-12-01
 - Fixed: when you tap a button on a question a member asked, the member now also gets its own wording of that option, so it no longer has to guess which one you picked from the translated label.
 
