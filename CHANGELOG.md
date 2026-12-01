@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.80 — 2026-12-01
+- Changed: when a member asks you to pick between options, it now carries on with its recommended option instead of stopping to wait. If you later pick something else, it changes course (or follows up after it's done). It still stops and waits for things only you have, like a verification code or a login, and for steps that can't be undone.
+
 ## 0.8.79 — 2026-12-01
 - Fixed: tasks done by team members running on Claude Code now record their token use, and what they cost when Claude Code is billed through an API key, instead of always showing no spend. With a Claude subscription login the figure is only an estimate, so it is kept apart and not counted as money spent.
 
