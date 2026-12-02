@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.94 — 2026-12-02
+- Fixed: a document a member edits after handing in now gets its copy in your language updated when the member finishes that turn, instead of showing "no version in your language yet". For members on Kiki's built-in engine this also covers documents written before any hand-in.
+
 ## 0.8.93 — 2026-12-02
 - Added: ask Kiki, or any member mid-conversation, about work that was already done and it now looks the answer up in the record of past jobs and their results (by time, member, piece of work or keyword) instead of guessing which job you mean or starting the job over.
 
