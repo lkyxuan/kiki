@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.3 — 2026-12-02
+- Added: "Background depth": the scene behind Kiki on her full page splits into layers that shift gently as you move the mouse. Install it in Settings › Appearance.
+- Changed: "Kiki in motion" and "Background depth" now live in Settings › Appearance instead of General › On-demand installs.
+
 ## 0.9.2 — 2026-12-02
 - Added: a spend allowance for each agent (Settings › Auto-approve › Agent permissions). Set how many US dollars an agent may spend within one job; when it gets there, Kiki checks whether the job is still making progress before that agent gets more work on it. Leave it empty for no limit, or give one agent its own amount in that agent's settings.
 
