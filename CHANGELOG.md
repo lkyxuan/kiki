@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.6 — 2026-12-03
+- Added: the confirm card before Kiki starts a task now has a "Permission for this task" choice. It defaults to each agent's own level and can only be set lower; anything the agents hand off inside that task stays at or below it.
+- Security: work an agent hands off to another agent can never run with more permission than the agent that handed it off.
+- Changed: jobs started by a webhook now run at the receiving agent's own permission level, like any other job. What the webhook carries in is still treated as data only, and payment limits still apply.
+
 ## 0.9.5 — 2026-12-03
 - Changed: cards from Claude Code, Codex and other outside agents now only have "View" and "×". × puts the card away in a drawer; closing it in the drawer stops following that session until it does something new. Approving, replying and stopping happen in the agent's own app.
 - Changed: subscription quota for Claude Code and Codex now shows next to the model name, turning amber when nearly used up and red when used up, instead of a message in Kiki's chat.
