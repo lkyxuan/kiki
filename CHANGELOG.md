@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.93 — 2026-12-02
+- Added: ask Kiki, or any member mid-conversation, about work that was already done and it now looks the answer up in the record of past jobs and their results (by time, member, piece of work or keyword) instead of guessing which job you mean or starting the job over.
+
 ## 0.8.92 — 2026-12-02
 - Changed: members can now use the same browser at the same time, each working in the tabs it opened, instead of waiting in a queue for the whole browser.
 - Removed: the posting limits (the same text could not be posted again within 24 hours, and at most 10 posts per platform per day). Posts still wait for your approval when your "send" setting says to ask.
