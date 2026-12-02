@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.7 — 2026-12-03
+- Improved: for each message, Kiki now chooses from the few members who fit it, and leaves out members who only work on other projects.
+- Improved: incoming messages and outside agent sessions are matched to members the same way: a short list of likely members first, then a pick from that list.
+
 ## 0.9.6 — 2026-12-03
 - Added: the confirm card before Kiki starts a task now has a "Permission for this task" choice. It defaults to each agent's own level and can only be set lower; anything the agents hand off inside that task stays at or below it.
 - Security: work an agent hands off to another agent can never run with more permission than the agent that handed it off.
