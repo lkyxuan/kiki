@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.8 — 2026-12-03
+- Changed: on the Kiki page, all cards now live on the review desk in the middle. Cards that need you are always laid out in full; running work that doesn't need you folds into one line below them (teammate avatars and "N running") and opens when you click it. Each card shows the buttons and choices it was sent with, so you can answer or approve right there; cards from outside agents such as Claude Code get Done and Open. Clicking a card selects it, and the message box below then talks to that card's conversation (Esc to go back to Kiki); each card has an Open button to jump to the conversation. Cards drop their panels and show as white text right on the scene, like dialogue subtitles. The teammate's picture fills the whole right column and follows the card under your pointer.
+
 ## 0.9.7 — 2026-12-03
 - Improved: for each message, Kiki now chooses from the few members who fit it, and leaves out members who only work on other projects.
 - Improved: incoming messages and outside agent sessions are matched to members the same way: a short list of likely members first, then a pick from that list.
