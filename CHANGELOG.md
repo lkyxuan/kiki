@@ -6,6 +6,12 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.5 — 2026-12-03
+- Changed: cards from Claude Code, Codex and other outside agents now only have "View" and "×". × puts the card away in a drawer; closing it in the drawer stops following that session until it does something new. Approving, replying and stopping happen in the agent's own app.
+- Changed: subscription quota for Claude Code and Codex now shows next to the model name, turning amber when nearly used up and red when used up, instead of a message in Kiki's chat.
+- Changed: this computer's disk and memory now show in Health on the Space page and change color when something is off. You only get a card when the disk is too full to work.
+- Changed: the fast-model question and background-job problem cards now wait in your queue and are answered right on the card, instead of appearing in Kiki's chat.
+
 ## 0.9.4 — 2026-12-02
 - Changed: each agent's permission is now one of four levels (ask every step, don't ask for file edits, let it decide, allow all) plus a separate "outward-facing" switch. Agents running on Claude Code, Codex and the like now open at that same level, and your earlier choice carries over.
 - Security: when Kiki starts Claude Code with its own tools on, every step goes through Kiki's checks first, so deletes, sending and system changes are still stopped or asked about even in Claude Code's full-auto mode.
