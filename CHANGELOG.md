@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.2 — 2026-12-02
+- Added: a spend allowance for each agent (Settings › Auto-approve › Agent permissions). Set how many US dollars an agent may spend within one job; when it gets there, Kiki checks whether the job is still making progress before that agent gets more work on it. Leave it empty for no limit, or give one agent its own amount in that agent's settings.
+
 ## 0.9.1 — 2026-12-02
 - Added: members that run on a subscription login (Claude Code, Codex, ChatGPT, Claude or Copilot plans) now show a cost on the usage page, the Space spend card, and each task in Trace. It is converted from their token usage at the same model's API list price and labelled "estimate" (included in your subscription), so you can compare members and tasks.
 - Changed: spend totals now count only money actually paid. Subscription estimates are shown next to them, never added in.
