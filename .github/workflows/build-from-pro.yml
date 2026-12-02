@@ -64,7 +64,7 @@ jobs:
         run: npm ci
       - if: steps.ver.outputs.skip != '1'
         run: npm run check && npm test
-      # Apple signing and notarization: only when the certificate secrets are set; otherwise ad-hoc signing
+      # Apple signing and notarization are required (user, 12/2): no certificate, or signed but not notarized, means no release
       - name: Import Developer ID certificate
         id: sign
         if: steps.ver.outputs.skip != '1'
@@ -73,7 +73,7 @@ jobs:
           P12_PASSWORD: ${{ secrets.MACOS_CERT_PASSWORD }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
-          if [ -z "$P12" ]; then echo "MACOS_CERT_P12 is not set, building unsigned"; exit 0; fi
+          if [ -z "$P12" ]; then echo "::error::MACOS_CERT_P12 is not set. Releases must be signed and notarized, so nothing is published"; exit 1; fi
           KC="$RUNNER_TEMP/kiki-signing.keychain-db"
           KCPW=$(openssl rand -hex 16)
           security create-keychain -p "$KCPW" "$KC"
@@ -101,24 +101,20 @@ jobs:
           APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: packaging/build.sh arm64 && packaging/build.sh x64
+      # Signed but not notarized: Gatekeeper blocks the first launch, so stop here and publish nothing (user, 12/2)
       - name: Check the .dmg opens without warnings (notarized)
-        if: steps.ver.outputs.skip != '1' && steps.sign.outputs.signed == '1'
-        id: gate
+        if: steps.ver.outputs.skip != '1'
         run: |
-          if spctl -a -t open --context context:primary-signature -vv out/Kiki-*mac-arm64.dmg; then
-            echo "notarized=1" >> "$GITHUB_OUTPUT"
-          else
-            echo "::warning::Signed but not notarized (missing notary key?). Gatekeeper will still block the first launch"
-          fi
+          for f in out/Kiki-*mac-arm64.dmg out/Kiki-*mac-x64.dmg; do
+            spctl -a -t open --context context:primary-signature -vv "$f" || { echo "::error::$f is not notarized (missing notary key?). Nothing is published"; exit 1; }
+          done
       - name: Create release
         if: steps.ver.outputs.skip != '1'
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.ver.outputs.tag }}
-          NOTARIZED: ${{ steps.gate.outputs.notarized }}
         run: |
-          if [ "$NOTARIZED" = 1 ]; then
-            cat > notes.md <<'EOF'
+          cat > notes.md <<'EOF'
           ## Install
           - **Download the .dmg**: pick `arm64` for Apple silicon (e.g. `Kiki-0.3.28-mac-arm64.dmg`) or `x64` for Intel. Open it and drag Kiki into Applications. Signed and notarized by Apple.
             Mirror (faster in mainland China): [Apple silicon](https://dl.kikibao.com/latest/Kiki-mac-arm64.dmg) · [Intel](https://dl.kikibao.com/latest/Kiki-mac-x64.dmg)
@@ -126,18 +122,6 @@ jobs:
             (from GitHub: `curl -fsSL https://raw.githubusercontent.com/lkyxuan/kiki/main/packaging/install.sh | bash`)
           - Existing installs update themselves (checked hourly). No need to download again.
           EOF
-          else
-          cat > notes.md <<'EOF'
-          ## Install
-          - **Recommended**: run one line in Terminal (downloads, verifies, installs and launches; not blocked by Gatekeeper):
-            `curl -fsSL https://dl.kikibao.com/install.sh | bash`
-            (from GitHub: `curl -fsSL https://raw.githubusercontent.com/lkyxuan/kiki/main/packaging/install.sh | bash`)
-          - **Or download the .dmg**: pick `arm64` for Apple silicon (e.g. `Kiki-0.3.28-mac-arm64.dmg`) or `x64` for Intel. Open it and drag Kiki into Applications.
-            This build is not notarized, so macOS will say it cannot verify the developer on first launch: go to System Settings → Privacy & Security and click "Open Anyway",
-            or run `xattr -dr com.apple.quarantine /Applications/Kiki.app` in Terminal.
-          - Existing installs update themselves (checked hourly). No need to download again.
-          EOF
-          fi
           # What's new goes on top: this version's section of CHANGELOG.md (English, written for users), install notes below.
           # Older source commits have no scripts/changelog.mjs, or no section for this version: keep the install notes only
           if [ -f scripts/changelog.mjs ] && node scripts/changelog.mjs section "$TAG" > whatsnew.md; then
