@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.96 — 2026-12-02
+- Added: a permission mode for each agent. "Follow global settings" works as before, "Hands-off" does the steps that would need your OK without asking and logs them, and "Outward-facing" asks every time before sending, paying or deleting. Pick one mode for all agents under Settings › Auto-approve, or a different one in an agent's settings.
+
 ## 0.8.95 — 2026-12-02
 - Removed: the leftover "keep going" handling for the old per-task model spending limit. Model costs are still recorded and shown on the Usage page.
 - Changed: a task that was still paused on a spending-limit card from an older version is now stopped when you tap or close that card; ask Kiki again if you still want it done.
