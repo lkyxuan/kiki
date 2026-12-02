@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.97 — 2026-12-02
+- Changed: when members keep passing a job back and forth, the first three returns go through as before; on the fourth, Kiki looks first. If the job is still making progress she lets it continue, otherwise she gives it to someone else, suggests adding a member (with your OK), or asks you.
+- Changed: a job that has been handed on through many levels no longer stops to ask you directly; Kiki checks its progress first and lets it go on if it is getting somewhere.
+- Improved: a member whose handoff is held for Kiki's check is now told so, instead of assuming the next member already has it.
+
 ## 0.8.96 — 2026-12-02
 - Added: a permission mode for each agent. "Follow global settings" works as before, "Hands-off" does the steps that would need your OK without asking and logs them, and "Outward-facing" asks every time before sending, paying or deleting. Pick one mode for all agents under Settings › Auto-approve, or a different one in an agent's settings.
 
