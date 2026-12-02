@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.4 — 2026-12-02
+- Changed: each agent's permission is now one of four levels (ask every step, don't ask for file edits, let it decide, allow all) plus a separate "outward-facing" switch. Agents running on Claude Code, Codex and the like now open at that same level, and your earlier choice carries over.
+- Security: when Kiki starts Claude Code with its own tools on, every step goes through Kiki's checks first, so deletes, sending and system changes are still stopped or asked about even in Claude Code's full-auto mode.
+
 ## 0.9.3 — 2026-12-02
 - Added: "Background depth": the scene behind Kiki on her full page splits into layers that shift gently as you move the mouse. Install it in Settings › Appearance.
 - Changed: "Kiki in motion" and "Background depth" now live in Settings › Appearance instead of General › On-demand installs.
