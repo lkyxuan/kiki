@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.1 — 2026-12-02
+- Added: members that run on a subscription login (Claude Code, Codex, ChatGPT, Claude or Copilot plans) now show a cost on the usage page, the Space spend card, and each task in Trace. It is converted from their token usage at the same model's API list price and labelled "estimate" (included in your subscription), so you can compare members and tasks.
+- Changed: spend totals now count only money actually paid. Subscription estimates are shown next to them, never added in.
+- Fixed: usage from engines that do not report token counts shows as "unknown" instead of $0.
+- Fixed: members that run on an external engine such as Claude Code are now listed by name on the usage detail page (last 7 days). They are not added to the totals, because that usage is already counted under external agents.
+- Changed: the daily share card shows subscription estimates separately from money actually paid.
+
 ## 0.9.0 — 2026-12-02
 - Fixed: two jobs started within the same second could, very rarely, get the same number, and the second one (a scheduled job, or something you just said) silently never started.
 
