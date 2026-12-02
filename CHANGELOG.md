@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.98 — 2026-12-02
+- Fixed: cards Kiki asks you now show their buttons right below what you typed in the Kiki conversation; you no longer have to open her chat first to answer.
+
 ## 0.8.97 — 2026-12-02
 - Changed: when members keep passing a job back and forth, the first three returns go through as before; on the fourth, Kiki looks first. If the job is still making progress she lets it continue, otherwise she gives it to someone else, suggests adding a member (with your OK), or asks you.
 - Changed: a job that has been handed on through many levels no longer stops to ask you directly; Kiki checks its progress first and lets it go on if it is getting somewhere.
