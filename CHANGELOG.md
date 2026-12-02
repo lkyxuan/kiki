@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.90 — 2026-12-02
+- Changed: sudo, system settings, SSH keys, system folders and scheduled jobs are no longer hard-blocked. They now ask once under "Change this computer" in Settings, where you can tap "Always allow" or set them to just go ahead. Wiping disks, exporting the whole keychain and your own bank or text messages still need your tap every time.
+- Changed: members can now list running processes and network connections (for example to troubleshoot a Tailscale network).
+
 ## 0.8.89 — 2026-12-01
 - Added: "Kiki in motion", an optional download under Settings › General › On-demand installs. Once installed, Kiki on the desk pet, the sidebar card and the full-page view breathes, blinks, smiles at you and does her signature move for each outfit.
 
