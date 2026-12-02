@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.99 — 2026-12-02
+- Changed: a big job no longer runs into a single wall at 300 pieces of work. At 64 pieces Kiki checks whether the job is still getting somewhere and, if it is, lets it grow to 128, then 256, 512 and 1024; only at 1024 does the job stop and ask you.
+
 ## 0.8.98 — 2026-12-02
 - Fixed: cards Kiki asks you now show their buttons right below what you typed in the Kiki conversation; you no longer have to open her chat first to answer.
 
