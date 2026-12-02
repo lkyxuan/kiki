@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.8.95 — 2026-12-02
+- Removed: the leftover "keep going" handling for the old per-task model spending limit. Model costs are still recorded and shown on the Usage page.
+- Changed: a task that was still paused on a spending-limit card from an older version is now stopped when you tap or close that card; ask Kiki again if you still want it done.
+
 ## 0.8.94 — 2026-12-02
 - Fixed: a document a member edits after handing in now gets its copy in your language updated when the member finishes that turn, instead of showing "no version in your language yet". For members on Kiki's built-in engine this also covers documents written before any hand-in.
 
