@@ -6,6 +6,14 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.9 — 2026-12-03
+- Removed: the SAO theme and the eight bundled theme packs. If you picked one, Kiki switches you to the matching style.
+- Removed: the Portal price tag in Settings. Pricing will be announced at launch.
+- Changed: Space's health block no longer lists "browser queued"; that is not a problem.
+- Added: an "Expanded" level for skills in the Toolbox: the whole skill goes into every turn. Levels are now Expanded, Default, Searchable and Off.
+- Added: a "Plugin cards" block in Space showing cards that plugins write. Add or remove it from the Modules menu.
+- Security: every release is signed and notarized by Apple, and the one-line installer checks Kiki's Apple signature before installing.
+
 ## 0.9.8 — 2026-12-03
 - Changed: on the Kiki page, all cards now live on the review desk in the middle. Cards that need you are always laid out in full; running work that doesn't need you folds into one line below them (teammate avatars and "N running") and opens when you click it. Each card shows the buttons and choices it was sent with, so you can answer or approve right there; cards from outside agents such as Claude Code get Done and Open. Clicking a card selects it, and the message box below then talks to that card's conversation (Esc to go back to Kiki); each card has an Open button to jump to the conversation. Cards drop their panels and show as white text right on the scene, like dialogue subtitles. The teammate's picture fills the whole right column and follows the card under your pointer.
 
