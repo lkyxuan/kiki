@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.15 — 2026-12-03
+- Fixed: Kiki no longer jumps or shows a ghost outline when her still picture and her idle animation take turns.
+
 ## 0.9.14 — 2026-12-03
 - Changed: Kiki's idle animations and the layered depth background now come with the app, so there is nothing extra to install in Settings.
 - Fixed: Kiki's head and cat ears are no longer cut off at the top in the idle animations.
