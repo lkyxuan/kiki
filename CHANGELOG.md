@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.11 — 2026-12-03
+- Changed: the box under Kiki's card in the sidebar is now a single "All conversations" row. It opens a full page for Kiki that works like a member page: every conversation under Kiki, HR, the archivist and maintenance (scheduled runs and helpers included) listed one by one, newest first, each tagged with whose it is; click one to open it on the right, and the input box talks to Kiki.
+
 ## 0.9.10 — 2026-12-03
 - Improved: When a member's work stalls (no progress for 45 minutes or no result handed back), Kiki now restarts it once in a fresh conversation on its own, and only asks you if it stalls again or had already sent, paid or deleted something.
 
