@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.13 — 2026-12-03
+- Fixed: connecting Codex now also marks Kiki's hooks as trusted, so Codex progress shows up without approving them by hand in Codex.
+
 ## 0.9.12 — 2026-12-03
 - Changed: DeepSeek Harness members now follow the member's permission level when they ask to run a risky step, instead of being approved automatically.
 - Changed: when a DeepSeek Harness member has a question for you, it now shows up as a question card instead of being dropped.
