@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.26 — 2026-12-04
+- Changed: when Kiki splits a job into parts that run at the same time, she now merges the results for you herself, instead of asking you to name someone to combine them.
+
 ## 0.9.25 — 2026-12-04
 - Fixed: right-clicking a conversation on a member's page or in the conversation list now offers "mark as done" and "delete", and closing a conversation that errored or got stuck clears it from "waiting for you".
 
