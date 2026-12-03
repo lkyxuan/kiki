@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.10 — 2026-12-03
+- Improved: When a member's work stalls (no progress for 45 minutes or no result handed back), Kiki now restarts it once in a fresh conversation on its own, and only asks you if it stalls again or had already sent, paid or deleted something.
+
 ## 0.9.9 — 2026-12-03
 - Removed: the SAO theme and the eight bundled theme packs. If you picked one, Kiki switches you to the matching style.
 - Removed: the Portal price tag in Settings. Pricing will be announced at launch.
