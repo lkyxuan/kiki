@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.27 — 2026-12-04
+- Fixed: Kiki's idle animation no longer flickers every few seconds when one clip hands over to the next.
+
 ## 0.9.26 — 2026-12-04
 - Changed: when Kiki splits a job into parts that run at the same time, she now merges the results for you herself, instead of asking you to name someone to combine them.
 
