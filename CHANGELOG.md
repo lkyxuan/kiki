@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.21 — 2026-12-03
+- Added: A webhook can now be set up without naming who handles it; each time it fires, Kiki reads the event and hands it to the right member.
+
 ## 0.9.20 — 2026-12-03
 - Changed: Settings › Toolbox no longer shows a row for members' main conversation, since members work in separate conversations per job.
 
