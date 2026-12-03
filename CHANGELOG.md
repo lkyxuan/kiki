@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.16 — 2026-12-03
+- Fixed: Clicking "Jump" on a third-party agent card (Claude Code, Codex…) no longer switches the Kiki page to the three-column view when the conversation opens outside Kiki.
+
 ## 0.9.15 — 2026-12-03
 - Fixed: Kiki no longer jumps or shows a ghost outline when her still picture and her idle animation take turns.
 
