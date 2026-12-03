@@ -6,6 +6,16 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.12 — 2026-12-03
+- Changed: DeepSeek Harness members now follow the member's permission level when they ask to run a risky step, instead of being approved automatically.
+- Changed: when a DeepSeek Harness member has a question for you, it now shows up as a question card instead of being dropped.
+- Added: DeepSeek Harness members can use the same Kiki tools as Claude Code members.
+- Removed: members no longer hand a missing skill to HR to install. They use skills already on your computer or write their own.
+- Changed: new installs describe the daily morning review as the archivist's job instead of Kiki's.
+- Improved: when you tell a member "this isn't yours" and it hands the job on, Kiki records that the handoff was because of what you said, so the weekly routing review can tell a real mix-up from a new request.
+- Changed: only the archivist can change or undo dispatch rules; ask Kiki and it passes the request to the archivist.
+- Changed: exporting a member to a .kiki file no longer includes the rules you set for it or the notes you asked it to remember.
+
 ## 0.9.11 — 2026-12-03
 - Changed: the box under Kiki's card in the sidebar is now a single "All conversations" row. It opens a full page for Kiki that works like a member page: every conversation under Kiki, HR, the archivist and maintenance (scheduled runs and helpers included) listed one by one, newest first, each tagged with whose it is; click one to open it on the right, and the input box talks to Kiki.
 
