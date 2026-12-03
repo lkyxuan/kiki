@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.19 — 2026-12-03
+- Improved: Settings › General › On-demand installs is now grouped by what each item is for (member tools, search models, drawing, and more), each with a plain heading.
+- Fixed: Kiki now recognizes when a Claude Code member stops for approval from Claude Code's own permission hook, so approval cards still appear after Claude Code changes its screen wording.
+- Changed: Tasks Kiki hands out no longer carry a deadline that cancels them automatically; work that goes quiet for too long is still flagged as stuck.
+- Fixed: Errors shown in settings, updates and other pages now say in plain words what happened and what you can do, instead of raw English error text.
+- Changed: Claude Code members now write their "for you" summaries by forking the session in the normal interactive Claude Code instead of running `claude -p`.
+
 ## 0.9.18 — 2026-12-03
 - Fixed: after an update, Kiki's still picture no longer shows an old, larger copy behind her idle animation.
 
