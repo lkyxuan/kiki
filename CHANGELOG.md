@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.18 — 2026-12-03
+- Fixed: after an update, Kiki's still picture no longer shows an old, larger copy behind her idle animation.
+
 ## 0.9.17 — 2026-12-03
 - Fixed: When a member's coding tool stops to ask for approval, the card now shows every option from that prompt (translated when possible, original text otherwise), and the buttons always appear instead of disappearing when the text couldn't be translated.
 
