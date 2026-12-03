@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.20 — 2026-12-03
+- Changed: Settings › Toolbox no longer shows a row for members' main conversation, since members work in separate conversations per job.
+
 ## 0.9.19 — 2026-12-03
 - Improved: Settings › General › On-demand installs is now grouped by what each item is for (member tools, search models, drawing, and more), each with a plain heading.
 - Fixed: Kiki now recognizes when a Claude Code member stops for approval from Claude Code's own permission hook, so approval cards still appear after Claude Code changes its screen wording.
