@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.22 — 2026-12-04
+- Improved: Members can now find facts other members learned when looking up past work, with anything from outside sources or about you kept private.
+
 ## 0.9.21 — 2026-12-03
 - Added: A webhook can now be set up without naming who handles it; each time it fires, Kiki reads the event and hands it to the right member.
 
