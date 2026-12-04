@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.32 — 2026-12-04
+- Changed: the archivist (remembering what you say, the nightly and weekly reviews, the morning direction) is now part of Kiki instead of a separate member. It follows Kiki's own model and permissions, and its old conversations stay where they were.
+
 ## 0.9.31 — 2026-12-04
 - Changed: Members no longer stop to send you a plan card before they start. You confirm the goal once, on Kiki's confirm card, and members get on with it. The "Plan first" switch and the "Plan first" model setting are gone. Plan cards already waiting on old jobs still work.
 
