@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.36 — 2026-12-04
+- Changed: HR, the ops expert and the archivist are no longer listed as members, and new installs no longer create their folders. Their old conversations still open, and helper notes you edited stay on disk but are no longer used.
+
 ## 0.9.35 — 2026-12-04
 - Added: Ask Kiki to clean up old conversations: it lists them on a card first, and only closes them or moves them to the trash after you agree.
 
