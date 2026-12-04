@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.33 — 2026-12-04
+- Changed: the ops expert is now part of Kiki instead of a separate member. Connecting apps from the setup steps, rescanning this computer and changing settings all go through Kiki, and the old ops conversations stay where they were.
+
 ## 0.9.32 — 2026-12-04
 - Changed: the archivist (remembering what you say, the nightly and weekly reviews, the morning direction) is now part of Kiki instead of a separate member. It follows Kiki's own model and permissions, and its old conversations stay where they were.
 
