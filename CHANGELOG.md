@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.31 — 2026-12-04
+- Changed: Members no longer stop to send you a plan card before they start. You confirm the goal once, on Kiki's confirm card, and members get on with it. The "Plan first" switch and the "Plan first" model setting are gone. Plan cards already waiting on old jobs still work.
+
 ## 0.9.30 — 2026-12-04
 - Improved: when a job gets stuck halfway, Kiki now decides who picks it up with the full context of what you originally asked, follows the member's suggested next step, and remembers the handoff afterwards.
 - Removed: the extra quick reply that appeared before Kiki's real answer; the message bubble still shows its status icons right away.
