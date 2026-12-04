@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.29 — 2026-12-04
+- Fixed: the model button under a member's chat box now changes that member's default model (used from their next conversation), not Kiki's main model.
+- Changed: the subscription quota next to the model button only shows the quota of the service the current model comes from.
+- Fixed: what you type on a member's page now always opens a conversation with that member first. If it isn't theirs, they say so there and pass it to Kiki, instead of your message quietly disappearing.
+
 ## 0.9.28 — 2026-12-04
 - Fixed: review findings in the Kiki chat show as full-width cards again instead of being squeezed into a narrow column.
 
