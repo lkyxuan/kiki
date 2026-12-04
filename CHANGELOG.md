@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.30 — 2026-12-04
+- Improved: when a job gets stuck halfway, Kiki now decides who picks it up with the full context of what you originally asked, follows the member's suggested next step, and remembers the handoff afterwards.
+- Removed: the extra quick reply that appeared before Kiki's real answer; the message bubble still shows its status icons right away.
+
 ## 0.9.29 — 2026-12-04
 - Fixed: the model button under a member's chat box now changes that member's default model (used from their next conversation), not Kiki's main model.
 - Changed: the subscription quota next to the model button only shows the quota of the service the current model comes from.
