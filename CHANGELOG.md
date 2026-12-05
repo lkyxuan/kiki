@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.37 — 2026-12-05
+- Fixed: Typing on the Kiki page no longer throws you into the three-column view. Your message goes to Kiki and her reply shows on the page.
+- Improved: When you pick a card on the Kiki page, it lights up and the dialog box shows the latest lines of that conversation, so you can see who you are talking to.
+- Fixed: Suggestion cards under Kiki's replies now show up on the Kiki page's review desk, where you can answer them right away.
+
 ## 0.9.36 — 2026-12-04
 - Changed: HR, the ops expert and the archivist are no longer listed as members, and new installs no longer create their folders. Their old conversations still open, and helper notes you edited stay on disk but are no longer used.
 
