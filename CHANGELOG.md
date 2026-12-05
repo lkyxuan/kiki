@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.67 — 2026-12-06
+- Fixed: Opening a specific conversation from the sidebar now keeps the work panel (column 3) visible with that conversation's cards and documents, so it is four columns like the main chats.
+
 ## 0.9.66 — 2026-12-06
 - Fixed: in the fourth column, the last open section now stretches to the bottom instead of leaving empty space below.
 
