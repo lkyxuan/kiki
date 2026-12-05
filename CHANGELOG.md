@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.61 — 2026-12-06
+- Added: Pick the thinking effort (Default / Low / Medium / High) per conversation from the model menu; works with Kiki's built-in engine, Claude Code and Codex.
+
 ## 0.9.60 — 2026-12-06
 - Changed: the message box looks tidier: attach, model and send sit on one row at the same size, and the send button stays quiet until you type.
 
