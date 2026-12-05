@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.62 — 2026-12-06
+- Changed: Dark mode in the plain look now puts the conversation on pure black, with the side columns in a neutral near-black (no blue tint).
+- Changed: The bottom bars no longer draw a horizontal line across the columns.
+- Changed: Fewer divider lines — columns are told apart by shade, and a member's long description sits in a framed box you can click to expand.
+
 ## 0.9.61 — 2026-12-06
 - Added: Pick the thinking effort (Default / Low / Medium / High) per conversation from the model menu; works with Kiki's built-in engine, Claude Code and Codex.
 
