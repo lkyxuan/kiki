@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.49 — 2026-12-05
+- Fixed: handing work to Antigravity cloud projects no longer fails within seconds with "Agent execution terminated"; Kiki now picks a model the same way the web page does.
+
 ## 0.9.48 — 2026-12-05
 - Changed: opening a task conversation now puts it in the main column and hides the member page, so there is only one input box on screen. The third column no longer opens a conversation list on its own.
 
