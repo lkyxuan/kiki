@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.55 — 2026-12-05
+- Changed: The Space page now follows the new layout: header with a one-line summary, "Needs action" cards in two columns, projects in two columns, and three columns at the bottom (suggestions and memory, schedule and timed tasks, usage and inbound). Modules not in this layout are folded away by default and can be turned back on under "Modules".
+
 ## 0.9.54 — 2026-12-05
 - Changed: Kiki's main conversation now uses the same four columns as every other conversation, even on large screens: the third column shows this conversation's cards and documents in tabs, and the right column shows this conversation's settings plus Kiki's.
 - Changed: the left column, the conversation and the input box follow the new mockup more closely: one compact row per conversation with a status dot and time, your messages in a light block on the right, and a flat input box.
