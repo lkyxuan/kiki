@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.69 — 2026-12-06
+- Changed: Plain dark look now follows Gemini's redesign: pure black side columns, ink-black conversation and work panel, thin lines between all four columns, and a member description box that shows 3 lines with an Expand button.
+
 ## 0.9.68 — 2026-12-06
 - Changed: Every dropdown in the app and in Settings now opens the same Kiki-style menu instead of the system one, with full keyboard support.
 
