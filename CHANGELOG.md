@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.39 — 2026-12-05
+- Changed: Settings › Models now renames the Fast and Accurate tiers to Lightweight model and High-accuracy model and describes every row as it actually works today (many background steps are decided by rules first), and four rarely-needed rows were folded into their parent rows, so the fine-tune list is shorter.
+
 ## 0.9.38 — 2026-12-05
 - Fixed: typing in an older HR, ops or archivist conversation now continues that same conversation instead of starting a new one.
 - Changed: suggestion cards from HR now show up on the review desk of the Kiki page, where you can answer them right away, instead of being copied into your chat with Kiki.
