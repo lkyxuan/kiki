@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.42 — 2026-12-05
+- Fixed: When asked to clean up more than 25 old conversations, Kiki now asks about the rest on further cards instead of quietly leaving them.
+
 ## 0.9.41 — 2026-12-05
 - Changed: With the Kiki character turned off, the default look is now "Ink", a calm business style: plain white or near-black surfaces, no shadows, grey avatars, and no playful animations.
 - Added: Settings › Appearance has an "AI glow" switch. The glow is now off unless you turn it on.
