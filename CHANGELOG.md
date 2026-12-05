@@ -6,6 +6,12 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.58 — 2026-12-06
+- Fixed: Before posting to X or Jike, Kiki now checks the whole text in the post box, not just the first few words, and does not post if anything was lost or out of order.
+
+## 0.9.57 — 2026-12-05
+- Added: each conversation in the left column now shows a small icon for the engine running it (Claude for Claude Code, OpenAI for Codex, Kiki for Kiki's own).
+
 ## 0.9.56 — 2026-12-05
 - Changed: the work panel (third column) is a bit wider at 2K (720px); chat and work panel now split about 1.6 : 1 on bigger screens too.
 
