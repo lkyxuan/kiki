@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.52 — 2026-12-05
+- Fixed: Space no longer shows English task titles or advisor notes; they are translated into your language when they are created.
+
 ## 0.9.51 — 2026-12-05
 - Changed: Card statuses and buttons on the front desk, the Kiki page and the conversation bar now use standard terms (Open, Dismiss, Remind me later, Needs input), matching the Space page.
 
