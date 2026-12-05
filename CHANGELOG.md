@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.73 — 2026-12-06
+- Changed: The Kiki "All chats" page now shows your chat with Kiki in the middle and lists all of Kiki's chats in the side panel, like a coding app; the draggable model bar above member pages is gone (switch models from the input box).
+- Fixed: Opening a specific conversation from the sidebar now keeps the work panel (column 3) visible with that conversation's cards and documents, so it is four columns like the main chats.
+
 ## 0.9.72 — 2026-12-06
 - Fixed: when a member's result points to screenshots in a pull request or at an image link, the pictures now show right under the result instead of a folded link.
 
