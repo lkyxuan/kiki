@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.54 — 2026-12-05
+- Changed: Kiki's main conversation now uses the same four columns as every other conversation, even on large screens: the third column shows this conversation's cards and documents in tabs, and the right column shows this conversation's settings plus Kiki's.
+- Changed: the left column, the conversation and the input box follow the new mockup more closely: one compact row per conversation with a status dot and time, your messages in a light block on the right, and a flat input box.
+
 ## 0.9.53 — 2026-12-05
 - Changed: in the plain look, the bottom of the left column now shows Settings and the current version (with a dot when an update is ready), lined up with a taller two-line input box; the conversation column is a little wider.
 - Changed: opening a task conversation now puts it in the main column and hides the member page, so there is only one input box on screen. The third column no longer opens a conversation list on its own.
