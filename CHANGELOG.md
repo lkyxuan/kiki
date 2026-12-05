@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.63 — 2026-12-06
+- Changed: Space cards in the plain look now match the new design: outlined "Needs action" cards with soft status tags instead of dots, black-and-white main buttons, soft-tinted project blocks with a status tag on each row, and status tags on inbound and timed rows use standard labels.
+
 ## 0.9.62 — 2026-12-06
 - Changed: Dark mode in the plain look now puts the conversation on pure black, with the side columns in a neutral near-black (no blue tint).
 - Changed: The bottom bars no longer draw a horizontal line across the columns.
