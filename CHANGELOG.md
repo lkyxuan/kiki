@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.38 — 2026-12-05
+- Fixed: typing in an older HR, ops or archivist conversation now continues that same conversation instead of starting a new one.
+- Changed: suggestion cards from HR now show up on the review desk of the Kiki page, where you can answer them right away, instead of being copied into your chat with Kiki.
+- Improved: Kiki now runs on a newer engine, so newer models such as GPT 6.2 show up in the model menu.
+- Fixed: one provider no longer pushes the others out of sight in the model menu; each shows a few models with a "more" link.
+- Fixed: the model menu now says how to turn on Claude when it is not available.
+
 ## 0.9.37 — 2026-12-05
 - Fixed: Typing on the Kiki page no longer throws you into the three-column view. Your message goes to Kiki and her reply shows on the page.
 - Improved: When you pick a card on the Kiki page, it lights up and the dialog box shows the latest lines of that conversation, so you can see who you are talking to.
