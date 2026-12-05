@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.60 — 2026-12-06
+- Changed: the message box looks tidier: attach, model and send sit on one row at the same size, and the send button stays quiet until you type.
+
 ## 0.9.59 — 2026-12-06
 - Fixed: "On my plate" no longer lists old items as in progress forever. Anything with no progress for 3 days is folded into "Set aside", and items waiting on you get their own "Needs input" group at the top.
 
