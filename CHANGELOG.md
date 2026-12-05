@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.64 — 2026-12-06
+- Removed: the "New look" switch, focus mode and the old three-column Space view. Kiki now has one four-column layout everywhere, and theme packs only change colours.
+
 ## 0.9.63 — 2026-12-06
 - Changed: Space cards in the plain look now match the new design: outlined "Needs action" cards with soft status tags instead of dots, black-and-white main buttons, soft-tinted project blocks with a status tag on each row, and status tags on inbound and timed rows use standard labels.
 
