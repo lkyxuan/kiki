@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.41 — 2026-12-05
+- Changed: With the Kiki character turned off, the default look is now "Ink", a calm business style: plain white or near-black surfaces, no shadows, grey avatars, and no playful animations.
+- Added: Settings › Appearance has an "AI glow" switch. The glow is now off unless you turn it on.
+
 ## 0.9.40 — 2026-12-05
 - Fixed: on large screens, the folded "running" bar on the Kiki page no longer covers the last card or the input box; the card list scrolls above it.
 - Improved: untitled "done" cards from the same outside tool now merge into one card, done cards left untouched for a day move into the folded pile, and cards no longer show a "?" as their title.
