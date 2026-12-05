@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.40 — 2026-12-05
+- Fixed: on large screens, the folded "running" bar on the Kiki page no longer covers the last card or the input box; the card list scrolls above it.
+- Improved: untitled "done" cards from the same outside tool now merge into one card, done cards left untouched for a day move into the folded pile, and cards no longer show a "?" as their title.
+
 ## 0.9.39 — 2026-12-05
 - Changed: Settings › Models now renames the Fast and Accurate tiers to Lightweight model and High-accuracy model and describes every row as it actually works today (many background steps are decided by rules first), and four rarely-needed rows were folded into their parent rows, so the fine-tune list is shorter.
 
