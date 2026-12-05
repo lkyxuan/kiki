@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.47 — 2026-12-05
+- Changed: The Space board now follows the cleaner look: modules sit on the background without boxes, separated by thin lines.
+
 ## 0.9.46 — 2026-12-05
 - Changed: Cards in Space › Needs attention now show the member's options, the recommended choice with its reason, and a reply box right on the card, plus who asked and how long it has been waiting; destructive actions show the exact command and only offer Allow once or Deny.
 
