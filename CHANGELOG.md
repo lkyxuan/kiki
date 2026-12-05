@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.44 — 2026-12-05
+- Changed: Space card titles, status tags and buttons now use standard product terms (Needs attention, Running, Pending review, Mark done, Remind later), and the duplicate "what first" module is gone.
+
 ## 0.9.43 — 2026-12-05
 - Changed: Column widths no longer jump around when you click between the chat and the side column. Drag the divider between them to set the width you like (double-click to reset).
 - Fixed: On laptop-sized windows the side column no longer covers the chat. The right panel folds away instead, and its button swaps it in.
