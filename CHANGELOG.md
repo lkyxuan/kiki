@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.56 — 2026-12-05
+- Changed: the work panel (third column) is a bit wider at 2K (720px); chat and work panel now split about 1.6 : 1 on bigger screens too.
+
 ## 0.9.55 — 2026-12-05
 - Changed: The Space page now follows the new layout: header with a one-line summary, "Needs action" cards in two columns, projects in two columns, and three columns at the bottom (suggestions and memory, schedule and timed tasks, usage and inbound). Modules not in this layout are folded away by default and can be turned back on under "Modules".
 
