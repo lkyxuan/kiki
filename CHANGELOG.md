@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.72 — 2026-12-06
+- Fixed: when a member's result points to screenshots in a pull request or at an image link, the pictures now show right under the result instead of a folded link.
+
 ## 0.9.71 — 2026-12-06
 - Added: The Space page has a details panel on the right. Pick a task or a "Needs action" card to see what you asked, what it produced and each step, with Open, Trace and "Go to decision card". On narrow windows it opens as a drawer from "Details".
 
