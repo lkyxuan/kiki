@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.68 — 2026-12-06
+- Changed: Every dropdown in the app and in Settings now opens the same Kiki-style menu instead of the system one, with full keyboard support.
+
 ## 0.9.67 — 2026-12-06
 - Fixed: Opening a specific conversation from the sidebar now keeps the work panel (column 3) visible with that conversation's cards and documents, so it is four columns like the main chats.
 
