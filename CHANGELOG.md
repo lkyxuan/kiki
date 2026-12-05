@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.48 — 2026-12-05
+- Changed: opening a task conversation now puts it in the main column and hides the member page, so there is only one input box on screen. The third column no longer opens a conversation list on its own.
+
 ## 0.9.47 — 2026-12-05
 - Changed: The Space board now follows the cleaner look: modules sit on the background without boxes, separated by thin lines.
 
