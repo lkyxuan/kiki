@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.95 — 2026-12-06
+- Improved: a thin divider line now runs under the top bar and above the bottom status bar, matching the lines between columns.
+
 ## 0.9.94 — 2026-12-06
 - Fixed: "Kiki asks you" notices in the main chat now say which task and which conversation the question comes from, with an Open button that jumps there; older notices are filled in when shown.
 
