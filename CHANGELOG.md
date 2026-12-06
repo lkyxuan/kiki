@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.98 — 2026-12-07
+- Changed: In Settings › General › Language, Simplified Chinese now sits at the end of the list.
+
 ## 0.9.97 — 2026-12-07
 - Added: Question notices in the main chat now have a Trace button that opens the task on the Trace page, highlights its card and shows step by step why you were asked.
 
