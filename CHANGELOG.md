@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.88 — 2026-12-06
+- Added: in a member's Skills and Tools panel, "View contents" opens a window showing the exact system prompt, skill list and tool descriptions sent to the model each turn, with secrets masked.
+
 ## 0.9.87 — 2026-12-06
 - Changed: New monochrome palette for the plain look: pure black in dark mode and pure white in light mode across all four columns and the top bar, with black-and-white accents; the orange "needs you" color stays.
 
