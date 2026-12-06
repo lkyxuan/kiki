@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.87 — 2026-12-06
+- Changed: New monochrome palette for the plain look: pure black in dark mode and pure white in light mode across all four columns and the top bar, with black-and-white accents; the orange "needs you" color stays.
+
 ## 0.9.86 — 2026-12-06
 - Fixed: notices in the Kiki chat are now one short title and one line each, with a thin line between different items instead of a box around each one.
 - Improved: click a notice to read it in full in the right-hand panel; repeated notices about the same thing are merged into one, and items from an outside agent get an "Open" button that takes you there.
