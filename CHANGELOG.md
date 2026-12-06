@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.2 — 2026-12-07
+- Changed: Plugins now have their own "Plugins" group in the member roster, and a plugin's detail shows Open page instead of member actions like New task.
+
 ## 0.10.1 — 2026-12-07
 - Fixed: the small engine icon next to a member's name (for example "Claude Code") now lines up with its label instead of sitting lower.
 
