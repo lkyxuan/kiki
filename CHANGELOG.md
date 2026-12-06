@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.89 — 2026-12-06
+- Changed: The Space page now fits on one screen: a top strip with the key numbers, then three columns (what needs you, projects, what's next). Each item takes one or two lines, and clicking one opens its details in the right column.
+
 ## 0.9.88 — 2026-12-06
 - Added: in a member's Skills and Tools panel, "View contents" opens a window showing the exact system prompt, skill list and tool descriptions sent to the model each turn, with secrets masked.
 
