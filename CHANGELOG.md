@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.75 — 2026-12-06
+- Changed: Kiki now has two styles: Night Theater with the character on, and Ink for the plain look. The style picker under Settings › Appearance is gone, and if you had picked another style you are switched back automatically.
+
 ## 0.9.74 — 2026-12-06
 - Added: a Members page in the sidebar, next to Space and Trace: every member as a card you can filter and search, with details on the right and a button to hand them a new task.
 
