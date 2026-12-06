@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.9 — 2026-12-07
+- Changed: Images in chat now line up neatly: a single image shows whole with its file name, three images show as one large plus two small, and more images sit three to a row. Info cards (results, questions, errors, suggestions) drop shadows and colored outlines; their status is a small dot next to the label.
+
 ## 0.10.8 — 2026-12-07
 - Improved: A member's report now opens with the result and whether you need to do anything, shows what it actually made, and leaves out IDs and technical shorthand.
 - Changed: Members now rewrite or delete a note's old conclusions instead of leaving old and new side by side, and the copy written for you leaves out sections marked as superseded, so you only see what is true now.
