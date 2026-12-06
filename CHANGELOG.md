@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.11 — 2026-12-07
+- Removed: the weekly routing review no longer rewrites Kiki's routing rules file, which Kiki itself no longer reads; corrections are still logged.
+
 ## 0.10.10 — 2026-12-07
 - Improved: Kiki now always reads your last two exchanges plus everything said in the past minute; from WeChat or Feishu she only looks at that same chat; conversations in the list are named after the job Kiki handed off.
 
