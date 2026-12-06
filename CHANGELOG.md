@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.5 — 2026-12-07
+- Improved: Screenshots a member takes in the browser are now kept in its folder, so its report can show you what it posted or found.
+- Fixed: Reports from members on Kiki's own engine are written for you in plain words again, instead of falling back to a word-for-word translation.
+
 ## 0.10.4 — 2026-12-07
 - Changed: every message you send Kiki now starts its own conversation, so new jobs show up one by one in the conversation list; messages Kiki folds into an existing job are tagged and can be shown or hidden.
 
