@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.10 — 2026-12-07
+- Improved: Kiki now always reads your last two exchanges plus everything said in the past minute; from WeChat or Feishu she only looks at that same chat; conversations in the list are named after the job Kiki handed off.
+
 ## 0.10.9 — 2026-12-07
 - Changed: Images in chat now line up neatly: a single image shows whole with its file name, three images show as one large plus two small, and more images sit three to a row. Info cards (results, questions, errors, suggestions) drop shadows and colored outlines; their status is a small dot next to the label.
 
