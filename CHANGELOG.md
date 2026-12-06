@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.84 — 2026-12-06
+- Improved: member avatars in the plain look show each member's own color again, slightly smaller, so you can tell members apart at a glance; Claude Code chats now show the Claude Code icon.
+
 ## 0.9.83 — 2026-12-06
 - Changed: "Hire a member" and "Introduce a member" moved off the left sidebar; they now live only at the top of the Members page (Hire stays hidden when HR handles hiring).
 
