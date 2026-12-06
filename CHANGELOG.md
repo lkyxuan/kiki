@@ -6,6 +6,12 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.8 — 2026-12-07
+- Improved: A member's report now opens with the result and whether you need to do anything, shows what it actually made, and leaves out IDs and technical shorthand.
+- Changed: Members now rewrite or delete a note's old conclusions instead of leaving old and new side by side, and the copy written for you leaves out sections marked as superseded, so you only see what is true now.
+- Changed: Documents a member hands in are still written in your language automatically. Working notes it never handed you now open with a "Translate this" button instead of being translated automatically.
+- Improved: cards and short notes from Kiki now avoid technical terms like DHCP or SSH and say what they mean in everyday words.
+
 ## 0.10.7 — 2026-12-07
 - Changed: The "Pending review / Needs input / Failed" card above the message box is now one compact line that lines up exactly with the message box, instead of stretching across the whole column; choice cards lose the heavy outline and glow.
 
