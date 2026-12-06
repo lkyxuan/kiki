@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.0 — 2026-12-07
+- Added: Kiki now installs Rex (Superlogical's free terminal for agents) automatically from the official site on macOS 15 or later, and opens agents in Rex by default. herdr stays as the fallback.
+
 ## 0.9.99 — 2026-12-07
 - Fixed: in the Mac app, the Kiki portrait card at the top of the sidebar is no longer squeezed into a narrow strip; it now sits below the window buttons at full width.
 
