@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.90 — 2026-12-06
+- Fixed: when Kiki asks you a question about a stuck job, the card no longer shows a row of member names that don't match the question, and typing your own answer no longer cancels the job. Kiki also stops asking you to read its own settings back to it.
+
 ## 0.9.89 — 2026-12-06
 - Changed: The Space page now fits on one screen: a top strip with the key numbers, then three columns (what needs you, projects, what's next). Each item takes one or two lines, and clicking one opens its details in the right column.
 
