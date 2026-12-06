@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.96 — 2026-12-06
+- Added: with "Open agents in Rex" turned on, members set to work on another computer open there through Rex when that computer is in Rex's host list (an ssh:// address); otherwise Kiki uses herdr as before.
+
 ## 0.9.95 — 2026-12-06
 - Improved: a thin divider line now runs under the top bar and above the bottom status bar, matching the lines between columns.
 
