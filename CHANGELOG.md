@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.3 — 2026-12-07
+- Added: you can attach up to 3 screenshots when reporting a problem in Settings: paste, drag in or pick them. They are shrunk automatically and shown in the public issue.
+
 ## 0.10.2 — 2026-12-07
 - Changed: Plugins now have their own "Plugins" group in the member roster, and a plugin's detail shows Open page instead of member actions like New task.
 
