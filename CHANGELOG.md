@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.7 — 2026-12-07
+- Changed: The "Pending review / Needs input / Failed" card above the message box is now one compact line that lines up exactly with the message box, instead of stretching across the whole column; choice cards lose the heavy outline and glow.
+
 ## 0.10.6 — 2026-12-07
 - Removed: the Command Tower, Eyes, Sticker and SAO looks and the AI Girls decoration from the Talent store. They no longer fit the four-column layout; if you were using one, Kiki switches back to its light or dark base.
 - Added: three color sets for the plain look — Atelier, Kyoto Study and Frosted Air — under Settings › Appearance › Plain look colors, each with light and dark.
