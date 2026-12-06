@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.79 — 2026-12-06
+- Fixed: On the Space page, the card you are looking at stays in place when new cards arrive instead of the page jumping.
+
 ## 0.9.78 — 2026-12-06
 - Added: scrolling to the bottom of the Trace timeline now keeps loading older tickets, past the last two months, until the start of the ledger.
 - Added: on the Trace timeline, tickets for the same task in the same time slot fold into one stack you can open in place, a slot that does not fit on one line ends with "N more", and "Expand all" opens everything.
