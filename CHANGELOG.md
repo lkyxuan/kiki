@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.1 — 2026-12-07
+- Fixed: the small engine icon next to a member's name (for example "Claude Code") now lines up with its label instead of sitting lower.
+
 ## 0.10.0 — 2026-12-07
 - Added: Kiki now installs Rex (Superlogical's free terminal for agents) automatically from the official site on macOS 15 or later, and opens agents in Rex by default. herdr stays as the fallback.
 
