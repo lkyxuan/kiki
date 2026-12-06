@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.91 — 2026-12-06
+- Changed: The Members page is redesigned: a grouped three-column card wall on the left (needs attention, running, idle), and the selected member's details on the right with tabs for their work, rules, skills and history, plus a side panel with model, permissions and handoffs.
+- Changed: "Dismiss" now moves a member to Storage (you can bring them back from there); it sits at the bottom of the member's details as the only orange button. Permanent deletion is only available inside Storage.
+
 ## 0.9.90 — 2026-12-06
 - Fixed: when Kiki asks you a question about a stuck job, the card no longer shows a row of member names that don't match the question, and typing your own answer no longer cancels the job. Kiki also stops asking you to read its own settings back to it.
 
