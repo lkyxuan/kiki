@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.81 — 2026-12-06
+- Changed: Trace page hover effects now use the same quick, consistent timing as the rest of the app, and hovering a card no longer turns its border orange.
+
 ## 0.9.80 — 2026-12-06
 - Improved: the Japanese interface is now fully translated, including longer explanations in Settings, setup guides and status cards.
 
