@@ -6,6 +6,12 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.6 — 2026-12-07
+- Removed: the Command Tower, Eyes, Sticker and SAO looks and the AI Girls decoration from the Talent store. They no longer fit the four-column layout; if you were using one, Kiki switches back to its light or dark base.
+- Added: three color sets for the plain look — Atelier, Kyoto Study and Frosted Air — under Settings › Appearance › Plain look colors, each with light and dark.
+- Improved: the character look has new colors that match Kiki's portrait.
+- Changed: when Kiki runs on Claude Code or another terminal agent, each message also starts its own conversation, and idle ones close after a couple of minutes so terminals don't pile up.
+
 ## 0.10.5 — 2026-12-07
 - Improved: Screenshots a member takes in the browser are now kept in its folder, so its report can show you what it posted or found.
 - Fixed: Reports from members on Kiki's own engine are written for you in plain words again, instead of falling back to a word-for-word translation.
