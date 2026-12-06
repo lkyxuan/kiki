@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.76 — 2026-12-06
+- Fixed: approval reminders from outside Claude Code sessions you already approved no longer stay stuck as "waiting for approval"; they now show as handled and leave the card panel.
+
 ## 0.9.75 — 2026-12-06
 - Changed: Kiki now has two styles: Night Theater with the character on, and Ink for the plain look. The style picker under Settings › Appearance is gone, and if you had picked another style you are switched back automatically.
 
