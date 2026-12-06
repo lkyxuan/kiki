@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.77 — 2026-12-06
+- Added: a thin status bar along the bottom of the window shows each subscription's remaining usage and reset time, whether Kiki is connected, and the current version (it replaces the version row in the left column).
+
 ## 0.9.76 — 2026-12-06
 - Fixed: approval reminders from outside Claude Code sessions you already approved no longer stay stuck as "waiting for approval"; they now show as handled and leave the card panel.
 
