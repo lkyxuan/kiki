@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.83 — 2026-12-06
+- Changed: "Hire a member" and "Introduce a member" moved off the left sidebar; they now live only at the top of the Members page (Hire stays hidden when HR handles hiring).
+
 ## 0.9.82 — 2026-12-06
 - Changed: the sidebar now lists every session in one stream grouped by Today / Yesterday / Earlier, with By status and By member views, two-line rows showing who, which engine and how long ago, and a row of frequent members you can click to hand a new task.
 - Added: sessions that are running show a soft light sweeping over the member avatar and a breathing engine icon; it stops when Reduce motion or Lite mode is on.
