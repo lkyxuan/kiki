@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.9.78 — 2026-12-06
+- Added: scrolling to the bottom of the Trace timeline now keeps loading older tickets, past the last two months, until the start of the ledger.
+- Added: on the Trace timeline, tickets for the same task in the same time slot fold into one stack you can open in place, a slot that does not fit on one line ends with "N more", and "Expand all" opens everything.
+- Added: new tickets slide in from the top of the Trace timeline; if you have scrolled down, a "N new" pill takes you back up.
+- Changed: the Trace timeline now runs top to bottom with the newest tickets first; tickets from the same time slot sit side by side, and you scroll down to go back in time.
+- Added: "Jump to a day" and "Back to now" on the Trace timeline, and pressing Enter in its search jumps to the next match.
+
 ## 0.9.77 — 2026-12-06
 - Added: a thin status bar along the bottom of the window shows each subscription's remaining usage and reset time, whether Kiki is connected, and the current version (it replaces the version row in the left column).
 
