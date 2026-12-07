@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.12 — 2026-12-08
+- Improved: Kiki now reads each member's full job description and what they do not handle, so new kinds of work go to a new member instead of the nearest one.
+
 ## 1.0.11 — 2026-12-08
 - Improved: the brand image folder now has full-resolution pictures of Kiki's current look, and the 144 earlier full-body pictures are back.
 
