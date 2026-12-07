@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.0 — 2026-12-07
+- Changed: Kiki is now version 1.0. From here on, small updates count up the last number (1.0.1, 1.0.2…), and the middle number only moves with a bigger redesign.
+
 ## 0.10.21 — 2026-12-07
 - Changed: the installer window (drag Kiki into Applications) is now English only.
 
