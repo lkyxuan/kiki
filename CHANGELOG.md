@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.18 — 2026-12-08
+- Changed: the Trace timeline now places each card at the real time it was opened, on a hash-chain spine with block heights; cards fill from the left and long chains wrap back, with a thin line showing how long each task took.
+
 ## 1.0.17 — 2026-12-08
 - Improved: when Kiki is unsure who should take a job, the card now also offers hiring a new member, and whatever you pick is remembered so the same kind of job goes to the right place next time.
 
