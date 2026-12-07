@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.1 — 2026-12-07
+- Improved: while Kiki downloads Rex in the background, the welcome screen and the status bar now show its progress, and say clearly when it is installed or why it failed, with a retry button.
+- Fixed: Rex no longer shows up as an option when you pick Kiki's brain on first launch.
+
 ## 1.0.0 — 2026-12-07
 - Changed: Kiki is now version 1.0. From here on, small updates count up the last number (1.0.1, 1.0.2…), and the middle number only moves with a bigger redesign.
 
