@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.13 — 2026-12-07
+- Improved: collapsible sections now open and close with a smooth slide and fade, and their arrows turn as they open (no motion when Reduce Motion is on).
+
 ## 0.10.12 — 2026-12-07
 - Fixed: Conversation titles no longer end with a string of digits like "·1205-223410"; the time shows as "6 hours ago" beside the title, with the full time on hover.
 - Changed: Document cards in chat now show the document's title and its first line of content instead of a file path, plus when it was written. Two cards sit side by side, and the same document mentioned twice in one reply only gets one card.
