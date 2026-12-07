@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.11 — 2026-12-08
+- Improved: the brand image folder now has full-resolution pictures of Kiki's current look, and the 144 earlier full-body pictures are back.
+
 ## 1.0.10 — 2026-12-08
 - Fixed: plugins such as Usage are no longer handed tasks, and the weekly member check-up no longer asks you to set standards for them.
 
