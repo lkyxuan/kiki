@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.7 — 2026-12-07
+- Added: Settings › Models › Claude subscription now has "Connect a separate account": Kiki opens the Claude sign-in page, you approve in your browser, and Kiki saves the token for you — no terminal or copy-paste. It refuses the account you already use yourself.
+- Security: keys and login tokens that show up in saved coding-agent conversations are now hidden before they are written to disk, and ones already saved are hidden on the next start.
+
 ## 1.0.6 — 2026-12-07
 - Added: if several computers run Kiki, the Mac app remembers each one you connect to; switch, rename or remove them in Settings › Remote Access or the Kiki › Switch To menu.
 
