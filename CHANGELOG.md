@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.14 — 2026-12-07
+- Changed: The "On hand" list in the right panel now shows the jobs that are actually open, so finished work no longer stays listed as in progress.
+- Removed: The hand-edited "work" cards (rename, merge, mark done) in the right panel; the list now updates on its own.
+- Improved: Kiki now notes which version last opened your data folder, so later updates can clean up old upgrade code safely.
+
 ## 0.10.13 — 2026-12-07
 - Improved: collapsible sections now open and close with a smooth slide and fade, and their arrows turn as they open (no motion when Reduce Motion is on).
 
