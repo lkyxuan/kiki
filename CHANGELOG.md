@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.18 — 2026-12-07
+- Improved: when a message comes in from WeChat, Feishu, a schedule or a webhook and Kiki isn't sure who should take it, the work still starts right away, and a card in Kiki lets you hand it to her second choice instead.
+
 ## 0.10.17 — 2026-12-07
 - Improved: replying "OK" or "sounds good" under Kiki's plan card now confirms the plan, the same as tapping the button.
 - Changed: messages that mention hiring, "remember" or everyday-life words are no longer auto-routed by keyword; Kiki reads them and picks the right member, so a long handover note is no longer filed away by mistake.
