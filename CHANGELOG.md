@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.16 — 2026-12-08
+- Improved: Kiki now picks the member first and then which of that member's conversations should take the work, starting a new one unless the work clearly continues an old one.
+
 ## 1.0.15 — 2026-12-08
 - Improved: when HR hires a member it also writes a fuller, hidden description of what that member does and does not handle, and tells nearby members to pass that kind of work along, so Kiki picks the right member more often.
 - Improved: Kiki keeps the whole team list in a fixed place, so each message costs less while she still picks from everyone.
