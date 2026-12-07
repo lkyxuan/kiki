@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.17 — 2026-12-07
+- Improved: replying "OK" or "sounds good" under Kiki's plan card now confirms the plan, the same as tapping the button.
+- Changed: messages that mention hiring, "remember" or everyday-life words are no longer auto-routed by keyword; Kiki reads them and picks the right member, so a long handover note is no longer filed away by mistake.
+- Improved: when Kiki isn't sure who should take a step, the plan card says so and offers a one-tap button to hand it to the other likely member.
+- Improved: Kiki now gives work that is close to a member's area to that member instead of hiring someone new, and splits a message with two different jobs between the right members.
+- Improved: Kiki now sees your whole team when choosing who should do a job, instead of a pre-filtered shortlist.
+
 ## 0.10.16 — 2026-12-07
 - Changed: Every file card in chat — documents, images, videos, web pages and PDFs — now has the same 4:3 shape, four to a row, with a preview on top and the name below. Click any card to open it.
 
