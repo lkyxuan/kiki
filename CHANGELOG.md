@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.4 — 2026-12-07
+- Fixed: Kiki pictures in members' designs no longer come out stretched, and members now find her current half-body look in the brand image folder.
+
 ## 1.0.3 — 2026-12-07
 - Fixed: a finished report no longer repeats itself: file paths already shown as cards are hidden, and the "Details" fold no longer copies the full report shown right above it.
 - Fixed: when you talk to a member directly and it answers in English, the answer is now shown in your language.
