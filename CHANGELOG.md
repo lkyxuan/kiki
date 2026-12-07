@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.6 — 2026-12-07
+- Added: if several computers run Kiki, the Mac app remembers each one you connect to; switch, rename or remove them in Settings › Remote Access or the Kiki › Switch To menu.
+
 ## 1.0.5 — 2026-12-07
 - Improved: the first-run "Want Kiki by your side?" screen now shows large previews: Kiki's full portrait and the simple four-column layout.
 
