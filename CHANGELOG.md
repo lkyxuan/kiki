@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.19 — 2026-12-07
+- Changed: new members are named after real job titles (like "Designer" or "Network Administrator") instead of getting a random suffix.
+
 ## 0.10.18 — 2026-12-07
 - Improved: when a message comes in from WeChat, Feishu, a schedule or a webhook and Kiki isn't sure who should take it, the work still starts right away, and a card in Kiki lets you hand it to her second choice instead.
 
