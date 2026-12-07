@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.9 — 2026-12-08
+- Removed: the old-look Kiki pictures are no longer in the brand image folder, so members only pick her current look.
+
 ## 1.0.8 — 2026-12-07
 - Fixed: When Kiki hands off a task, the flying card now lands on the member's tile even if the "in progress" row redraws during the flight.
 
