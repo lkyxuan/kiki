@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.16 — 2026-12-07
+- Changed: Every file card in chat — documents, images, videos, web pages and PDFs — now has the same 4:3 shape, four to a row, with a preview on top and the name below. Click any card to open it.
+
 ## 0.10.15 — 2026-12-07
 - Improved: the Settings button at the bottom of the left column now sits right above the status bar instead of floating with a gap.
 
