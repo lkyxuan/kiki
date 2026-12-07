@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 0.10.20 — 2026-12-07
+- Changed: the intro and update sounds are now off by default (turn them on under View → Intro & Update Sound).
+
 ## 0.10.19 — 2026-12-07
 - Changed: new members are named after real job titles (like "Designer" or "Network Administrator") instead of getting a random suffix.
 
