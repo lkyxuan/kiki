@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.14 — 2026-12-08
+- Added: The third column can now be split top and bottom: drag a tab to the lower half of a pane (or right-click it and choose "Open in a pane below"), drag the divider to resize, and right-click "Merge into the pane above" to undo. The top pane is the main one, so files you open from a conversation still land there.
+- Fixed: The member name at the top of a conversation can now be clicked to open that member's card in the roster.
+- Fixed: The back arrow in a conversation now returns to the member's page instead of opening the same conversation list a second time in the third column.
+- Improved: On a member's page, the third column now gathers what needs you and everything the member has delivered across all of its conversations; each item shows which conversation it came from and opens it.
+- Added: Click a skill in a member's settings column to view the whole skill folder (its instructions, scripts and references) in the third column. Ask the member in the conversation to change it.
+
 ## 1.0.13 — 2026-12-08
 - Improved: Kiki keeps the whole team list in a fixed place, so each message costs less while she still picks from everyone.
 
