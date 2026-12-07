@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.15 — 2026-12-08
+- Improved: when HR hires a member it also writes a fuller, hidden description of what that member does and does not handle, and tells nearby members to pass that kind of work along, so Kiki picks the right member more often.
+- Improved: Kiki keeps the whole team list in a fixed place, so each message costs less while she still picks from everyone.
+
 ## 1.0.14 — 2026-12-08
 - Added: The third column can now be split top and bottom: drag a tab to the lower half of a pane (or right-click it and choose "Open in a pane below"), drag the divider to resize, and right-click "Merge into the pane above" to undo. The top pane is the main one, so files you open from a conversation still land there.
 - Fixed: The member name at the top of a conversation can now be clicked to open that member's card in the roster.
