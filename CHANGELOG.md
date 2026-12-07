@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.3 — 2026-12-07
+- Fixed: a finished report no longer repeats itself: file paths already shown as cards are hidden, and the "Details" fold no longer copies the full report shown right above it.
+- Fixed: when you talk to a member directly and it answers in English, the answer is now shown in your language.
+
 ## 1.0.2 — 2026-12-07
 - Fixed: Granting Full Disk Access now brings System Settings to the front with Finder beside it, explains what to drag, and shows "on" by itself once you switch it on.
 
