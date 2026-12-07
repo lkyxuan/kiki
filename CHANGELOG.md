@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.19 — 2026-12-08
+- Changed: Usage is no longer a team member. Ask Kiki how much AI has cost or how much quota is left and it checks directly; the usage page and overview card stay the same.
+
 ## 1.0.18 — 2026-12-08
 - Changed: the Trace timeline now places each card at the real time it was opened, on a hash-chain spine with block heights; cards fill from the left and long chains wrap back, with a thin line showing how long each task took.
 
