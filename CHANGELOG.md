@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.20 — 2026-12-08
+- Changed: the Trace timeline now shows every card. Stacks and "collapse" are gone; when many cards open at the same moment, the canvas extends to the right and scrolls sideways, with the time column pinned on the left.
+- Fixed: Trace no longer lists almost every outside-agent change under "Usage". Usage's own background data no longer counts as a file change, and outside-change cards now show the outside agent's name.
+
 ## 1.0.19 — 2026-12-08
 - Changed: Usage is no longer a team member. Ask Kiki how much AI has cost or how much quota is left and it checks directly; the usage page and overview card stay the same.
 
