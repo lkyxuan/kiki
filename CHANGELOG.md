@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.24 — 2026-12-10
+- Improved: the Kiki page now uses clear, professional wording — the right column is titled "Pending", card hints read like "Plan ready for approval", and leftover internal labels and English tags are gone.
+
 ## 1.0.23 — 2026-12-10
 - Fixed: The glow in Kiki's palm now sits on her hand in all 48 looks, instead of floating near her ear in the new ones.
 
