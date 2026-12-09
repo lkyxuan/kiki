@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.23 — 2026-12-10
+- Fixed: The glow in Kiki's palm now sits on her hand in all 48 looks, instead of floating near her ear in the new ones.
+
 ## 1.0.22 — 2026-12-09
 - Improved: The Kiki page's right column is now a living storyboard: each item waiting for you is a comic panel where Kiki acts it out, with the member's name as a byline. Only Kiki appears on the page now (no member standees, no extra seated Kiki), and the middle column keeps your recent conversation visible.
 
