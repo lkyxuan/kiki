@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.54 — 2026-12-11
+- Changed: when a member starts a new job, it now picks the tools and skills it needs itself, using its own model and looking at everything it can use, instead of Kiki choosing for it with a small model. The picking stays out of the work conversation.
+
 ## 1.0.53 — 2026-12-11
 - Added: The screen viewer for an Orca terminal now has an "Open in Orca" button that brings that terminal to the front.
 
