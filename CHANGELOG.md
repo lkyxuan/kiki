@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.26 — 2026-12-10
+- Improved: agents you run in herdr now show their new status on Kiki right away instead of a few seconds later, and Kiki reads and types into herdr panes faster.
+
 ## 1.0.25 — 2026-12-10
 - Changed: your own messages in the Kiki page conversation no longer carry a "You" label; they are already set apart on the right.
 
