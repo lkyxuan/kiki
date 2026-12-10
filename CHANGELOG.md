@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.60 — 2026-12-11
+- Changed: Kiki and member conversations no longer make an extra AI call after every reply to decide whether a card is needed; only outside coding sessions still do.
+
 ## 1.0.59 — 2026-12-11
 - Added: Settings › Toolbox now also finds the skills and MCP servers you set up in Alma, Cherry Studio and GitHub Copilot (CLI and VS Code). They are listed read-only; keys and tokens are never read.
 
