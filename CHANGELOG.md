@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.42 — 2026-12-10
+- Fixed: The Mac app's "Connect to…" now works with the remote relay: paste the pairing address from your other Kiki and it connects without Tailscale.
+
 ## 1.0.41 — 2026-12-10
 - Added: sharing a member as a .kiki file now takes its recurring schedules along, and they are set up when someone installs it.
 
