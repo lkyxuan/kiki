@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.47 — 2026-12-11
+- Changed: deleted conversations, removed members, replaced themes and delete backups now stay in the trash for 30 days, then are removed for good. Things already in the trash get the full 30 days from this update.
+
 ## 1.0.46 — 2026-12-11
 - Added: for big new work, Kiki can have a few members discuss it in rounds before anyone starts. The confirm card shows how many rounds and who joins round 1, and when the discussion settles on a plan you confirm it again before work begins.
 
