@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.32 — 2026-12-10
+- Improved: agents running in Rex now show up and update on their cards right away, and quick turns between checks are no longer missed.
+
 ## 1.0.31 — 2026-12-10
 - Changed: adding a line to something Kiki is already working on goes straight to that conversation, without asking you to confirm a plan again.
 - Changed: while a plan is waiting for your OK, whatever you type below counts as your change to that plan instead of starting a new task.
