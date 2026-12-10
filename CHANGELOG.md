@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.58 — 2026-12-11
+- Added: Space now has a "Background automations" tile listing every background job, including the ones that are off, with when it runs, the estimated daily cost, recent runs and an on/off switch (the same one as in Settings).
+- Added: each background job can show its prompt; the part that decides what to report can be edited or restored to the default, while the output format stays read-only.
+
 ## 1.0.57 — 2026-12-11
 - Fixed: Results handed to a member by name, and suggestions you send to a member with "Do it", now start a fresh conversation or reach you, instead of disappearing into an old conversation nobody opens.
 
