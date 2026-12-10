@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.29 — 2026-12-10
+- Added: Outside agents on another computer (like a MacBook) now send their full conversation to Kiki, not just their status.
+- Added: When Kiki starts Codex on this computer, Kiki now sees every command and file edit Codex makes on its own (it only watches; Codex keeps its own rules).
+
 ## 1.0.28 — 2026-12-10
 - Security: when a webhook starts a job, what it brings in is treated as outside content, so sending things out from that job gets the same extra check as after reading a web page.
 
