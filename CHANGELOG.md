@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.48 — 2026-12-11
+- Changed: messages from connected outside agents that couldn't be routed now show up with your other to-dos instead of a separate panel.
+- Fixed: the desk pet now stays up to date even when the Kiki window isn't open.
+- Changed: WeChat and Feishu alerts for approvals, outside agents and paused browsers are sent only while you're away from the computer, and any still waiting are sent once when you step away.
+
 ## 1.0.47 — 2026-12-11
 - Changed: deleted conversations, removed members, replaced themes and delete backups now stay in the trash for 30 days, then are removed for good. Things already in the trash get the full 30 days from this update.
 
