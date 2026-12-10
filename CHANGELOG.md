@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.33 — 2026-12-10
+- Changed: members now ask a model from another company to review their work themselves before handing it in, and decide what to fix. Work is no longer sent back automatically, and each job gets at most one such check.
+
 ## 1.0.32 — 2026-12-10
 - Improved: agents running in Rex now show up and update on their cards right away, and quick turns between checks are no longer missed.
 
