@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.49 — 2026-12-11
+- Improved: the first-run "pick a brain" page now lists what you can use right away first (Codex / ChatGPT subscription on top), and moves agents that can't be used yet to the bottom with what's missing.
+
 ## 1.0.48 — 2026-12-11
 - Changed: messages from connected outside agents that couldn't be routed now show up with your other to-dos instead of a separate panel.
 - Fixed: the desk pet now stays up to date even when the Kiki window isn't open.
