@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.51 — 2026-12-11
+- Added: typing @ in the message box pops up a member list; keep typing to filter by name, pinyin initials or what a member handles, then press Enter to pick.
+
 ## 1.0.50 — 2026-12-11
 - Changed: when a member starts a job, Kiki no longer makes an extra model call to pick background from older work; the member looks up past results itself when it needs them, and anything Kiki points to is still passed along.
 
