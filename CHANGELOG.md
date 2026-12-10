@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.55 — 2026-12-11
+- Fixed: Kiki no longer mistakes a Rex you installed yourself, in the same place as one Kiki removed, for its own copy.
+
 ## 1.0.54 — 2026-12-11
 - Changed: when a member starts a new job, it now picks the tools and skills it needs itself, using its own model and looking at everything it can use, instead of Kiki choosing for it with a small model. The picking stays out of the work conversation.
 
