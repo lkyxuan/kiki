@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.64 — 2026-12-11
+- Added: when a member hands in finished work, it now scores itself against its "What good looks like" section (met, partly met or not met, with one line why). You can see and change the score in the right panel, and each member shows its last 30 days of scores.
+
 ## 1.0.63 — 2026-12-11
 - Added: members can work on another computer that you added to Rex through Tailscale or pairing, not only over SSH.
 - Added: In Settings › Toolbox you can now open one of Kiki's own MCP servers and tick which members may use it, the same way as library skills.
