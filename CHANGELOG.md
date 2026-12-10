@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.27 — 2026-12-10
+- Changed: the description you write for a member is now saved exactly as you typed it, without a background AI rewrite.
+
 ## 1.0.26 — 2026-12-10
 - Improved: agents you run in herdr now show their new status on Kiki right away instead of a few seconds later, and Kiki reads and types into herdr panes faster.
 
