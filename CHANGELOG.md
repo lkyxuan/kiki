@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.52 — 2026-12-11
+- Improved: work done by agents running on Codex now shows how many tokens it used and what it cost (estimated when you are signed in with ChatGPT), and counts toward the agent's spend limit.
+
 ## 1.0.51 — 2026-12-11
 - Added: typing @ in the message box pops up a member list; keep typing to filter by name, pinyin initials or what a member handles, then press Enter to pick.
 
