@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.37 — 2026-12-10
+- Added: members now keep watching pull requests they open on repositories you don't administer, by checking GitHub every couple of minutes.
+- Fixed: CI results on pull requests opened from a fork are now recognized.
+
 ## 1.0.36 — 2026-12-10
 - Fixed: the desk pet bubble and the menu bar no longer pop up a member's question before it has been written in your language.
 - Added: a member's page now says whose rules it follows and which of the five basic messages (take a job, hand in, stuck, ask approval, ask you) its engine supports.
