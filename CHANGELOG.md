@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.39 — 2026-12-10
+- Changed: a webhook set up by a member can now go to a specific ongoing conversation, or be left unassigned so Kiki reads each event and hands it to the right member.
+
 ## 1.0.38 — 2026-12-10
 - Changed: before a member sends an email or message that sets up a time for you, it now registers that time with Kiki, and Kiki checks it against your schedule without asking an AI model to read the message. A message that names a specific date and time is held until the member registers it.
 - Removed: the on/off switch for the meeting-time check in Settings › Capabilities; the check is now built in and always on.
