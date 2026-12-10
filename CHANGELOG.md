@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.53 — 2026-12-11
+- Added: The screen viewer for an Orca terminal now has an "Open in Orca" button that brings that terminal to the front.
+
 ## 1.0.52 — 2026-12-11
 - Improved: work done by agents running on Codex now shows how many tokens it used and what it cost (estimated when you are signed in with ChatGPT), and counts toward the agent's spend limit.
 
