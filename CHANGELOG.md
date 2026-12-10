@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.28 — 2026-12-10
+- Security: when a webhook starts a job, what it brings in is treated as outside content, so sending things out from that job gets the same extra check as after reading a web page.
+
 ## 1.0.27 — 2026-12-10
 - Changed: the description you write for a member is now saved exactly as you typed it, without a background AI rewrite.
 
