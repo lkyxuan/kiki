@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.40 — 2026-12-10
+- Changed: Settings › Auto-approve › Trusted sources now lists every source in one searchable list: connected agents with on/off switches, AI apps you can connect right there with one click, and sources like WeChat and email that are always treated as outside messages, with the reason for each.
+
 ## 1.0.39 — 2026-12-10
 - Changed: a webhook set up by a member can now go to a specific ongoing conversation, or be left unassigned so Kiki reads each event and hands it to the right member.
 
