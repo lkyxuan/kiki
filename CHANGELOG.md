@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.35 — 2026-12-10
+- Added: Agents can now click a spot on a screenshot in the built-in browser too, for buttons that cannot be found by name.
+- Changed: Kiki and member conversations no longer make an extra AI call after every reply to write a one-line summary; Kiki finds conversations by their title and your latest words instead.
+
 ## 1.0.34 — 2026-12-10
 - Changed: a member's "On hand" tab in the roster now lists the jobs handed to that member, grouped by what needs you, what is running and what is done.
 
