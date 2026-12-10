@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.65 — 2026-12-11
+- Improved: usage now includes Claude desktop app tasks that run on this Mac, and Codex's remaining quota is checked live instead of only from your last Codex session.
+
 ## 1.0.64 — 2026-12-11
 - Added: when a member hands in finished work, it now scores itself against its "What good looks like" section (met, partly met or not met, with one line why). You can see and change the score in the right panel, and each member shows its last 30 days of scores.
 
