@@ -6,6 +6,12 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.61 — 2026-12-11
+- Added: if Kiki's background service quits unexpectedly, Kiki asks after restarting whether to send a report.
+- Added: Settings › Report a problem now lists your past reports and whether they've been handled.
+- Improved: reports made while offline wait in an outbox and are sent automatically once you're back online.
+- Improved: the same crash reported by several people is grouped under one report.
+
 ## 1.0.60 — 2026-12-11
 - Changed: Kiki and member conversations no longer make an extra AI call after every reply to decide whether a card is needed; only outside coding sessions still do.
 
