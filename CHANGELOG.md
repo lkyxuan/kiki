@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.45 — 2026-12-10
+- Added: A theme pack can now build on one of the built-in styles (Ink or Nocturne) by naming it in theme.json, and only change what it wants.
+
 ## 1.0.44 — 2026-12-10
 - Changed: looking up past work now covers the whole history, not just the last two months; finding a job, seeing everything done for it, and what's still open all live in that one lookup now (the ledger tool keeps only its summary).
 
