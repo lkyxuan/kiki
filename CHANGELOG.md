@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.63 — 2026-12-11
+- Added: members can work on another computer that you added to Rex through Tailscale or pairing, not only over SSH.
+- Added: In Settings › Toolbox you can now open one of Kiki's own MCP servers and tick which members may use it, the same way as library skills.
+
 ## 1.0.62 — 2026-12-11
 - Changed: members now write down what they learn while they work (your corrections, your preferences, non-obvious findings) instead of Kiki reviewing every finished task with an extra model call afterwards. You can turn it off in Settings › Capabilities.
 
