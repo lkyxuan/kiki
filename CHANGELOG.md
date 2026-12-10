@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.34 — 2026-12-10
+- Changed: a member's "On hand" tab in the roster now lists the jobs handed to that member, grouped by what needs you, what is running and what is done.
+
 ## 1.0.33 — 2026-12-10
 - Changed: members now ask a model from another company to review their work themselves before handing it in, and decide what to fix. Work is no longer sent back automatically, and each job gets at most one such check.
 
