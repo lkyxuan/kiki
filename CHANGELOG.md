@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.59 — 2026-12-11
+- Added: Settings › Toolbox now also finds the skills and MCP servers you set up in Alma, Cherry Studio and GitHub Copilot (CLI and VS Code). They are listed read-only; keys and tokens are never read.
+
 ## 1.0.58 — 2026-12-11
 - Added: Space now has a "Background automations" tile listing every background job, including the ones that are off, with when it runs, the estimated daily cost, recent runs and an on/off switch (the same one as in Settings).
 - Added: each background job can show its prompt; the part that decides what to report can be edited or restored to the default, while the output format stays read-only.
