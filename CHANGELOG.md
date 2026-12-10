@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.46 — 2026-12-11
+- Added: for big new work, Kiki can have a few members discuss it in rounds before anyone starts. The confirm card shows how many rounds and who joins round 1, and when the discussion settles on a plan you confirm it again before work begins.
+
 ## 1.0.45 — 2026-12-10
 - Added: A theme pack can now build on one of the built-in styles (Ink or Nocturne) by naming it in theme.json, and only change what it wants.
 
