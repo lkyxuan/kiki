@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.56 — 2026-12-11
+- Security: remote relay connections are now end-to-end encrypted. Your phone and your computer swap keys when you scan the pairing code, so the relay only forwards encrypted data and cannot read it. Devices paired before this update keep working; scan a new pairing code on them to switch to encryption.
+
 ## 1.0.55 — 2026-12-11
 - Fixed: Kiki no longer mistakes a Rex you installed yourself, in the same place as one Kiki removed, for its own copy.
 
