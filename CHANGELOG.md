@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.62 — 2026-12-11
+- Changed: members now write down what they learn while they work (your corrections, your preferences, non-obvious findings) instead of Kiki reviewing every finished task with an extra model call afterwards. You can turn it off in Settings › Capabilities.
+
 ## 1.0.61 — 2026-12-11
 - Added: if Kiki's background service quits unexpectedly, Kiki asks after restarting whether to send a report.
 - Added: Settings › Report a problem now lists your past reports and whether they've been handled.
