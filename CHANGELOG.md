@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.93 — 2026-12-11
+- Changed: The task board, the daily report and the remote screen view no longer pop up over the page. They open in the right-hand column (the space's detail column, or the work column beside a conversation), and the task board stacks its sections top to bottom so you can fold the ones you don't need.
+
 ## 1.0.92 — 2026-12-11
 - Added: right after you type to Kiki, she answers with a short line that restates what you asked, before the full reply arrives.
 
