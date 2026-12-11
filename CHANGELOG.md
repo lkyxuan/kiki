@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.88 — 2026-12-11
+- Improved: Settings › Abilities puts what you use on the left and the background jobs that cost money on the right on large screens, with on/off counts in the page header.
+- Improved: Settings › Software update shows the update controls on the left and what changed on the right on large screens, with the update status in the page header.
+
 ## 1.0.87 — 2026-12-11
 - Changed: Settings now opens as its own page beside the left sidebar instead of a floating window; clicking anything in the sidebar takes you there directly.
 - Changed: Documents you open now stay inside the side panel on smaller windows too, instead of popping up over everything.
