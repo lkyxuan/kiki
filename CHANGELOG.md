@@ -6,6 +6,14 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.74 — 2026-12-11
+- Improved: Settings uses the full window with a cleaner layout; the General page now shows language, Mac permissions and optional components side by side.
+- Improved: Toggle switches in Settings now use the same rounded-corner shape as every other box instead of a pill, and turn brand orange when on.
+- Improved: Settings › Appearance shows a live preview of how Kiki looks next to the switches, grouped into basics, front desk, and motion and sound.
+- Improved: Settings › Models puts the harness and accounts on the left and per-task models on the right, with long explanations tucked behind a help button.
+- Improved: Settings › Providers is laid out for wide screens: a slim overview strip, the provider list on the left, and the connection details next to the model list instead of one long column.
+- Improved: Settings › Toolbox uses the full width on large screens: the catalog on the left, and per-turn token load, MCP servers and pi extensions on the right where they stay in view.
+
 ## 1.0.73 — 2026-12-11
 - Fixed: the ChatGPT and Codex sign-in steps now say "the computer running Kiki" instead of assuming a Mac mini.
 
