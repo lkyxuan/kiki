@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.97 — 2026-12-11
+- Added: Kiki can use an outside memory service instead of its own: pick one of Supermemory, Mem0, Honcho, Cognee, Hindsight, OpenViking, Zep or MemOS under Settings › Providers › Memory and paste its key. Agents then save what they learn there and search it when they look up past work; anything that comes back is treated as reference, not instructions. Facts about you stay on this computer.
+
 ## 1.0.96 — 2026-12-11
 - Added: A Library page in the sidebar to browse each project's reference material, approve what Kiki wants to add, restore old versions and drop in new files.
 
