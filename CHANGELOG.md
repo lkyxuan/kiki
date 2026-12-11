@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.87 — 2026-12-11
+- Changed: Settings now opens as its own page beside the left sidebar instead of a floating window; clicking anything in the sidebar takes you there directly.
+- Changed: Documents you open now stay inside the side panel on smaller windows too, instead of popping up over everything.
+
 ## 1.0.86 — 2026-12-11
 - Improved: Settings › Browser shows built-in browsers and Chrome extensions side by side on large screens, with setup steps moved below the connected list.
 
