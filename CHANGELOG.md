@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.77 — 2026-12-11
+- Fixed: on a busy Mac, connecting a tool through MCP or choosing "another computer" during setup now always opens the conversation that handles it.
+
 ## 1.0.76 — 2026-12-11
 - Fixed: Pending cards on the Kiki page now show each agent's own logo (Claude Code, Antigravity, Codex, Gemini CLI, WorkBuddy…) before its name instead of a plain colored dot.
 - Improved: Settings › Usage shows Kiki's own spending and external agents side by side on large screens, with today's totals in the page header.
