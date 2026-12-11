@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.70 — 2026-12-11
+- Added: when a coding agent member works in a project folder, the work panel now has a "Changes" tab (every changed file, click to see the diff, copy as a patch) and a "Files" tab to browse the folder read-only. The right panel shows the project folder and branch, and you can change the permission level for just this conversation.
+- Changed: CI status for a member's pull request no longer pops up over the conversation. Clicking the CI badge opens it at the top of the "Changes" tab, or in the right panel when there is no Changes tab.
+
 ## 1.0.69 — 2026-12-11
 - Added: when you ask about past work and the exact words are forgotten, Kiki and agents can now find it by meaning, closest first (uses the local search model from Add-ons if installed).
 
