@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.100 — 2026-12-11
+- Fixed: the last few updates (sharper Kiki animations and backgrounds, the materials page, external memory providers, the terminal tab) could not be packaged because the installer disk image ran out of room; they now ship together in this version.
+
 ## 1.0.99 — 2026-12-11
 - Changed: the download is small again. On first launch Kiki shows an install screen with a progress bar and downloads the HD portraits, backgrounds and animations (about 2GB). You can keep setting up while it installs, and Kiki switches to HD automatically when it finishes. Interrupted downloads resume where they stopped.
 
