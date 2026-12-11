@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.67 — 2026-12-11
+- Improved: things you ask Kiki for on WeChat or Feishu now get the same plan check as in the app. Kiki sends the plan there; reply "ok" to start, "skip" to drop it, or say what to change.
+- Fixed: when two "What should I change?" questions are open at once, what you type now answers the newest one instead of starting a new task.
+
 ## 1.0.66 — 2026-12-11
 - Added: MCP servers you set up in Claude Code, Claude Desktop, Cursor, Gemini, Windsurf, Alma or Copilot can now be connected to Kiki from Settings › Toolbox. Kiki only remembers which server you picked: it reads the keys from that app's settings each time a chat starts and never copies them.
 
