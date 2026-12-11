@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.79 — 2026-12-11
+- Added: a per-project library. Put reference files in a folder named after the project inside the library folder of your Kiki data, and agents on that project get a list of them when they start a job and read what they need. Agents can read the library but not change it: when something there is out of date, they say so in their hand-in and Kiki files the new version (the old one is kept). Anything prepared after reading web pages waits for your OK on a card first.
+
 ## 1.0.78 — 2026-12-11
 - Changed: the middle of the Kiki page now only shows your conversation; things waiting on you are listed only in the To do panel on the right.
 
