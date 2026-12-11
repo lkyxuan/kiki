@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.89 — 2026-12-11
+- Changed: To-do details, external agent reports and full notice cards no longer pop up over the window: they open in the Space page's right column, or in the work column next to the chat.
+
 ## 1.0.88 — 2026-12-11
 - Improved: Settings › Abilities puts what you use on the left and the background jobs that cost money on the right on large screens, with on/off counts in the page header.
 - Improved: Settings › Software update shows the update controls on the left and what changed on the right on large screens, with the update status in the page header.
