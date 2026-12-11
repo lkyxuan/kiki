@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.102 — 2026-12-11
+- Added: Cloud backup. In Settings › Providers › Tools, add your own Cloudflare R2 or S3 bucket and Kiki backs up your agents, memory, conversations and settings every night, encrypted on this Mac with a 12-word recovery code first. Keys and sign-ins are never backed up. On a new Mac, enter the recovery code to restore the latest backup or any of the last 14 days.
+
 ## 1.0.101 — 2026-12-11
 - Added: a "Browser" tab in the work panel shows the screenshots a member took in this conversation, newest first, and the settings column now ends with one line: what this conversation has cost and how long it has actually been working.
 - Fixed: the "Terminal" tab sometimes waited over 3 seconds between refreshes, and both tabs now appear without waiting for the work panel to redraw.
