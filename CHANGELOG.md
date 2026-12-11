@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.71 — 2026-12-11
+- Changed: when a member can't go on, the choices on its card are the ways forward it suggests itself, with its recommendation, instead of buttons guessed separately.
+- Removed: the "suggest options when stuck" background job and its model setting.
+
 ## 1.0.70 — 2026-12-11
 - Added: when a coding agent member works in a project folder, the work panel now has a "Changes" tab (every changed file, click to see the diff, copy as a patch) and a "Files" tab to browse the folder read-only. The right panel shows the project folder and branch, and you can change the permission level for just this conversation.
 - Changed: CI status for a member's pull request no longer pops up over the conversation. Clicking the CI badge opens it at the top of the "Changes" tab, or in the right panel when there is no Changes tab.
