@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.91 — 2026-12-11
+- Changed: when a member asks to be woken up later, its job now stays "in progress" until the time comes, instead of showing as waiting.
+- Fixed: a wake-up that comes due while Kiki is still starting is no longer lost; it is delivered a moment later.
+
 ## 1.0.90 — 2026-12-11
 - Added: a "What it remembers" tab on each member's page in the roster. You can see what the member learned and the procedures it wrote for itself, edit or delete any of them, and undo a delete. Each section says whether it is loaded into every task or only read when needed.
 
