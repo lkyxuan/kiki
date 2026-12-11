@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.73 — 2026-12-11
+- Fixed: the ChatGPT and Codex sign-in steps now say "the computer running Kiki" instead of assuming a Mac mini.
+
 ## 1.0.72 — 2026-12-11
 - Added: before a coding agent member changes your project folder, Kiki saves a copy. Under each of your messages you can click "Go back to before this turn". A "Restore point" tab opens in the work panel and lists every file that will be put back or deleted, grouped by folder, with filters and the member who changed each file. Confirm to put the folder back. You can undo the rollback the same way.
 
