@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.85 — 2026-12-11
+- Improved: Settings › Remote access splits outgoing connections (other computers, T3 Code) and incoming ones (relay, Tailscale) into two columns on large screens, with their status in the page header.
+
 ## 1.0.84 — 2026-12-11
 - Fixed: The usage tracker's background process now quits on its own when Kiki is force-quit, instead of lingering and re-reading usage every minute.
 
