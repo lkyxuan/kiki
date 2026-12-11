@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.82 — 2026-12-11
+- Improved: Settings › Auto-approve puts the rules on the left and outgoing limits and the activity log on the right on large screens, with a summary in the page header.
+
 ## 1.0.81 — 2026-12-11
 - Fixed: Settings › Providers no longer closes the "type model names by hand" box or clears what you typed in a custom provider's form when the page refreshes.
 - Fixed: members no longer keep a hidden main chat. The member page opens a new task directly, members lose the "clear main chat" menu item, and old member main chats are kept as regular past chats (or moved to trash if empty) when Kiki starts.
