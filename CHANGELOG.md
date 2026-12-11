@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.72 — 2026-12-11
+- Added: before a coding agent member changes your project folder, Kiki saves a copy. Under each of your messages you can click "Go back to before this turn". A "Restore point" tab opens in the work panel and lists every file that will be put back or deleted, grouped by folder, with filters and the member who changed each file. Confirm to put the folder back. You can undo the rollback the same way.
+
 ## 1.0.71 — 2026-12-11
 - Changed: when a member can't go on, the choices on its card are the ways forward it suggests itself, with its recommendation, instead of buttons guessed separately.
 - Removed: the "suggest options when stuck" background job and its model setting.
