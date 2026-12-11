@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.101 — 2026-12-11
+- Added: a "Browser" tab in the work panel shows the screenshots a member took in this conversation, newest first, and the settings column now ends with one line: what this conversation has cost and how long it has actually been working.
+- Fixed: the "Terminal" tab sometimes waited over 3 seconds between refreshes, and both tabs now appear without waiting for the work panel to redraw.
+
 ## 1.0.100 — 2026-12-11
 - Fixed: the last few updates (sharper Kiki animations and backgrounds, the materials page, external memory providers, the terminal tab) could not be packaged because the installer disk image ran out of room; they now ship together in this version.
 
