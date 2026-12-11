@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.69 — 2026-12-11
+- Added: when you ask about past work and the exact words are forgotten, Kiki and agents can now find it by meaning, closest first (uses the local search model from Add-ons if installed).
+
 ## 1.0.68 — 2026-12-11
 - Added: an optional weekly tidy-up of what members have written down: duplicates are merged and outdated lines removed, so every new job starts with shorter, truer notes. Turn it on in Settings.
 
