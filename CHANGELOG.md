@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.90 — 2026-12-11
+- Added: a "What it remembers" tab on each member's page in the roster. You can see what the member learned and the procedures it wrote for itself, edit or delete any of them, and undo a delete. Each section says whether it is loaded into every task or only read when needed.
+
 ## 1.0.89 — 2026-12-11
 - Changed: To-do details, external agent reports and full notice cards no longer pop up over the window: they open in the Space page's right column, or in the work column next to the chat.
 
