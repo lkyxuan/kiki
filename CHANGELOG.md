@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.84 — 2026-12-11
+- Fixed: The usage tracker's background process now quits on its own when Kiki is force-quit, instead of lingering and re-reading usage every minute.
+
 ## 1.0.83 — 2026-12-11
 - Improved: every Kiki picture is now super sharp on big and Retina screens: all 144 standees, the 48 main pictures and the time-of-day backgrounds were redrawn at twice the resolution and are stored without quality loss.
 
