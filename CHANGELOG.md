@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.75 — 2026-12-11
+- Improved: Kiki's plan now shows once, on the confirmation card. Her message above it just points you to the card.
+
 ## 1.0.74 — 2026-12-11
 - Improved: Settings uses the full window with a cleaner layout; the General page now shows language, Mac permissions and optional components side by side.
 - Improved: Toggle switches in Settings now use the same rounded-corner shape as every other box instead of a pill, and turn brand orange when on.
