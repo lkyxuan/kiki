@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.95 — 2026-12-11
+- Fixed: clicking into a field while a collapsible section is still opening no longer makes its contents jump or swallow your next click.
+
 ## 1.0.94 — 2026-12-11
 - Improved: Kiki's moving clips, the layered depth backgrounds and the animated backgrounds are now super sharp too, made for 2K and Retina screens.
 
