@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.92 — 2026-12-11
+- Added: right after you type to Kiki, she answers with a short line that restates what you asked, before the full reply arrives.
+
 ## 1.0.91 — 2026-12-11
 - Changed: when a member asks to be woken up later, its job now stays "in progress" until the time comes, instead of showing as waiting.
 - Fixed: a wake-up that comes due while Kiki is still starting is no longer lost; it is delivered a moment later.
