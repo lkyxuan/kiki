@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.104 — 2026-12-13
+- Improved: the Japanese interface now covers the newest screens too, including cloud backup, the status bar, the project library, background automations and bug report tracking.
+
 ## 1.0.103 — 2026-12-12
 - Fixed: pop-up notices now appear above open drop-down menus instead of hiding behind them, and full-screen windows such as the diagram viewer stack in the order you open them.
 
