@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.115 — 2026-12-14
+- Improved: when a member picks skills for a job, it now gets their full instructions up front instead of reading them first.
+
 ## 1.0.114 — 2026-12-14
 - Improved: Settings pages are shorter and plainer: repeated explanations, internal names and long notes were trimmed, with details moved behind the ? buttons.
 
