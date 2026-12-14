@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.1 — 2026-12-15
+- Fixed: WeChat and Feishu notifications follow your interface language instead of always using Chinese, and wait until the text has been written in your language before they go out.
+
 ## 1.1.0 — 2026-12-15
 - Fixed: question cards no longer stay up after the member has already moved on, and the card list, the review desk and the drawer now agree on what still needs you.
 - Fixed: the Kiki page no longer uses many gigabytes of memory and a full CPU core when lots of items are waiting for you. The small item tiles now use lighter pictures and stay still; only the main Kiki picture uses the ultra-sharp art.
