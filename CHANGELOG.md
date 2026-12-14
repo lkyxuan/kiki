@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.8 — 2026-12-15
+- Added: The Library page can now create a project, rename it, choose which members use it, and delete it, right on the page.
+
 ## 1.1.7 — 2026-12-15
 - Fixed: removed leftover code for an old wide-screen chat layout that no longer shows, so the chat page loads a little lighter.
 
