@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.2 — 2026-12-15
+- Fixed: moving between Kiki's page, all chats, member pages, a chat, and the Space/Roster/Trace/Settings pages now always lands on the right layout; clicking a chat in the left column from those pages opens it directly.
+
 ## 1.1.1 — 2026-12-15
 - Fixed: WeChat and Feishu notifications follow your interface language instead of always using Chinese, and wait until the text has been written in your language before they go out.
 
