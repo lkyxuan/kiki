@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.109 — 2026-12-14
+- Fixed: syncing your Claude cloud schedules now follows Settings › Models › Lightweight model (when it is a Claude model; otherwise Claude Code's default is used), instead of a hidden setting you could not change in the app.
+
 ## 1.0.108 — 2026-12-14
 - Added: the Mac app now shows a system notification when something new needs you while Kiki isn't in front; click it to jump straight to that conversation.
 - Improved: the Software Update page in Settings is shorter and clearer, and the header lines across all Settings pages now line up.
