@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.5 — 2026-12-15
+- Fixed: almost 500 more error messages and chat notice lines that still showed in Chinese in the English interface are now translated.
+
 ## 1.1.4 — 2026-12-15
 - Added: when a member stops to wait for you (a login, a step only you can do), its card can carry quick-answer buttons like "I've logged in" or "Skip this step"; tap one instead of typing.
 
