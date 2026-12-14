@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.4 — 2026-12-15
+- Added: when a member stops to wait for you (a login, a step only you can do), its card can carry quick-answer buttons like "I've logged in" or "Skip this step"; tap one instead of typing.
+
 ## 1.1.3 — 2026-12-15
 - Fixed: error messages in the app now show in your interface language instead of Chinese.
 - Added: if a reminder stays stuck without being written in your language for 10 minutes, Kiki asks whether to report it to the developers.
