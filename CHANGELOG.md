@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.110 — 2026-12-14
+- Changed: Kiki's helpers now have one official name per language, and @mentions work with any of them. The Chinese interface shows HR by its Chinese name again, and the discussion mode is now called Roundtable, with Kiki as its moderator.
+
 ## 1.0.109 — 2026-12-14
 - Fixed: syncing your Claude cloud schedules now follows Settings › Models › Lightweight model (when it is a Claude model; otherwise Claude Code's default is used), instead of a hidden setting you could not change in the app.
 
