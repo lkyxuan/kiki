@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.106 — 2026-12-14
+- Fixed: a cleanup job sent from a trusted outside agent with "@ops" (or the old name) now goes straight to Ops instead of HR, and HR no longer creates new members for work that came from outside messages.
+
 ## 1.0.105 — 2026-12-14
 - Changed: Settings › Browser now sends you to the Chrome Web Store to install the Kiki extension; the zip download stays as a fallback.
 
