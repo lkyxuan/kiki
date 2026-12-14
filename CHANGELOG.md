@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.6 — 2026-12-15
+- Fixed: reopening a member's conversation now reliably rewrites the parts that weren't written in your language yet.
+
 ## 1.1.5 — 2026-12-15
 - Fixed: almost 500 more error messages and chat notice lines that still showed in Chinese in the English interface are now translated.
 
