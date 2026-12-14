@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.117 — 2026-12-14
+- Fixed: with the app in English or Japanese, the notices in Kiki's chat ("is asking you", "background job is done / stopped"), the "what it's doing now" line, desk pet bubbles and Mac notifications no longer show Chinese sentences. Your own member and conversation names stay as you wrote them.
+- Changed: new conversations are now named in the app's language, not in whatever language your message happened to be in.
+
 ## 1.0.116 — 2026-12-14
 - Changed: dismissing a member now moves it straight to the trash and it can't be brought back. Storage is gone; members already in Storage move to the trash on the next start. Hire a new member if you need the role again.
 - Added: Settings › Capabilities lets you choose how many days dismissed members stay in the trash before they're deleted for good (30 by default).
