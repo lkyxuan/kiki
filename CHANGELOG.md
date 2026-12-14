@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.118 — 2026-12-14
+- Fixed: replying "go for it" or a similar OK while Kiki is already working on your request no longer starts the same request again, and Kiki no longer hires a second member that does the same job under a different name.
+
 ## 1.0.117 — 2026-12-14
 - Fixed: with the app in English or Japanese, the notices in Kiki's chat ("is asking you", "background job is done / stopped"), the "what it's doing now" line, desk pet bubbles and Mac notifications no longer show Chinese sentences. Your own member and conversation names stay as you wrote them.
 - Changed: new conversations are now named in the app's language, not in whatever language your message happened to be in.
