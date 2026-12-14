@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.3 — 2026-12-15
+- Fixed: error messages in the app now show in your interface language instead of Chinese.
+- Added: if a reminder stays stuck without being written in your language for 10 minutes, Kiki asks whether to report it to the developers.
+- Fixed: a few labels in the English interface (embedding model names, permission levels, the ledger page) were still in Chinese.
+- Fixed: The conversation that slides in from the right on the Space page now looks like every other conversation: status cards, the context line and the input box share the same width instead of stretching across the panel.
+- Fixed: A member's reply that was never put into your language no longer stays stuck as "There's no version of this in your language yet" — opening the conversation now writes it once, and every place that opens it shows the same text.
+
 ## 1.1.2 — 2026-12-15
 - Fixed: moving between Kiki's page, all chats, member pages, a chat, and the Space/Roster/Trace/Settings pages now always lands on the right layout; clicking a chat in the left column from those pages opens it directly.
 
