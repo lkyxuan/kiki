@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.113 — 2026-12-14
+- Changed: cards waiting for you now show only the buttons the agent sent with them; to open the conversation, use "Jump" at the top of the card. On the Kiki page each card shows its main button and how many more, and steps that can't be undone need a second click.
+
 ## 1.0.112 — 2026-12-14
 - Changed: Settings › Browsers now calls the Chrome extension by its new name, Kiki.
 - Removed: the "Open tasks" switch in Settings, which no longer did anything since agents stopped having a main conversation. Kiki conversations you opened by hand now get the same tools as Kiki's own: no running commands, editing files or MCP tools.
