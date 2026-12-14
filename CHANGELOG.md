@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.116 — 2026-12-14
+- Changed: dismissing a member now moves it straight to the trash and it can't be brought back. Storage is gone; members already in Storage move to the trash on the next start. Hire a new member if you need the role again.
+- Added: Settings › Capabilities lets you choose how many days dismissed members stay in the trash before they're deleted for good (30 by default).
+
 ## 1.0.115 — 2026-12-14
 - Improved: when a member picks skills for a job, it now gets their full instructions up front instead of reading them first.
 
