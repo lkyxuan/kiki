@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.0.120 — 2026-12-15
+- Fixed: in Settings › Software Update, the "App on this computer" heading now sits centered between its two divider lines.
+
 ## 1.0.119 — 2026-12-15
 - Fixed: with the Kiki character on, "All conversations" now opens the full conversation list instead of jumping back to the character page.
 
