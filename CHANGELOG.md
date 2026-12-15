@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.10 — 2026-12-15
+- Added: External memory can now run locally: in Settings › Providers › Memory, OpenViking has an "Install locally" button (about 1GB, Apple-chip Macs with macOS 14+).
+
 ## 1.1.9 — 2026-12-15
 - Fixed: when this Mac's Kiki and the remote Kiki are on different versions, Kiki now asks you to update on its own screen instead of a system dialog, and no longer flashes an old screen while the remote one updates.
 
