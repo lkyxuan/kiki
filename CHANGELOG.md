@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.29 — 2026-12-16
+- Added: a new Outside Agents page in Settings lists every AI tool Kiki knows, showing which are connected, which need one more step, which are not supported yet and which can't be connected; T3 Code now connects from here.
+
 ## 1.1.28 — 2026-12-16
 - Changed: when you ask Kiki for something, she now plans it and starts right away instead of waiting for you to confirm a plan card. She writes down who got each step, and anything that can't be undone (sending, paying, deleting) still asks you first. Set KIKI_CONFIRM_FIRST=1 to keep the old confirm card.
 
