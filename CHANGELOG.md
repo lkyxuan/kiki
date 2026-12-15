@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.16 — 2026-12-15
+- Added: GPT-6.3 Astra is now available when you sign in with your ChatGPT subscription or use an OpenAI key.
+- Added: you can sign in with a Google AI Ultra plan under Settings › Providers to use its Gemini models.
+
 ## 1.1.15 — 2026-12-15
 - Improved: when this Mac and the remote Kiki are on different versions, the update prompt is now a small dialog over Kiki's own window instead of a full page.
 
