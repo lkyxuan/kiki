@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.31 — 2026-12-16
+- Fixed: Kiki no longer freezes for a moment while it saves a backup before a member deletes files or rewrites git history.
+
 ## 1.1.30 — 2026-12-16
 - Changed: cards that need your decision in a chat now list one option per row, each with a short line on what happens if you pick it; steps that cannot be undone ask you to confirm at the bottom of the card.
 - Fixed: a card for a message waiting to be sent no longer says "NaN seconds".
