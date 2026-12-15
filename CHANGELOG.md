@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.24 — 2026-12-16
+- Fixed: when Kiki restarts in the background while a member is in the middle of a task, the member now picks the task back up by itself instead of stopping to ask you.
+
 ## 1.1.23 — 2026-12-16
 - Improved: when this Mac only shows a Kiki running on another computer, Kiki's own screens and built-in pictures now load from this Mac; only conversations and replies travel over the network.
 
