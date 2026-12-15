@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.28 — 2026-12-16
+- Changed: when you ask Kiki for something, she now plans it and starts right away instead of waiting for you to confirm a plan card. She writes down who got each step, and anything that can't be undone (sending, paying, deleting) still asks you first. Set KIKI_CONFIRM_FIRST=1 to keep the old confirm card.
+
 ## 1.1.27 — 2026-12-16
 - Fixed: the daily direction check no longer makes up suggestions when there is nothing worth suggesting. The Space now says "Nothing to suggest today", and on a quiet day with no new work the morning check is skipped and yesterday's suggestions stay.
 
