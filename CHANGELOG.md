@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.33 — 2026-12-16
+- Fixed: the "while you were away" summary no longer shows raw tags like `<details` in Kiki's speech bubble.
+- Fixed: pages and errors your phone sees through the remote relay now follow your language instead of always showing Chinese.
+
 ## 1.1.32 — 2026-12-16
 - Fixed: clicking an older screenshot in a session's Browser tab now always switches to it, even while the panel refreshes.
 
