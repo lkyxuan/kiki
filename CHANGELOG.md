@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.18 — 2026-12-15
+- Added: Korean, Spanish and French interface. Pick them in Settings › Language; Japanese gaps are filled in too.
+
+## 1.1.17 — 2026-12-15
+- Added: Space › Review suggestions — an optional weekly review (off by default) that reads the week's work and suggests up to 3 changes for what was redone often or cost a lot.
+- Added: Space › Tracked numbers — tell Kiki "keep an eye on X" and a member records it every day; each number shows its latest value, change and trend.
+
 ## 1.1.16 — 2026-12-15
 - Added: GPT-6.3 Astra is now available when you sign in with your ChatGPT subscription or use an OpenAI key.
 - Added: you can sign in with a Google AI Ultra plan under Settings › Providers to use its Gemini models.
