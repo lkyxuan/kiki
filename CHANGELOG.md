@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.11 — 2026-12-15
+- Fixed: A conversation now looks the same wherever you open it: the task view, the Space side panel and a card's "this part" view all show reminder cards and the live "working on…" line, and keep the stream in place while it refreshes.
+
 ## 1.1.10 — 2026-12-15
 - Added: External memory can now run locally: in Settings › Providers › Memory, OpenViking has an "Install locally" button (about 1GB, Apple-chip Macs with macOS 14+).
 
