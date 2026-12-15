@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.26 — 2026-12-16
+- Added: The welcome screen offers Japanese, Korean, Spanish and French, and the Mac menu bar and system dialogs now follow those languages too.
+
 ## 1.1.25 — 2026-12-16
 - Added: when this Mac only shows a Kiki running on another computer, it can install its own copy of the HD look (about 2.2 GB). Kiki asks once the first time you connect; afterwards portraits, backgrounds and the moving Kiki load from this Mac. Install or remove it any time from Kiki › HD Look on This Mac….
 
