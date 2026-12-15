@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.20 — 2026-12-15
+- Fixed: the version of a herdr you installed yourself now shows up in Add-ons even if your Mac was busy the first time Kiki checked.
+
 ## 1.1.19 — 2026-12-15
 - Improved: in Settings › Software Update, the version, date and "current" tag under "What changed in this version" are no longer crammed together.
 
