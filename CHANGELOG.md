@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.27 — 2026-12-16
+- Fixed: the daily direction check no longer makes up suggestions when there is nothing worth suggesting. The Space now says "Nothing to suggest today", and on a quiet day with no new work the morning check is skipped and yesterday's suggestions stay.
+
 ## 1.1.26 — 2026-12-16
 - Added: The welcome screen offers Japanese, Korean, Spanish and French, and the Mac menu bar and system dialogs now follow those languages too.
 
