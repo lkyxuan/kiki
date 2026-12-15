@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.30 — 2026-12-16
+- Changed: cards that need your decision in a chat now list one option per row, each with a short line on what happens if you pick it; steps that cannot be undone ask you to confirm at the bottom of the card.
+- Fixed: a card for a message waiting to be sent no longer says "NaN seconds".
+
 ## 1.1.29 — 2026-12-16
 - Added: a new Outside Agents page in Settings lists every AI tool Kiki knows, showing which are connected, which need one more step, which are not supported yet and which can't be connected; T3 Code now connects from here.
 
