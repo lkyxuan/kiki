@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.21 — 2026-12-15
+- Fixed: when Kiki runs Claude Code on its own Claude account, the Claude quota is no longer shown, because it could only show your personal Claude login's quota.
+- Fixed: clicking an older screenshot in a session's Browser tab no longer sometimes does nothing.
+- Fixed: When a member makes a cover or poster that stretches or squashes a picture of Kiki, the hand-in is now sent back with which picture is out of shape, so it gets fixed before you see it.
+
 ## 1.1.20 — 2026-12-15
 - Fixed: the version of a herdr you installed yourself now shows up in Add-ons even if your Mac was busy the first time Kiki checked.
 
