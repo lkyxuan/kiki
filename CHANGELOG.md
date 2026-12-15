@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.14 — 2026-12-15
+- Added: Back and forward buttons at the top of the window (and ⌘[ / ⌘]) that take you to the page you came from, remembering your last 20 pages, so you can always find your way back after opening Trace or a chat.
+
 ## 1.1.13 — 2026-12-15
 - Changed: When a member waits for something to be ready, Kiki now checks it after 1, 2, 3, 5, 8… minutes with no time limit, and asks you once a day whether to keep waiting.
 
