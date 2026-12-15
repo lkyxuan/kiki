@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.13 — 2026-12-15
+- Changed: When a member waits for something to be ready, Kiki now checks it after 1, 2, 3, 5, 8… minutes with no time limit, and asks you once a day whether to keep waiting.
+
 ## 1.1.12 — 2026-12-15
 - Fixed: In Trace, "View this conversation" now slides the real conversation in from the right, the same one you can type in, scrolled to where that ticket started, so you stay in Trace.
 
