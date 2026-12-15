@@ -6,6 +6,16 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.23 — 2026-12-16
+- Improved: when this Mac only shows a Kiki running on another computer, Kiki's own screens and built-in pictures now load from this Mac; only conversations and replies travel over the network.
+
+## 1.1.22 — 2026-12-16
+- Fixed: the back button no longer skips a page you moved on from right after opening it.
+- Fixed: when this Mac and the remote Kiki are on different versions, updating no longer flashes the remote computer's older screens; the window keeps its own screens, and "Not now" now says it will open the remote's own screens.
+- Added: in Kiki's main chat you can choose Auto, Roundtable or Do it for the next message, right in the input box.
+- Added: in a roundtable you can @ one member to tell only them; they get it now if they are writing, otherwise with the next round.
+- Added: a Compare tab shows a round's proposals side by side, and you can pick one for Kiki to build on.
+
 ## 1.1.21 — 2026-12-15
 - Fixed: when Kiki runs Claude Code on its own Claude account, the Claude quota is no longer shown, because it could only show your personal Claude login's quota.
 - Fixed: clicking an older screenshot in a session's Browser tab no longer sometimes does nothing.
