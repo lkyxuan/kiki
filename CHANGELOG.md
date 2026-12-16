@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.60 — 2026-12-16
+- Improved: when you (or an agent you trust) ask Kiki to tidy up old conversations, marking them done happens right away without a card; moving them to the trash still asks, now with "Always allow".
+- Fixed: tidying conversations no longer deletes one that is still working on a task, so no stray "stopped halfway" card appears afterwards.
+- Fixed: tasks sent in by a connected agent show their real title on cards instead of a cut-off header.
+
 ## 1.1.59 — 2026-12-16
 - Improved: the Kiki app now tells Kiki which computer you're on, so clicking an outside agent card opens it right there when the conversation is on this computer, and says which computer it's on when it isn't.
 - Fixed: when Kiki runs on another Mac, clicking an Antigravity card now opens Antigravity on the computer you're using instead of telling you to go to the other computer.
