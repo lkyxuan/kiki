@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.67 — 2026-12-16
+- Improved: The activity log now records which setting you changed and when (old and new value for ordinary settings). API keys and text you write are never recorded, only that they changed.
+
 ## 1.1.66 — 2026-12-16
 - Improved: The activity log now notes where each click and page error came from (this Mac, Kiki.app, a browser, Tailscale or a paired remote device), so problems can be traced to the right computer.
 
