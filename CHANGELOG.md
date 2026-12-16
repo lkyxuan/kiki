@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.49 — 2026-12-16
+- Added: agents running in cmux on this Mac now show up as cards in Kiki, with nothing to set up. You can see which ones are working, waiting for your approval, asking you something, or done, and click a card to jump to that pane in cmux.
+
 ## 1.1.48 — 2026-12-16
 - Fixed: Clicking "Mark done" on a card no longer needs several tries when Kiki is reached remotely or over a slow network; if it really didn't go through, you're told and the card comes back.
 - Fixed: Failed items under Risks in Space can now be marked done, and items whose conversation you deleted no longer linger there.
