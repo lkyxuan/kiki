@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.61 — 2026-12-16
+- Added: ask Kiki "why did that approval card pop up?" and she can now tell you why it appeared, why it only offered "allow once", and how it ended. These records stay on your Mac.
+
 ## 1.1.60 — 2026-12-16
 - Improved: when you (or an agent you trust) ask Kiki to tidy up old conversations, marking them done happens right away without a card; moving them to the trash still asks, now with "Always allow".
 - Fixed: tidying conversations no longer deletes one that is still working on a task, so no stray "stopped halfway" card appears afterwards.
