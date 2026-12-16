@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.59 — 2026-12-16
+- Improved: the Kiki app now tells Kiki which computer you're on, so clicking an outside agent card opens it right there when the conversation is on this computer, and says which computer it's on when it isn't.
+- Fixed: when Kiki runs on another Mac, clicking an Antigravity card now opens Antigravity on the computer you're using instead of telling you to go to the other computer.
+
 ## 1.1.58 — 2026-12-16
 - Fixed: conversations you moved to the trash or marked done no longer keep counting as "needs you" on the Kiki page; they stay visible in the history.
 
