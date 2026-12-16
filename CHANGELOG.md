@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.65 — 2026-12-16
+- Improved: to make bugs easier to track down, Kiki now also notes which buttons you click, which page you move to and any page errors in its local activity log. What you type is never recorded.
+
 ## 1.1.64 — 2026-12-16
 - Improved: when an agent already has other chats open, Kiki now decides herself whether new work continues one of them, using everything you two talked about, instead of a separate small model guessing from a few lines.
 
