@@ -6,6 +6,14 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.47 — 2026-12-16
+- Added: connect Augment (the auggie command line and its editor extensions) from Settings › Outside agents. Kiki shows a card while it works and when it finishes or hits an error.
+- Added: connect Cline (the VS Code extension) from Settings › Outside agents. Kiki shows a card when a Cline task starts, changes files, finishes or is cancelled. Hook scripts you already have are left alone.
+- Added: connect Goose (command line and app) from Settings › Outside agents. Kiki shows a card while it works and when it finishes; click it to pick the session up in Terminal.
+- Added: connect Junie (the JetBrains junie command line) from Settings › Outside agents. Kiki shows a card while it works, when it waits for your approval and when it finishes or hits an error; clicking the card continues it in Terminal.
+- Added: connect Trae and Trae CN from Settings › Outside agents. Kiki shows a card when it needs your approval, when it asks you something and when it finishes.
+- Fixed: when Trae imports your Claude Code hooks, its conversations no longer show up in Kiki as Claude Code.
+
 ## 1.1.46 — 2026-12-16
 - Added: connect the CodeBuddy command line from Settings › Outside agents. Kiki shows a card while it works, when it needs your approval, when it finishes and when it hits an error.
 
