@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.70 — 2026-12-17
+- Improved: in Space details, related cards now show who and where each one stopped, the layers you opened stack at the top so you can jump back to any of them, and Esc steps back one layer at a time.
+
 ## 1.1.69 — 2026-12-17
 - Improved: Report a Problem now includes the recent activity log (clicks, pages, errors, setting changes; nothing you typed) so developers can see what happened just before. You can preview it and uncheck it before sending.
 
