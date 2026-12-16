@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.62 — 2026-12-16
+- Fixed: Kiki no longer keeps refreshing and using more and more memory once around 200 outside agent cards are waiting for you.
+- Fixed: a remote device on a slow connection no longer makes Kiki on your Mac use up its memory.
+
 ## 1.1.61 — 2026-12-16
 - Added: ask Kiki "why did that approval card pop up?" and she can now tell you why it appeared, why it only offered "allow once", and how it ended. These records stay on your Mac.
 
