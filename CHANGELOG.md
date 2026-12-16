@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.38 — 2026-12-16
+- Added: newly released models now show up in the model menu without waiting for a Kiki update.
+
 ## 1.1.37 — 2026-12-16
 - Changed: when a task is split between several members, each conversation now gets its own card, so you can see which part is done and which is stuck. In Space, the details panel lists the other cards of the same task and you can step between them and back.
 - Fixed: the item details panel on the Space page shows the same card wherever you open it from, so external agent items always have a Mark done button.
