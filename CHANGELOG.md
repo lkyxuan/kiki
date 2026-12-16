@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.69 — 2026-12-17
+- Improved: Report a Problem now includes the recent activity log (clicks, pages, errors, setting changes; nothing you typed) so developers can see what happened just before. You can preview it and uncheck it before sending.
+
 ## 1.1.68 — 2026-12-16
 - Improved: Background warnings and errors are now also written to the activity log (server.log is unchanged), with repeated errors summarised, so problems are easier to trace.
 
