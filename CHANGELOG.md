@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.36 — 2026-12-16
+- Added: connect the Kimi Code desktop app from Settings › Outside agents. Kiki shows a card while it works, when it needs your approval, when it asks you something and when it finishes.
+- Added: Kiki now follows Agent conversations in the Kimi desktop app on this Mac, with nothing to set up. Ordinary Kimi chats are still not visible.
+
 ## 1.1.35 — 2026-12-16
 - Fixed: the Terminal tab keeps refreshing every 2 seconds even when reading the terminal is slow.
 
