@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.41 — 2026-12-16
+- Improved: Settings › External agents now says what we found for another 15 tools Kiki can't connect yet, and corrects why Doubao and Perplexity can't be connected.
+
 ## 1.1.40 — 2026-12-16
 - Added: Settings › Models has a new "Member default" row, so Kiki can use one model (say Sonnet) while members work with another. Members on Claude Code now default to Opus.
 
