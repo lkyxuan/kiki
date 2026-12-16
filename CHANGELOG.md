@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.64 — 2026-12-16
+- Improved: when an agent already has other chats open, Kiki now decides herself whether new work continues one of them, using everything you two talked about, instead of a separate small model guessing from a few lines.
+
 ## 1.1.63 — 2026-12-16
 - Fixed: in Space, clicking another item now closes the panel that was docked on the right, so the item you picked shows up instead of staying hidden underneath.
 - Fixed: the "send a report?" card about a held-back reminder now says in plain words what kind of reminder it was, and goes away by itself once nothing is held back.
