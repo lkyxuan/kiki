@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.54 — 2026-12-16
+- Changed: the HD look prompt, app update prompts and other questions from the Mac app now use Kiki's own dialog instead of the system alert.
+- Improved: HD look downloads now resume where they stopped after a dropped connection and retry on their own, instead of starting the piece over.
+- Added: agents running in Pane on this Mac now show up as cards in Kiki, with nothing to set up. You can see which ones are working, waiting for you, or done.
+
 ## 1.1.53 — 2026-12-16
 - Added: agents running in Nimbalyst on this Mac now show up as cards in Kiki, with nothing to set up. You can see which ones are working, waiting for you, or done.
 
