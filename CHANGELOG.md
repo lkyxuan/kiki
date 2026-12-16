@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.46 — 2026-12-16
+- Added: connect the CodeBuddy command line from Settings › Outside agents. Kiki shows a card while it works, when it needs your approval, when it finishes and when it hits an error.
+
 ## 1.1.45 — 2026-12-16
 - Improved: buttons, tabs, filters and confirmation dialogs now look the same across the roster, library, space and work panel.
 
