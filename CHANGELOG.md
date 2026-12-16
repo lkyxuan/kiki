@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.39 — 2026-12-16
+- Added: agents running in Paseo on this Mac now show up as cards in Kiki, with nothing to set up. You can see which ones are working, waiting for your approval, or done.
+
 ## 1.1.38 — 2026-12-16
 - Added: newly released models now show up in the model menu without waiting for a Kiki update.
 
