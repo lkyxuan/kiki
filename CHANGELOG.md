@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.48 — 2026-12-16
+- Fixed: Clicking "Mark done" on a card no longer needs several tries when Kiki is reached remotely or over a slow network; if it really didn't go through, you're told and the card comes back.
+- Fixed: Failed items under Risks in Space can now be marked done, and items whose conversation you deleted no longer linger there.
+
 ## 1.1.47 — 2026-12-16
 - Added: connect Augment (the auggie command line and its editor extensions) from Settings › Outside agents. Kiki shows a card while it works and when it finishes or hits an error.
 - Added: connect Cline (the VS Code extension) from Settings › Outside agents. Kiki shows a card when a Cline task starts, changes files, finishes or is cancelled. Hook scripts you already have are left alone.
