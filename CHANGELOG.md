@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.63 — 2026-12-16
+- Fixed: in Space, clicking another item now closes the panel that was docked on the right, so the item you picked shows up instead of staying hidden underneath.
+- Fixed: the "send a report?" card about a held-back reminder now says in plain words what kind of reminder it was, and goes away by itself once nothing is held back.
+- Fixed: outside agent chats that report no title no longer get held back as untranslated, and earlier translations are recognised again after the language setting is written differently.
+
 ## 1.1.62 — 2026-12-16
 - Fixed: Kiki no longer keeps refreshing and using more and more memory once around 200 outside agent cards are waiting for you.
 - Fixed: a remote device on a slow connection no longer makes Kiki on your Mac use up its memory.
