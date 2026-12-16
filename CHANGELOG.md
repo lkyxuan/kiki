@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.44 — 2026-12-16
+- Fixed: before deleting a large folder, Kiki now checks its size quickly and stops counting once it is too big to back up, instead of sometimes waiting a long time on a busy Mac.
+
 ## 1.1.43 — 2026-12-16
 - Added: when you come back after a few hours (or open Kiki for the first time in the morning), Kiki's main chat starts with a "While you were away" card: what's waiting for you (decide right there), what members went ahead with using their recommended pick, what got done, what failed, and today's schedule.
 - Changed: while that card is showing, the 8:30 daily briefing is folded into it instead of showing as a separate message.
