@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.56 — 2026-12-16
+- Improved: on a 13-inch MacBook Air (1710×1112) the conversation column gets the extra width instead of the side panels, so the chat and its input box are no longer squeezed; the Kiki page with the character gives the middle conversation more room too.
+
 ## 1.1.55 — 2026-12-16
 - Improved: Settings › External Agents now shows each tool's own icon instead of two-letter placeholders.
 
