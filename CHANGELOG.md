@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.72 — 2026-12-17
+- Changed: Kiki now hands a job to the one member who owns that kind of result, and that member does everything the result needs (writing, pictures, posting, checking how it did) instead of splitting it across several members. New members are hired only for work that will keep coming back.
+- Changed: A member working on a job can now open more work for itself (another session, something timed, or something that waits for other tickets); it shows under the job it came from. Work for other members still goes through Kiki.
+- Added: A member can ask another member a question while it works (for example, the member who handed it the job). The other member looks it up without changing anything and the answer comes straight back.
+
 ## 1.1.71 — 2026-12-17
 - Added: helpers a member sends off for part of a job now show up under that job in Trace: what each one did, how it ended and what it cost. Their cost now counts toward the job's total.
 
