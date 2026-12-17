@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.75 — 2026-12-17
+- Improved: when a member hands in a job it notes where that conversation stopped and what comes next, so the next job is placed in the right conversation more often.
+
 ## 1.1.74 — 2026-12-17
 - Improved: when a member already has work going, the member itself now decides whether a new job continues one of its conversations or starts a fresh one, using its own rules and what it has learned.
 
