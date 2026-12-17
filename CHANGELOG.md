@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.80 — 2026-12-18
+- Fixed: when Kiki answers a quick question about a figure that changes (like an exchange rate), she looks it up first and says the date and source.
+
 ## 1.1.79 — 2026-12-18
 - Fixed: Kiki answers quick general questions (like an exchange rate) herself instead of handing them to a member, and repeating work a member already owns no longer adds an extra hiring step.
 - Fixed: when you follow up on earlier work, Kiki's main chat now shows the result once it's done, not just "started".
