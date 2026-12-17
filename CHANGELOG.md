@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.71 — 2026-12-17
+- Added: helpers a member sends off for part of a job now show up under that job in Trace: what each one did, how it ended and what it cost. Their cost now counts toward the job's total.
+
 ## 1.1.70 — 2026-12-17
 - Improved: in Space details, related cards now show who and where each one stopped, the layers you opened stack at the top so you can jump back to any of them, and Esc steps back one layer at a time.
 
