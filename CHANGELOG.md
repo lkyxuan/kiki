@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.85 — 2026-12-18
+- Improved: Kiki's diagnostic usage log now also covers the trace, desk pet, update and startup screens, setting changes made outside the Settings page, errors from background task processes, and the Claude Code members Kiki starts (which tools ran, approvals, model cost and API errors; never what you typed).
+
 ## 1.1.84 — 2026-12-18
 - Removed: the "group" box when creating a member. Members will be arranged as a tree instead (each member remembers who it sits under).
 
