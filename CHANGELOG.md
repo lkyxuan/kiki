@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.73 — 2026-12-17
+- Fixed: when OpenRouter turns a request down because your credit can't cover the longest possible reply, Kiki now says so instead of claiming your balance is empty.
+
 ## 1.1.72 — 2026-12-17
 - Changed: Kiki now hands a job to the one member who owns that kind of result, and that member does everything the result needs (writing, pictures, posting, checking how it did) instead of splitting it across several members. New members are hired only for work that will keep coming back.
 - Changed: A member working on a job can now open more work for itself (another session, something timed, or something that waits for other tickets); it shows under the job it came from. Work for other members still goes through Kiki.
