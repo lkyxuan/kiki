@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.74 — 2026-12-17
+- Improved: when a member already has work going, the member itself now decides whether a new job continues one of its conversations or starts a fresh one, using its own rules and what it has learned.
+
 ## 1.1.73 — 2026-12-17
 - Fixed: when OpenRouter turns a request down because your credit can't cover the longest possible reply, Kiki now says so instead of claiming your balance is empty.
 
