@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.83 — 2026-12-18
+- Fixed: When a member hands in and writes the remaining work to itself, Kiki now asks it to keep going instead of passing the work to HR.
+
 ## 1.1.82 — 2026-12-18
 - Changed: Kiki now handles each message in two steps: she first only decides who takes it, and answers you herself only when the message is hers to answer.
 
