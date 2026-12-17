@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.77 — 2026-12-17
+- Changed: Kiki's main chat no longer repeats "asks you / failed / needs something" notices; those stay in the to-do column, and other background notes show as a quiet system line.
+
 ## 1.1.76 — 2026-12-17
 - Fixed: When you tell Kiki in the main chat that a task went to the wrong member, it now records the correction so routing mistakes can be learned from.
 
