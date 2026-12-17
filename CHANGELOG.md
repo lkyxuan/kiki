@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.76 — 2026-12-17
+- Fixed: When you tell Kiki in the main chat that a task went to the wrong member, it now records the correction so routing mistakes can be learned from.
+
 ## 1.1.75 — 2026-12-17
 - Improved: when a member hands in a job it notes where that conversation stopped and what comes next, so the next job is placed in the right conversation more often.
 
