@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.81 — 2026-12-18
+- Fixed: Members no longer get the outdated routing-rules file attached to their hand-off tool, so they stop following advice that contradicts how Kiki assigns work today.
+
 ## 1.1.80 — 2026-12-18
 - Fixed: when Kiki answers a quick question about a figure that changes (like an exchange rate), she looks it up first and says the date and source.
 
