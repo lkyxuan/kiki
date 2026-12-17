@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.84 — 2026-12-18
+- Removed: the "group" box when creating a member. Members will be arranged as a tree instead (each member remembers who it sits under).
+
 ## 1.1.83 — 2026-12-18
 - Fixed: When a member hands in and writes the remaining work to itself, Kiki now asks it to keep going instead of passing the work to HR.
 
