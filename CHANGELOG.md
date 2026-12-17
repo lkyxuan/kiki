@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.78 — 2026-12-18
+- Changed: Kiki's main chat now reads like a project chat: each request shows cards for the conversations Kiki started (status updates live, click to jump), Kiki says the result when one finishes, and her full reply is shown with lists intact instead of a two-sentence caption.
+
 ## 1.1.77 — 2026-12-17
 - Changed: Kiki's main chat no longer repeats "asks you / failed / needs something" notices; those stay in the to-do column, and other background notes show as a quiet system line.
 
