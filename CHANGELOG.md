@@ -6,6 +6,14 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.6 — 2026-12-19
+- Security: the window-only Kiki app now checks the new version's Apple developer signature before replacing itself.
+- Security: devices paired through the remote relay can no longer view your backup recovery words, key-bearing remote links or exported browser logins; use the computer itself for those.
+- Fixed: on the full Kiki page, file cards in the conversation are readable in light mode, and the conversation stays on the latest line when you shrink the window.
+- Fixed: the Kiki card no longer shows an English subtitle, and a failed update check no longer shows raw English network errors.
+- Changed: when a pull request opened by one of your members gets new activity (checks, comments, merge), the follow-up now runs on the new conversation engine, continuing the conversation that opened the PR.
+- Changed: Work that a conversation hands off with kiki_send now goes through the new kernel: it becomes a new message, and the result comes back to the inbox or the conversation that asked.
+
 ## 1.2.5 — 2026-12-19
 - Changed: Kiki's built-in reviews (the nightly ledger review, the weekly review and the direction check) now also run on the new conversation engine; their reports are still checked and laid out by Kiki's code.
 
