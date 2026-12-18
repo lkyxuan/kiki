@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.17 — 2026-12-19
+- Fixed: When a conversation stops to ask you something, the job now stays open until you answer and then carries on in place; an answer that arrives after the job has finished is no longer lost.
+
 ## 1.2.16 — 2026-12-19
 - Fixed: When a step waits for your approval, the job now stays open until you decide and then carries on in place, instead of being reported as finished early.
 
