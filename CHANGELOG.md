@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.12 — 2026-12-19
+- Fixed: While working, a conversation can again ask another group a question and get the answer back in place; this stopped working when the new kernel became the default.
+
 ## 1.2.11 — 2026-12-19
 - Changed: what used to be called a "member" is now called an "orchestrator" across the app, and Kiki's own description now says she takes every request herself, continuing the right conversation or starting a new one.
 
