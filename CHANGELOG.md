@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.20 — 2026-12-19
+- Fixed: on a remote computer, the small background upload that sends a conversation log back to Kiki could keep running after the agent had quit.
+
 ## 1.2.19 — 2026-12-19
 - Improved: when a reply arrives for something a conversation was watching for, it goes back to that conversation through the new core and is treated as an outside message.
 
