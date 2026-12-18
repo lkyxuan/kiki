@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.95 — 2026-12-18
+- Changed: permissions no longer depend on per-member levels. Kiki follows your choices in Settings for each kind of action, external coding agents start in full-auto, and safety-floor actions still ask you every time.
+
 ## 1.1.94 — 2026-12-18
 - Fixed: when your data is too old for this version, Kiki no longer restarts in the background every 10 seconds and fills up its log; it waits quietly and tells you to install the bridge version when you open it.
 
