@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.19 — 2026-12-19
+- Improved: when a reply arrives for something a conversation was watching for, it goes back to that conversation through the new core and is treated as an outside message.
+
 ## 1.2.18 — 2026-12-19
 - Fixed: Work started by an outside message (mail, PR activity) keeps being treated as outside-originated in its follow-ups: questions to other groups, timers it sets for itself, and late answers.
 
