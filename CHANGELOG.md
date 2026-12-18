@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.15 — 2026-12-19
+- Fixed: A conversation can again ask a model from another company to double-check its work before handing in; this stopped working when the new kernel became the default.
+
 ## 1.2.14 — 2026-12-19
 - Changed: the orchestrator page now has three columns: a tree of your orchestrators on the left, the selected one's sessions in the middle, and everything it is built from (inherited rules, its own rules, memory, tools and settings) on the right.
 
