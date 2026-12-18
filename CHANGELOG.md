@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.88 — 2026-12-18
+- Fixed: Kiki's own member sessions no longer show up as blank External Agent cards after a restart, and member terminals left open from before a restart now close once they have sat idle, instead of staying open for weeks.
+
 ## 1.1.87 — 2026-12-18
 - Added: members can ask Kiki whether a step is allowed before they take it, and get yes, ask you first, or no.
 
