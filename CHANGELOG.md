@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.98 — 2026-12-18
+- Changed: on the Kiki page, Kiki now picks the project first, then that project decides which conversation to continue or starts a new one.
+- Added: when more than one project claims what you said, or a project can't tell which conversation it continues, Kiki asks you (at most twice). Reply with the number or the name.
+
 ## 1.1.97 — 2026-12-18
 - Removed: the per-member permission level and spend allowance controls no longer appear, since permissions now follow your per-action choices in Settings.
 
