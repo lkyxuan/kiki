@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.21 — 2026-12-19
+- Added: When a message starts a new conversation, Kiki can now point it to up to three earlier conversations in that group that are likely useful (date and title only), so it knows what was done before and can look it up. Work that stands on its own gets none.
+
 ## 1.2.20 — 2026-12-19
 - Fixed: on a remote computer, the small background upload that sends a conversation log back to Kiki could keep running after the agent had quit.
 
