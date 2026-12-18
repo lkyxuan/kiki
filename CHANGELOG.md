@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.2 — 2026-12-19
+- Changed: scheduled tasks, Webhook triggers and run-now background tasks now go through the new conversation engine: when one fires, Kiki finds the right conversation for it (or starts one) and tells you where the result is.
+
 ## 1.2.1 — 2026-12-18
 - Improved: non-Chinese interfaces open faster, especially over a remote connection, and member replies stream with less disk work.
 - Changed: Roundtables now run on the new kernel: each invited group answers in its own conversation, round by round, and the moderator hands in the plan at the end.
