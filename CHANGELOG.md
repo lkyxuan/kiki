@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.4 — 2026-12-19
+- Fixed: typing to Kiki on the full Kiki page no longer throws you out to the three-column view; you stay on the page and Kiki tells you which conversation picked it up.
+
 ## 1.2.3 — 2026-12-19
 - Changed: scheduled tasks that run as one of Kiki's own roles (such as the regular HR check-up) or with a specific model now also go through the new conversation engine.
 
