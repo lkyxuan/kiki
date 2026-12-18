@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.92 — 2026-12-18
+- Removed: the Kiki page no longer splits into HQ / Work / Life; there is one place, and every card that needs you is listed under To do.
+
 ## 1.1.91 — 2026-12-18
 - Added: (experimental, off by default) when the new conversation core is turned on, a message typed on a group's page continues the right open conversation in that group instead of always starting a new one.
 
