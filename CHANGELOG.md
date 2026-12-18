@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.11 — 2026-12-19
+- Changed: what used to be called a "member" is now called an "orchestrator" across the app, and Kiki's own description now says she takes every request herself, continuing the right conversation or starting a new one.
+
 ## 1.2.10 — 2026-12-19
 - Improved: when a message is attached to the wrong conversation, that conversation can now send it back so Kiki finds the right place; older conversations whose title matches your message are also considered when deciding where it continues
 
