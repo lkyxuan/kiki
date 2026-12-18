@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.14 — 2026-12-19
+- Changed: the orchestrator page now has three columns: a tree of your orchestrators on the left, the selected one's sessions in the middle, and everything it is built from (inherited rules, its own rules, memory, tools and settings) on the right.
+
 ## 1.2.13 — 2026-12-19
 - Fixed: A job that sets a wait (for CI, a deploy, a timer) no longer counts as finished while it is still waiting; what it waited for now comes back to the same job.
 
