@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.0 — 2026-12-18
+- Changed: messages you send Kiki from chat apps (WeChat, Feishu) and from the postroom now go through the new conversation engine, the same way as typing on the Kiki page.
+
 ## 1.1.99 — 2026-12-18
 - Fixed: when you mention news another project keeps track of while asking for something else (like picking up a new car while asking for insurance quotes), Kiki now passes that part on too instead of treating it as background.
 
