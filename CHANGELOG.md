@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.87 — 2026-12-18
+- Added: members can ask Kiki whether a step is allowed before they take it, and get yes, ask you first, or no.
+
 ## 1.1.86 — 2026-12-18
 - Changed: Kiki answers her own replies (chat, progress, past work) in one round again instead of two, so they come back about 4 seconds sooner.
 
