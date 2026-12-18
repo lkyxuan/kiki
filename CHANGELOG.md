@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.5 — 2026-12-19
+- Changed: Kiki's built-in reviews (the nightly ledger review, the weekly review and the direction check) now also run on the new conversation engine; their reports are still checked and laid out by Kiki's code.
+
 ## 1.2.4 — 2026-12-19
 - Fixed: typing to Kiki on the full Kiki page no longer throws you out to the three-column view; you stay on the page and Kiki tells you which conversation picked it up.
 
