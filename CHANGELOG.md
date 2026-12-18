@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.23 — 2026-12-19
+- Improved: accepting an HR suggestion card, or asking ops to connect an app during setup, now runs on the new conversation core.
+
 ## 1.2.22 — 2026-12-19
 - Improved: pressing "Do it" on a suggestion now hands the job to the new core, which picks the right conversation in that group or starts a new one.
 
