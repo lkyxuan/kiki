@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.7 — 2026-12-19
+- Improved: Kiki now picks the right conversation more often for short follow-ups: it also looks at what Kiki last said there, where that conversation stopped, the files and links it touched, and which conversation you have open.
+
 ## 1.2.6 — 2026-12-19
 - Security: the window-only Kiki app now checks the new version's Apple developer signature before replacing itself.
 - Security: devices paired through the remote relay can no longer view your backup recovery words, key-bearing remote links or exported browser logins; use the computer itself for those.
