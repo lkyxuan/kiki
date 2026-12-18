@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.89 — 2026-12-18
+- Fixed: On a slow remote connection, cards you already answered (approve / deny, picking an option, notice buttons, typing a reply on the card, "remind me later") no longer pop back as if the click didn't register.
+- Added: Ask Kiki to clear out External Agent cards and the Ops helper can now list them (which tool, how long idle, whether they can still be opened) and tuck a batch into the drawer at once, instead of clicking × on each one.
+
 ## 1.1.88 — 2026-12-18
 - Fixed: Kiki's own member sessions no longer show up as blank External Agent cards after a restart, and member terminals left open from before a restart now close once they have sat idle, instead of staying open for weeks.
 
