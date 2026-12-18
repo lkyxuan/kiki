@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.96 — 2026-12-18
+- Security: assistants can no longer read Kiki's keys through plugin pages, theme files or browser uploads, plugin background programs no longer receive your API keys, and previews can only open web and mail links.
+
 ## 1.1.95 — 2026-12-18
 - Changed: permissions no longer depend on per-member levels. Kiki follows your choices in Settings for each kind of action, external coding agents start in full-auto, and safety-floor actions still ask you every time.
 
