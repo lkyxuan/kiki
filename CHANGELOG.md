@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.1.94 — 2026-12-18
+- Fixed: when your data is too old for this version, Kiki no longer restarts in the background every 10 seconds and fills up its log; it waits quietly and tells you to install the bridge version when you open it.
+
 ## 1.1.93 — 2026-12-18
 - Changed: what you type on the Kiki page now goes through the new conversation core by default. Kiki picks the project first, then that project decides which conversation to continue or starts a new one.
 - Added: say "wrong one" right after Kiki continues a conversation to take it back and let Kiki find another place for it.
