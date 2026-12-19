@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.29 — 2026-12-19
+- Improved: when Kiki restarts (for example after an update) in the middle of a job, the job now picks up again by itself in the same conversation instead of being marked as failed.
+
 ## 1.2.28 — 2026-12-19
 - Fixed: when Kiki says she started or continued a conversation for you, its name in that line is now a link that opens it.
 
