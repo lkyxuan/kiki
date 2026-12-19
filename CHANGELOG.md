@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.28 — 2026-12-19
+- Fixed: when Kiki says she started or continued a conversation for you, its name in that line is now a link that opens it.
+
 ## 1.2.27 — 2026-12-19
 - Removed: the old dispatch engine is gone. Every sentence now goes through the conversation kernel; a few behaviours only the old engine had (the instant "still busy" note, old confirm-first cards from chat windows) no longer appear.
 
