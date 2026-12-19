@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.31 — 2026-12-19
+- Fixed: a card you mark as done on the full page now disappears right away instead of lingering for four seconds.
+
 ## 1.2.30 — 2026-12-19
 - Fixed: a job whose turn goes silent for 45 minutes no longer blocks its conversation forever. Kiki stops that turn and retries once by itself; if it touched something that can't be undone, or gets stuck again, it asks you instead.
 
