@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.24 — 2026-12-19
+- Improved: scheduled jobs that a conversation set up with a destination for the result now run on the new conversation core, and the result is delivered where it was asked for.
+
 ## 1.2.23 — 2026-12-19
 - Improved: accepting an HR suggestion card, or asking ops to connect an app during setup, now runs on the new conversation core.
 
