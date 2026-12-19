@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.32 — 2026-12-19
+- Changed: When you open a card on the Kiki page, "Jump" and "Mark done" now sit as clear buttons at the top left, right where your mouse already is; "Back to all" moved to the top right.
+
 ## 1.2.31 — 2026-12-19
 - Fixed: a card you mark as done on the full page now disappears right away instead of lingering for four seconds.
 
