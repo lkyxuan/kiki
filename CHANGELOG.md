@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.26 — 2026-12-19
+- Fixed: Typing in a conversation Kiki opened for you now carries on in that conversation, instead of being treated as a brand-new request.
+- Fixed: Kiki now always runs on the new conversation kernel (the `KIKI_CORE=old` fallback is gone), and each conversation in the list shows its latest task again.
+
 ## 1.2.25 — 2026-12-19
 - Improved: Helpers a conversation sends out (sub-agents) are now tracked under the job that sent them, their cost counts toward that job, and a background helper's report comes back to the same conversation.
 
