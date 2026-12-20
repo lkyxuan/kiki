@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.43 — 2026-12-21
+- Improved: before a new conversation starts, the project coordinator now looks through past work (up to three rounds of searches) and hands the new conversation a short note of earlier results and decisions that matter, each with its source.
+
 ## 1.2.42 — 2026-12-21
 - Improved: members that change code now have to run it and check the result before they say the job is done.
 
