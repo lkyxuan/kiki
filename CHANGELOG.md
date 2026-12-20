@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.33 — 2026-12-20
+- Fixed: a scheduled job or webhook run that Kiki's restart cut off now picks up again by itself instead of being marked as failed, and its result is checked and reported the same way as a normal run.
+- Fixed: when a job one conversation handed to another is picked up again after a restart, the result now goes back to the conversation that asked for it instead of only to your inbox.
+
 ## 1.2.32 — 2026-12-19
 - Changed: When you open a card on the Kiki page, "Jump" and "Mark done" now sit as clear buttons at the top left, right where your mouse already is; "Back to all" moved to the top right.
 
