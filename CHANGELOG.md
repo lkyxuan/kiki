@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.36 — 2026-12-20
+- Fixed: when Kiki runs on Claude Code or another outside engine, new messages are routed to the right member again instead of all staying with Kiki.
+
 ## 1.2.35 — 2026-12-20
 - Improved: members find the right tool more often when they search for one, including when they search in English for a tool described in Chinese.
 
