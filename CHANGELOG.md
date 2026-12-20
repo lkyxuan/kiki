@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.50 — 2026-12-21
+- Improved: Members running on Codex now decide for themselves whether a new message belongs to them, like Pi, Claude Code, OpenCode, Kilo, Devin and Antigravity members.
+
 ## 1.2.49 — 2026-12-21
 - Improved: An optional local reranker (Settings › General › On-demand installs) now sorts what the coordinator finds before a new conversation, keeping only the most relevant records.
 
