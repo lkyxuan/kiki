@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.39 — 2026-12-21
+- Fixed: after going back to the first page, the back button now greys out right away instead of staying lit while the conversation loads.
+
 ## 1.2.38 — 2026-12-21
 - Fixed: members running on Claude Code, and Kiki itself on Claude Code, now decide for themselves whether a new message is theirs, using their own rules, so work reaches the right member.
 
