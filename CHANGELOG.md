@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.47 — 2026-12-21
+- Improved: Members running on OpenCode, Kilo, Devin or Antigravity now decide for themselves whether a new message belongs to them, the same way Pi and Claude Code members already do, instead of Kiki answering for them.
+
 ## 1.2.46 — 2026-12-21
 - Improved: searching past work now also finds what was said in earlier conversations (your words and the assistants' replies, including what was tried and what didn't work), not just the handed-in results.
 
