@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.34 — 2026-12-20
+- Fixed: a failed item that never got a conversation can now be marked done from its details in Space, instead of staying red in the project list.
+
 ## 1.2.33 — 2026-12-20
 - Fixed: a scheduled job or webhook run that Kiki's restart cut off now picks up again by itself instead of being marked as failed, and its result is checked and reported the same way as a normal run.
 - Fixed: when a job one conversation handed to another is picked up again after a restart, the result now goes back to the conversation that asked for it instead of only to your inbox.
