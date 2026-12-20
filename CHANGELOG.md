@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.35 — 2026-12-20
+- Improved: members find the right tool more often when they search for one, including when they search in English for a tool described in Chinese.
+
 ## 1.2.34 — 2026-12-20
 - Fixed: a failed item that never got a conversation can now be marked done from its details in Space, instead of staying red in the project list.
 
