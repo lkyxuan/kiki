@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.48 — 2026-12-21
+- Fixed: the model menu now shows each provider's newest models first, so GPT-6.3 Astra and GPT-6.2 can be picked with a ChatGPT subscription.
+
 ## 1.2.47 — 2026-12-21
 - Improved: Members running on OpenCode, Kilo, Devin or Antigravity now decide for themselves whether a new message belongs to them, the same way Pi and Claude Code members already do, instead of Kiki answering for them.
 
