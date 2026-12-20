@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.45 — 2026-12-21
+- Fixed: on the full-page Kiki view, clicking a conversation name in the chat lines no longer gets lost when the page refreshes them.
+
 ## 1.2.44 — 2026-12-21
 - Changed: members answer short questions directly instead of writing a file; files are only made for plans, reports and other things you open on their own.
 
