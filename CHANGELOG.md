@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.38 — 2026-12-21
+- Fixed: members running on Claude Code, and Kiki itself on Claude Code, now decide for themselves whether a new message is theirs, using their own rules, so work reaches the right member.
+
 ## 1.2.37 — 2026-12-21
 - Improved: replies from Claude Code now appear word by word while it writes, instead of all at once at the end.
 
