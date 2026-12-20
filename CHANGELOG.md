@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.41 — 2026-12-21
+- Improved: when your message continues an earlier conversation, its project coordinator now passes along anything relevant you said elsewhere that the conversation hasn't seen (such as earlier on Kiki's main page), once, with your message.
+- Changed: conversations you marked as done are no longer picked up for new messages unless you clearly refer back to that same piece of work; continuing one reopens it.
+
 ## 1.2.40 — 2026-12-21
 - Improved: when you hand Kiki or a member a task, it first says in two or three sentences what it understood (the goal, the scope, how it will do it, and anything that could be read two ways), then gets to work.
 
