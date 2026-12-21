@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.55 — 2026-12-21
+- Improved: Local embedding and reranker models can now be installed side by side; pick which one is in use from a table in Settings › General › On-demand installs, with download size and recommended memory for each.
+
 ## 1.2.54 — 2026-12-21
 - Improved: Members running on Qwen Code, Gemini CLI, Droid, Qoder, Copilot, Kimi or Grok now also decide for themselves whether a new message belongs to them.
 
