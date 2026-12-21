@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.64 — 2026-12-21
+- Added: A high-end memory reranker tier in Settings › Add-ons (Qwen3-Reranker 4B, about 6GB, for Macs with 16GB of memory or more), converted from the official Qwen weights.
+- Fixed: Large add-on downloads now resume where they stopped when the connection drops, instead of starting over.
+
 ## 1.2.63 — 2026-12-21
 - Improved: First launch now also installs the local memory models (embedding sized to your Mac's memory, plus the reranker) on the setup screen; you can skip them there. Rex is installed on the same screen, with progress.
 
