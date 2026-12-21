@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.68 — 2026-12-22
+- Fixed: new conversations get a short, real title again instead of the first few words of your message.
+
 ## 1.2.67 — 2026-12-22
 - Improved: installing an embedding model while a reranker model is still installing (or the other way round) now waits in line and starts by itself, instead of failing.
 
