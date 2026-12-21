@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.71 — 2026-12-22
+- Fixed: when a member starts a new conversation, it again picks the tools and skills it needs before it begins work.
+- Removed: the "Hand in after a PR merges" switch, which no longer did anything.
+- Removed: the old routing record in bug reports, which had stopped being written.
+
 ## 1.2.70 — 2026-12-22
 - Improved: coordinator settings now open as one wide centered dialog with a section list on the left, and the description editor is wider with writing tips beside it.
 
