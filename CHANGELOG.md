@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.52 — 2026-12-21
+- Improved: the "?" next to a setting now opens a small card right beside it instead of a gray strip under the row; press Esc or click elsewhere to close it.
+
 ## 1.2.51 — 2026-12-21
 - Fixed: in the Chinese interface, the AGENTS step of the startup animation uses a shorter label again, like the other steps.
 
