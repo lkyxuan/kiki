@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.59 — 2026-12-21
+- Fixed: on 16-inch MacBook screens, the line under the chat on the Kiki page no longer shows only the top half of its text, and the latest message now stops mid-way with space below it.
+
 ## 1.2.58 — 2026-12-21
 - Changed: Settings has a new Memory page that shows where coordinators' memory is stored (on this computer or with an online service) next to the local embedding and rerank models. The "Install on demand" list is gone: each component is now installed right where it's used, in Models, External Agents or Memory.
 
