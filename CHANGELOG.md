@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.63 — 2026-12-21
+- Improved: First launch now also installs the local memory models (embedding sized to your Mac's memory, plus the reranker) on the setup screen; you can skip them there. Rex is installed on the same screen, with progress.
+
 ## 1.2.62 — 2026-12-21
 - Added: Kiki now moves in all 48 outfits, not just the original 13, and the full-page background is animated at every hour of the day.
 
