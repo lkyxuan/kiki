@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.54 — 2026-12-21
+- Improved: Members running on Qwen Code, Gemini CLI, Droid, Qoder, Copilot, Kimi or Grok now also decide for themselves whether a new message belongs to them.
+
 ## 1.2.53 — 2026-12-21
 - Improved: Members running on Cursor now decide for themselves whether a new message belongs to them, like Pi, Claude Code, Codex, OpenCode, Kilo, Devin and Antigravity members.
 
