@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.73 — 2026-12-22
+- Fixed: agents running on Claude Code can now send out subagents to work in parallel, just like agents on Kiki's own engine.
+
 ## 1.2.72 — 2026-12-22
 - Added: Two memory reranker tiers for people who use Kiki in English, in Settings › Memory: English Standard (gte-reranker ModernBERT, about 150MB, much faster than Standard) and English High-end (mxbai-rerank-large v2, about 2.7GB, for Macs with 16GB of memory or more).
 - Changed: On first launch with an English interface, Kiki now installs the English Standard memory reranker instead of the Qwen3 one.
