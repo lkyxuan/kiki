@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.65 — 2026-12-22
+- Fixed: an outside agent card you marked done no longer pops back after Kiki updates or restarts, as long as it is still waiting on the same question.
+
 ## 1.2.64 — 2026-12-21
 - Added: A high-end memory reranker tier in Settings › Add-ons (Qwen3-Reranker 4B, about 6GB, for Macs with 16GB of memory or more), converted from the official Qwen weights.
 - Fixed: Large add-on downloads now resume where they stopped when the connection drops, instead of starting over.
