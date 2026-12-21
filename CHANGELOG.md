@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.61 — 2026-12-21
+- Added: a new background check (on by default, can be turned off in Settings › Capabilities) looks at the work Kiki did herself because no group claimed it, and when the same kind piles up, asks whether to grow a new group for it.
+
 ## 1.2.60 — 2026-12-21
 - Fixed: the "+ New" button on the coordinators page no longer disappears when the HR helper is on, so you can always create a coordinator there.
 - Improved: a coordinator's ⋯ menu now has "Remove…", next to rename and merge.
