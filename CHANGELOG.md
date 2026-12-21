@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.60 — 2026-12-21
+- Fixed: the "+ New" button on the coordinators page no longer disappears when the HR helper is on, so you can always create a coordinator there.
+- Improved: a coordinator's ⋯ menu now has "Remove…", next to rename and merge.
+
 ## 1.2.59 — 2026-12-21
 - Fixed: on 16-inch MacBook screens, the line under the chat on the Kiki page no longer shows only the top half of its text, and the latest message now stops mid-way with space below it.
 
