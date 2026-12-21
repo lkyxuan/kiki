@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.56 — 2026-12-21
+- Fixed: when Kiki asks which project a message is for, it no longer lists built-in folders that aren't members, which used to fail with "conversation not started" when picked.
+- Fixed: a failed message no longer shows its "didn't go through" line twice after you answer a pick-one question.
+
 ## 1.2.55 — 2026-12-21
 - Improved: Local embedding and reranker models can now be installed side by side; pick which one is in use from a table in Settings › General › On-demand installs, with download size and recommended memory for each.
 
