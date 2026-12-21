@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.58 — 2026-12-21
+- Changed: Settings has a new Memory page that shows where coordinators' memory is stored (on this computer or with an online service) next to the local embedding and rerank models. The "Install on demand" list is gone: each component is now installed right where it's used, in Models, External Agents or Memory.
+
 ## 1.2.57 — 2026-12-21
 - Fixed: Members on Antigravity now start when agy only came bundled inside the Gemini desktop app.
 
