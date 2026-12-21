@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.67 — 2026-12-22
+- Improved: installing an embedding model while a reranker model is still installing (or the other way round) now waits in line and starts by itself, instead of failing.
+
 ## 1.2.66 — 2026-12-22
 - Fixed: a member's hand-in no longer sits on "Putting this into plain words…" forever; the version you read is written right after the member stops, and its replies in another language are rewritten the same way.
 
