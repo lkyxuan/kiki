@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.4 — 2026-12-22
+- Improved: every result on Kiki's page now remembers which conversation it came from, so replying to it goes straight back there; Kiki also looks at everything since you last spoke.
+- Improved: results on Kiki's page always match the conversation they came from: change it there and it changes here.
+- Improved: Conversations are easier to read. Each reply shows who answered and when, long pauses are marked, the short conclusion stands out, and mentions, conversations, pull requests, files and links each have their own tag. Code blocks can be copied, and long conversations get jump marks on the right. The message box is taller and keeps the same height while you type.
+
 ## 1.3.3 — 2026-12-22
 - Fixed: when a batch of subagents misses something, the new subagents only do the missing part instead of redoing the whole job, and finished work is no longer counted as failed.
 
