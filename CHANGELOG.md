@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.93 — 2026-12-22
+- Improved: When a member puts a command in the background, Kiki now wakes that conversation as soon as the command finishes.
+- Added: Members can keep watching something, such as a log or a stream of new comments, and are woken up each time something matches.
+- Security: Commands a member uses to check whether something is ready now go through the same checks and sandbox as its other commands.
+
 ## 1.2.92 — 2026-12-22
 - Fixed: subagents running on Claude Code or Codex now quit as soon as they hand in, so a batch of 50 no longer keeps dozens of processes and gigabytes of memory open.
 - Fixed: a conversation whose batch of subagents is still running shows as running, and each row shows what was found instead of just a file name.
