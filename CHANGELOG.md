@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.85 — 2026-12-22
+- Added: a batch of subagents can have every answer verified by a second one. Answers that fail the check are listed first, with the reason.
+
 ## 1.2.84 — 2026-12-22
 - Fixed: when a member asks another for help, the leftover work now goes back to the conversation that asked, instead of a second one starting the same job (which could post twice).
 - Fixed: when Chrome has no window open, members now get a clear explanation instead of a bare browser error.
