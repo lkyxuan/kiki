@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.92 — 2026-12-22
+- Fixed: subagents running on Claude Code or Codex now quit as soon as they hand in, so a batch of 50 no longer keeps dozens of processes and gigabytes of memory open.
+- Fixed: a conversation whose batch of subagents is still running shows as running, and each row shows what was found instead of just a file name.
+
 ## 1.2.91 — 2026-12-22
 - Fixed: posting to X now makes sure the cursor is in the post box before typing, and retypes once if any text went missing.
 
