@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.88 — 2026-12-22
+- Added: a batch of subagents now shows its progress in the conversation, and a side tab lists every one of them. You can search, filter, open any of them, or stop the whole batch and keep what's finished.
+
 ## 1.2.87 — 2026-12-22
 - Changed: cards for your Claude Code, Codex and other outside sessions now say up front whether anything needs you, followed by a few plain sentences on what happened, so you can decide between jumping in and marking it done without opening the conversation.
 - Changed: outside sessions that answer within 30 seconds no longer pop up a card while you are still chatting; the card shows up only if you have not replied for two minutes. Answers you waited longer for always get a card, even when no files changed.
