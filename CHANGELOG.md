@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.2 — 2026-12-22
+- Changed: only a batch of subagents gets the automatic check of the whole answer. Subagents sent one by one to keep the conversation clean no longer cost an extra check.
+
 ## 1.3.1 — 2026-12-22
 - Improved: before an agent on Claude Code starts a new job, Kiki now picks the tools and skills that job needs and adds them, the same way it does for other agents.
 - Improved: agents running on Claude Code start with only the common Kiki tools and look up the rest when needed, so each conversation carries less.
