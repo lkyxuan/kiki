@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.94 — 2026-12-22
+- Fixed: the sidebar shows "Running" while a batch of subagents is still working, and rows in the batch list no longer start with a file name or an English field name.
+
 ## 1.2.93 — 2026-12-22
 - Improved: When a member puts a command in the background, Kiki now wakes that conversation as soon as the command finishes.
 - Added: Members can keep watching something, such as a log or a stream of new comments, and are woken up each time something matches.
