@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.11 — 2026-12-23
+- Improved: how to post to Jike and X now lives in its own skill for each site, covering the account check, duplicate check and what to verify afterwards.
+
 ## 1.3.10 — 2026-12-23
 - Fixed: posting to Xiaohongshu no longer clicks "Schedule" by mistake instead of the Publish button.
 - Improved: how to post to Xiaohongshu now lives in its own skill, covering the account check, duplicate check, cover rules and what to verify afterwards.
