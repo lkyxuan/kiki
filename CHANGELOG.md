@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.14 — 2026-12-23
+- Added: scripts and plugins can now speak up on the Kiki page with one local request. Kiki opens and links the conversation for them, so your reply goes to the right place.
+
 ## 1.3.13 — 2026-12-23
 - Fixed: when you ask for something on the Kiki page, Kiki now tells you there in one sentence when it is done, and when a conversation is waiting on you. Before, both stayed inside that conversation.
 - Changed: other finished work (scheduled jobs, work handed between conversations) shows up as a card on the right instead of a message, so the Kiki page only speaks when you may want to reply.
