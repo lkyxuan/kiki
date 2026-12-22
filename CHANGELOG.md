@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.82 — 2026-12-22
+- Added: Antigravity CLI can now serve as Kiki's core engine using Kiki's own tools, approvals, streaming replies, conversation forking, mid-turn steering, and thinking level controls.
+- Changed: work started by an outside message (mail, webhooks, watched replies) now follows the same settings as work you start yourself, instead of being refused outright; only steps that touch your bank or verification codes are still refused.
+
 ## 1.2.81 — 2026-12-22
 - Added: a batch of subagents can now change code too. Each one works on its own branch in its own copy of the repository, so they never collide, and your checkout stays untouched until the results are merged.
 - Added: members can answer "how many" and "who did what" questions about past work with a read-only query, instead of paging through the list and counting by hand.
