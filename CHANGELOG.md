@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.23 — 2026-12-23
+- Fixed: a search that finds nothing no longer shows a red cross; commands that really fail still do.
+- Improved: after posting to Xiaohongshu, Kiki follows the review until it is public or rejected, and tells you the reason if it is rejected.
+
 ## 1.3.22 — 2026-12-23
 - Fixed: when your Mac is busy, Kiki no longer hands the same job out twice, opens jobs minutes late, or sends a job you addressed to someone elsewhere.
 - Fixed: posting and other steps that take over a minute no longer show as timed out while still running.
