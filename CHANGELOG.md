@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.6 — 2026-12-22
+- Added: Pick three default models — Smartest, Best value and Cheapest — when you first connect a provider. Everything uses Best value, except matching your message to the right conversation, which uses Smartest, unless you switch it in Settings › Models; models you already chose are kept.
+
 ## 1.3.5 — 2026-12-22
 - Changed: when a search returns a lot of text, long lines are shortened around the match, so members spend fewer tokens. Every match is still listed.
 - Changed: batches of subagents are split into narrower tasks, so they spend fewer tokens. If you name a token limit, the batch stops there, gives you what is finished and asks before carrying on.
