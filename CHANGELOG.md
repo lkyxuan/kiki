@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.8 — 2026-12-22
+- Changed: Batches of subagents now cost far less: one subagent per item, one merged answer, and no automatic checking unless you ask for it. Kiki asks you before starting more than 25.
+
 ## 1.3.7 — 2026-12-22
 - Fixed: after a large batch of subagents, the conversation can now read every full answer instead of only the first line of each, and the final check looks for findings that were dropped along the way.
 - Improved: when Kiki's background checks find a problem (budget running out, disk almost full, a background job that keeps failing), it now opens its own conversation with the report; reply to it and Kiki looks into it and fixes it right there.
