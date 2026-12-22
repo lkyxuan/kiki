@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.97 — 2026-12-22
+- Fixed: the check of a batch's whole answer now sees the full reply, accepts a pass that comes with a short note, and never shows the conversation as waiting for you while the check is still running.
+- Improved: the summary of a finished batch shows as one line in the conversation instead of a long raw report.
+
 ## 1.2.96 — 2026-12-22
 - Added: Settings › Models has two new rows, "Finding the conversation and memory" and "Picking tools and skills". Both follow your high-accuracy model; if you haven't chosen one, Claude Code uses Sonnet and other engines use the coordinator's own model.
 
