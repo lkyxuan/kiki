@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.7 — 2026-12-22
+- Fixed: after a large batch of subagents, the conversation can now read every full answer instead of only the first line of each, and the final check looks for findings that were dropped along the way.
+- Improved: when Kiki's background checks find a problem (budget running out, disk almost full, a background job that keeps failing), it now opens its own conversation with the report; reply to it and Kiki looks into it and fixes it right there.
+
 ## 1.3.6 — 2026-12-22
 - Added: Pick three default models — Smartest, Best value and Cheapest — when you first connect a provider. Everything uses Best value, except matching your message to the right conversation, which uses Smartest, unless you switch it in Settings › Models; models you already chose are kept.
 
