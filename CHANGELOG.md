@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.0 — 2026-12-22
+- Fixed: a subagent that could not find its file or page is now counted as failed in the batch summary instead of finished.
+- Improved: when you ask for a batch of subagents, the member sends one even for a small job; subagents that fill gaps now know where the material is.
+
 ## 1.2.99 — 2026-12-22
 - Fixed: results from members now show up in Kiki's chat, the inbox and connected chat apps in your language, instead of the raw notes they write while working.
 - Improved: when members help each other, the result stays between them; Kiki's chat only mentions it if something went wrong.
