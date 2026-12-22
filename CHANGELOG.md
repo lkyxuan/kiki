@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.83 — 2026-12-22
+- Fixed: the one-line summary on Claude Code, Codex and other outside agent cards is now written directly in your interface language, instead of in Chinese first and translated afterwards.
+
 ## 1.2.82 — 2026-12-22
 - Added: Antigravity CLI can now serve as Kiki's core engine using Kiki's own tools, approvals, streaming replies, conversation forking, mid-turn steering, and thinking level controls.
 - Changed: work started by an outside message (mail, webhooks, watched replies) now follows the same settings as work you start yourself, instead of being refused outright; only steps that touch your bank or verification codes are still refused.
