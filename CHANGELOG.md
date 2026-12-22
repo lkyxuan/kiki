@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.12 — 2026-12-23
+- Changed: each orchestrator's skills now stay in its own folder as a single copy, and the others can find, use and edit them; an edit applies everywhere. Skills from the old shared library move back automatically, with a backup.
+
 ## 1.3.11 — 2026-12-23
 - Improved: how to post to Jike and X now lives in its own skill for each site, covering the account check, duplicate check and what to verify afterwards.
 
