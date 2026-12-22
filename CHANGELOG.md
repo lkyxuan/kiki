@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.26 — 2026-12-23
+- Improved: when you approve a new group that grew out of unfiled conversations, those conversations now move into it, and links in older records still open them.
+
 ## 1.3.25 — 2026-12-23
 - Added: when you hand over something new, its conversation opens right away, and if only you can settle something the orchestrator asks there first, with two or three options, before any work starts. A sheet in that conversation keeps your words, your answers and what was brought along.
 - Fixed: the first message in a new conversation showed the background written for the model above your own words. Now it shows only what you said.
