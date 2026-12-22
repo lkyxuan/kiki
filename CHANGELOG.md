@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.86 — 2026-12-22
+- Fixed: the nightly review and the daily direction suggestions are now written in your interface language instead of always in Chinese.
+
 ## 1.2.85 — 2026-12-22
 - Added: a batch of subagents can have every answer verified by a second one. Answers that fail the check are listed first, with the reason.
 
