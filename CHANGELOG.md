@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.24 — 2026-12-23
+- Fixed: in the right column, a long group (such as a coordinator with many skills) now scrolls inside itself instead of spilling over the title of the group below.
+
 ## 1.3.23 — 2026-12-23
 - Fixed: a search that finds nothing no longer shows a red cross; commands that really fail still do.
 - Improved: after posting to Xiaohongshu, Kiki follows the review until it is public or rejected, and tells you the reason if it is rejected.
