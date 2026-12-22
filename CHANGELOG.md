@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.91 — 2026-12-22
+- Fixed: posting to X now makes sure the cursor is in the post box before typing, and retypes once if any text went missing.
+
 ## 1.2.90 — 2026-12-22
 - Improved: Members running on Claude Code now use its own file, command and web search tools again, so commands longer than a minute no longer fail. Every step is still checked by Kiki first, and commands still run in the member's sandbox.
 - Fixed: on Kiki's full page, a click on a card's button is no longer lost when the page refreshes at that moment.
