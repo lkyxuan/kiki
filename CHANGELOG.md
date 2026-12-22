@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.22 — 2026-12-23
+- Fixed: when your Mac is busy, Kiki no longer hands the same job out twice, opens jobs minutes late, or sends a job you addressed to someone elsewhere.
+- Fixed: posting and other steps that take over a minute no longer show as timed out while still running.
+
 ## 1.3.21 — 2026-12-23
 - Improved: a new conversation now sees the last few turns of your main chat, so "go with the second one" just works, and it is told to work out what your everyday words mean and do the job to a professional standard, without adding things you didn't ask for.
 - Improved: when something you say mid-conversation could mean two things, the conversation first says which one it took, then does it.
