@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.16 — 2026-12-23
+- Improved: when an AI asks you something, there are always options with reasons, or buttons, to tap. If it can't go on without your pick, it now waits instead of guessing.
+
 ## 1.3.15 — 2026-12-23
 - Fixed: asking Kiki to create a new orchestrator now works. Kiki shows you a card with its name and job, and creates it after you say yes.
 
