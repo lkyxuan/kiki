@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.96 — 2026-12-22
+- Added: Settings › Models has two new rows, "Finding the conversation and memory" and "Picking tools and skills". Both follow your high-accuracy model; if you haven't chosen one, Claude Code uses Sonnet and other engines use the coordinator's own model.
+
 ## 1.2.95 — 2026-12-22
 - Added: when a job used a batch of subagents, Kiki now has a fresh subagent check the complete answer against your original request before the job counts as done; gaps are filled by new subagents, for up to three rounds.
 - Fixed: a conversation still shows as running while its answer is being checked or its background subagents are working, instead of looking ready for review.
