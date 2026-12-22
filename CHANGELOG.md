@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.20 — 2026-12-23
+- Fixed: choosing Reject right after an approval pops up no longer gets switched back to Approve before you press Enter.
+- Improved: work that no orchestrator covers now opens in a new "Unfiled" place with every tool available, so Kiki sticks to handing work out. The closest orchestrators are asked first, and a conversation can hand a job back if it landed in the wrong place.
+- Improved: when Kiki can't work out where a message goes, it tries again and then asks you, instead of guessing.
+
 ## 1.3.19 — 2026-12-23
 - Fixed: posting to X no longer stalls before typing when the page shows two post boxes.
 
