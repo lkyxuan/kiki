@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.98 — 2026-12-22
+- Added: when the check of a batch's answer finds something missing, Kiki sends new subagents to fill exactly those gaps, and the member only merges what they bring back.
+- Improved: three or more subagents sent one by one at about the same time now get the same check as a batch.
+- Fixed: a step stopped by the safety rules no longer shows up as "deleted"; it says nothing was done.
+- Fixed: restarting Kiki while a member was writing its answer could end the task with an error and nobody picked it up again; it now continues after the restart.
+- Improved: batches of subagents use fewer tokens: short answers go straight into the summary, sources are not all read a second time, and a handful of small files no longer gets a batch unless you ask for one.
+
 ## 1.2.97 — 2026-12-22
 - Fixed: the check of a batch's whole answer now sees the full reply, accepts a pass that comes with a short note, and never shows the conversation as waiting for you while the check is still running.
 - Improved: the summary of a finished batch shows as one line in the conversation instead of a long raw report.
