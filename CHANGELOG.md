@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.9 — 2026-12-22
+- Changed: Kiki now starts a swarm of subagents only when you ask for one. For more than 10 items it tries 3 first, then sends the rest once the results look right.
+
 ## 1.3.8 — 2026-12-22
 - Changed: Batches of subagents now cost far less: one subagent per item, one merged answer, and no automatic checking unless you ask for it. Kiki asks you before starting more than 25.
 
