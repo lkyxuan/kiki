@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.27 — 2026-12-23
+- Improved: typing "stop" in a conversation that is working, or on the Kiki page, now stops it right away, just like the stop button.
+
 ## 1.3.26 — 2026-12-23
 - Improved: when you approve a new group that grew out of unfiled conversations, those conversations now move into it, and links in older records still open them.
 
