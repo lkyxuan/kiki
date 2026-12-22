@@ -6,6 +6,14 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.1 — 2026-12-22
+- Improved: before an agent on Claude Code starts a new job, Kiki now picks the tools and skills that job needs and adds them, the same way it does for other agents.
+- Improved: agents running on Claude Code start with only the common Kiki tools and look up the rest when needed, so each conversation carries less.
+- Fixed: When your Claude plan has ended or a payment is past due, the error now tells you to renew instead of suggesting you try again.
+- Fixed: A skill whose description contains an unquoted colon is no longer silently ignored. Skills with no description are marked as unreadable in Settings › Toolbox.
+- Added: Schedules can repeat every few minutes or hours, several times a day, or on a day of the month. For anything more often than hourly, the member tells you the estimated cost first.
+- Added: A schedule can come back to the same conversation instead of opening a new one each time.
+
 ## 1.3.0 — 2026-12-22
 - Fixed: a subagent that could not find its file or page is now counted as failed in the batch summary instead of finished.
 - Improved: when you ask for a batch of subagents, the member sends one even for a small job; subagents that fill gaps now know where the material is.
