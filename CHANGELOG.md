@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.90 — 2026-12-22
+- Improved: Members running on Claude Code now use its own file, command and web search tools again, so commands longer than a minute no longer fail. Every step is still checked by Kiki first, and commands still run in the member's sandbox.
+- Fixed: on Kiki's full page, a click on a card's button is no longer lost when the page refreshes at that moment.
+- Fixed: on Kiki's full page, clicking the name of a new conversation no longer does nothing when its title changes at that moment.
+
 ## 1.2.89 — 2026-12-22
 - Added: Stop Kiki from Chrome (extension 0.1.14): press Stop Kiki in the extension, Cancel on Chrome's bar, or close the page it is using. It stays stopped until you press Continue.
 
