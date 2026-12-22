@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.95 — 2026-12-22
+- Added: when a job used a batch of subagents, Kiki now has a fresh subagent check the complete answer against your original request before the job counts as done; gaps are filled by new subagents, for up to three rounds.
+- Fixed: a conversation still shows as running while its answer is being checked or its background subagents are working, instead of looking ready for review.
+- Fixed: on the full-page view, the chat with Kiki could stop following the latest message after the box got shorter.
+
 ## 1.2.94 — 2026-12-22
 - Fixed: the sidebar shows "Running" while a batch of subagents is still working, and rows in the batch list no longer start with a file name or an English field name.
 
