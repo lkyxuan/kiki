@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.89 — 2026-12-22
+- Added: Stop Kiki from Chrome (extension 0.1.14): press Stop Kiki in the extension, Cancel on Chrome's bar, or close the page it is using. It stays stopped until you press Continue.
+
 ## 1.2.88 — 2026-12-22
 - Added: a batch of subagents now shows its progress in the conversation, and a side tab lists every one of them. You can search, filter, open any of them, or stop the whole batch and keep what's finished.
 
