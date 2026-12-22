@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.21 — 2026-12-23
+- Improved: a new conversation now sees the last few turns of your main chat, so "go with the second one" just works, and it is told to work out what your everyday words mean and do the job to a professional standard, without adding things you didn't ask for.
+- Improved: when something you say mid-conversation could mean two things, the conversation first says which one it took, then does it.
+
 ## 1.3.20 — 2026-12-23
 - Fixed: choosing Reject right after an approval pops up no longer gets switched back to Approve before you press Enter.
 - Improved: work that no orchestrator covers now opens in a new "Unfiled" place with every tool available, so Kiki sticks to handing work out. The closest orchestrators are asked first, and a conversation can hand a job back if it landed in the wrong place.
