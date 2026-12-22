@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.3 — 2026-12-22
+- Fixed: when a batch of subagents misses something, the new subagents only do the missing part instead of redoing the whole job, and finished work is no longer counted as failed.
+
 ## 1.3.2 — 2026-12-22
 - Changed: only a batch of subagents gets the automatic check of the whole answer. Subagents sent one by one to keep the conversation clean no longer cost an extra check.
 
