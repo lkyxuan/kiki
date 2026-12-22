@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.78 — 2026-12-22
+- Changed: Members can now use each other's past results and notes even when they came from web pages; checks before sending, paying or deleting stay the same.
+
 ## 1.2.77 — 2026-12-22
 - Improved: if Kiki restarts while a batch of subagents is running, it now picks up where it left off and only runs the items that were not finished.
 
