@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.5 — 2026-12-22
+- Changed: when a search returns a lot of text, long lines are shortened around the match, so members spend fewer tokens. Every match is still listed.
+- Changed: batches of subagents are split into narrower tasks, so they spend fewer tokens. If you name a token limit, the batch stops there, gives you what is finished and asks before carrying on.
+
 ## 1.3.4 — 2026-12-22
 - Improved: every result on Kiki's page now remembers which conversation it came from, so replying to it goes straight back there; Kiki also looks at everything since you last spoke.
 - Improved: results on Kiki's page always match the conversation they came from: change it there and it changes here.
