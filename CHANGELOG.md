@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.2.75 — 2026-12-22
+- Changed: documents are now shown in your language only when the member writes your copy; Kiki no longer machine-translates whole documents, and "Translate this" asks the member to write one.
+
 ## 1.2.74 — 2026-12-22
 - Changed: questions, checklist steps and notes that members show you are now written directly in your language and shown exactly as written, instead of being translated afterwards; members may use any language among themselves.
 
