@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.13 — 2026-12-23
+- Fixed: when you ask for something on the Kiki page, Kiki now tells you there in one sentence when it is done, and when a conversation is waiting on you. Before, both stayed inside that conversation.
+- Changed: other finished work (scheduled jobs, work handed between conversations) shows up as a card on the right instead of a message, so the Kiki page only speaks when you may want to reply.
+- Added: a conversation can speak up on the Kiki page when it finds something you should know, such as an email that needs an answer today. Reply there and it goes back to that conversation.
+
 ## 1.3.12 — 2026-12-23
 - Changed: each orchestrator's skills now stay in its own folder as a single copy, and the others can find, use and edit them; an edit applies everywhere. Skills from the old shared library move back automatically, with a backup.
 
