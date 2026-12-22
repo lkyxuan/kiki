@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.18 — 2026-12-23
+- Improved: subagents are told up front how long an answer to write and to put every conclusion first, so nothing important gets left out.
+
 ## 1.3.17 — 2026-12-23
 - Improved: long conversations on large-context models keep far more detail before Kiki summarizes them.
 - Improved: subagents that are still working are no longer stopped at 30 minutes, and long results are kept in full.
