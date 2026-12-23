@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.43 — 2026-12-24
+- Fixed: the × on image and file thumbnails now sits exactly in the center of its button.
+
 ## 1.3.42 — 2026-12-24
 - Added: after you switch a conversation to another agent or model, it can look back through the whole conversation, including what earlier steps read, instead of only the recent part.
 
