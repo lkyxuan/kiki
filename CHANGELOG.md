@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.48 — 2026-12-24
+- Fixed: whatever you type now shows up the moment you send it and stays on screen, no matter how long Kiki takes to work out what to do with it. Before, it could vanish and only come back together with the reply.
+- Improved: if a message can't be sent, your words go back into the input box with the reason.
+- Fixed: buttons on the Models settings page no longer jump down just as you click them while the page is loading.
+
 ## 1.3.47 — 2026-12-24
 - Improved: agents running on Antigravity now answer your questions right away in the side chat while they keep working, just like Claude Code agents.
 - Fixed: when you sent messages while an Antigravity agent was working, its replies along the way were dropped and only the last one was kept.
