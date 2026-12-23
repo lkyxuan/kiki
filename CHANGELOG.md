@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.45 — 2026-12-24
+- Improved: in a conversation, the time of your messages now sits at the top right, the same place as the time of Kiki's replies.
+- Fixed: during first-time setup, going back from choosing models and connecting again right away no longer leaves the page stuck.
+
 ## 1.3.44 — 2026-12-24
 - Added: members working through Claude Code, Codex, Antigravity and other engines now show the same live step checklist at the top of the conversation.
 
