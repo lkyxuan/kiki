@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.31 — 2026-12-23
+- Added: what you say is now translated into English before it reaches a working conversation, so the model works at its best. You still see your own words, and if the translation fails your original words are sent. Translation uses your Cheapest model by default, and Settings suggests connecting an inexpensive one if you have none.
+
 ## 1.3.30 — 2026-12-23
 - Changed: Default models now show as three side-by-side cards (Smartest, Best value, Cheapest), both when you first connect a provider and in Settings › Models. Each use picks its tier from a menu, with a one-click way back to the default.
 
