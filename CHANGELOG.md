@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.37 — 2026-12-24
+- Fixed: Adding a message while a Claude Code member is running a long command no longer marks the job as done early, and the member's next steps are no longer blocked.
+
 ## 1.3.36 — 2026-12-24
 - Fixed: a message you send no longer disappears from the conversation until the reply arrives; it stays visible from the moment you send it.
 
