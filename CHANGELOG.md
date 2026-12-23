@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.52 — 2026-12-24
+- Added: everything a coordinator starts with — instructions, rules, what it remembers, notes, and what is shared about you — can now be read and edited in the right column.
+
+## 1.3.51 — 2026-12-24
+- Added: Grok (xAI's Grok Build) is now a full engine, for Kiki itself as well as agents: it uses Kiki's tools and approvals, streams as it writes, and lets you chat on the side or add a message while it works.
+- Improved: what Grok uses is now counted in your spending.
+
 ## 1.3.50 — 2026-12-24
 - Added: hover any link in a chat to get a Copy button for the full address, or select some text and copy it with one click. Right-click a link or a message to copy it too.
 - Fixed: copying text that includes a shortened link now gives you the full address.
