@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.34 — 2026-12-23
+- Changed: English documents a coordinator hands in are now translated directly into your interface language, instead of being rewritten next to the conversation. When a document changes, only the changed paragraphs are translated again, so updates are faster and cheaper; if translation fails you see the English, marked as not translated.
+
 ## 1.3.33 — 2026-12-23
 - Fixed: Kiki is no longer cut off at the sides in 21 outfits, the coloured fringe around her moving pictures is gone, and the "Kiki moves" download is about 1 GB instead of 8 GB (installed copies are replaced once).
 - Changed: Kiki and its members now work entirely in English inside, and everything written for you (replies, cards, checklists, reports) is translated into your interface language before you see it. Replies appear paragraph by paragraph, and if a translation fails you see the English text marked as not translated. Nothing changes if you use Kiki in English.
