@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.29 — 2026-12-23
+- Improved: Kiki checks a Xiaohongshu post again the next day even after it goes public, since a post can still be restricted hours later, and knows where to read the reason.
+
 ## 1.3.28 — 2026-12-23
 - Improved: merging one orchestrator into another now moves its conversations and files over, instead of sending the conversations to the trash.
 - Fixed: on the Kiki page, the conversation stays on the latest line when you enlarge the window.
