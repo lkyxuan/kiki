@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.40 — 2026-12-24
+- Fixed: big jobs that get split many times are no longer stopped after 4 levels or 20 tasks; the only cap left is 1024 tasks per job.
+
 ## 1.3.39 — 2026-12-24
 - Improved: when a reply names one of your orchestrators, click the name to open its page.
 
