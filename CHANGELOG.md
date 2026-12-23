@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.38 — 2026-12-24
+- Improved: say in any conversation that a job goes to one of your coordinators, and you carry on there: it answers with the earlier turns in hand, and the old conversation is marked done.
+
 ## 1.3.37 — 2026-12-24
 - Fixed: Adding a message while a Claude Code member is running a long command no longer marks the job as done early, and the member's next steps are no longer blocked.
 
