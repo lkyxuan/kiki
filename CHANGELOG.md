@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.42 — 2026-12-24
+- Added: after you switch a conversation to another agent or model, it can look back through the whole conversation, including what earlier steps read, instead of only the recent part.
+
 ## 1.3.41 — 2026-12-24
 - Improved: when Claude Code, Codex, Antigravity and other agents work inside Kiki, every step they take is now saved in the conversation as it happens, including what they read, so you can switch agents and check back later.
 - Improved: switching a long conversation to another agent now carries over more of the earlier messages, plus the steps already taken.
