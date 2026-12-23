@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.30 — 2026-12-23
+- Changed: Default models now show as three side-by-side cards (Smartest, Best value, Cheapest), both when you first connect a provider and in Settings › Models. Each use picks its tier from a menu, with a one-click way back to the default.
+
 ## 1.3.29 — 2026-12-23
 - Improved: Kiki checks a Xiaohongshu post again the next day even after it goes public, since a post can still be restricted hours later, and knows where to read the reason.
 
