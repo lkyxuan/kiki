@@ -1,0 +1,43 @@
+# Runs only in the public repo lkyxuan/kiki. GitHub cancels a job after 15 minutes when no free macOS runner is
+# available ("The job was not acquired by Runner of type hosted"), and the release never comes out.
+# This asks again for the newest build-from-pro run, and only when that is what happened:
+#   - a build that did get a runner and then failed is left alone (that needs a look, not a retry)
+#   - an older version is never rebuilt once a newer one was requested, or it would be published after it
+#   - after MAX attempts (15 minutes each) it stops and leaves a warning
+# Runs right after a build ends, plus every 30 minutes in case that trigger is missed.
+name: build-retry
+on:
+  workflow_run:
+    workflows: [build-from-pro]
+    types: [completed]
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+concurrency:
+  group: build-retry
+  cancel-in-progress: false
+jobs:
+  retry:
+    if: github.repository == 'lkyxuan/kiki'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ask again if no macOS runner was available
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          WORKFLOW: build-from-pro.yml
+          MAX: 24
+        run: |
+          set -euo pipefail
+          run=$(gh api "repos/$REPO/actions/workflows/$WORKFLOW/runs?per_page=1" --jq '.workflow_runs[0] | "\(.id) \(.status) \(.conclusion) \(.run_attempt) \(.display_title)"')
+          read -r id status conclusion attempt title <<<"$run"
+          if [ "$status $conclusion" != "completed failure" ]; then echo "$title: $status $conclusion, nothing to do"; exit 0; fi
+          # Every job was cancelled without ever getting a runner
+          starved=$(gh api "repos/$REPO/actions/runs/$id/jobs" --jq '(.jobs | length > 0) and all(.jobs[]; .conclusion == "cancelled" and (.runner_name // "") == "")')
+          if [ "$starved" != true ]; then echo "$title ran and failed. Not a runner shortage, leaving it alone"; exit 0; fi
+          if [ "$attempt" -ge "$MAX" ]; then echo "::warning::$title: no macOS runner after $attempt attempts, giving up"; exit 0; fi
+          gh api -X POST "repos/$REPO/actions/runs/$id/rerun-failed-jobs" >/dev/null
+          echo "$title: no macOS runner on attempt $attempt, asked again"
