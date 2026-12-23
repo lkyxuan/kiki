@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.33 — 2026-12-23
+- Fixed: Kiki is no longer cut off at the sides in 21 outfits, the coloured fringe around her moving pictures is gone, and the "Kiki moves" download is about 1 GB instead of 8 GB (installed copies are replaced once).
+- Changed: Kiki and its members now work entirely in English inside, and everything written for you (replies, cards, checklists, reports) is translated into your interface language before you see it. Replies appear paragraph by paragraph, and if a translation fails you see the English text marked as not translated. Nothing changes if you use Kiki in English.
+
 ## 1.3.32 — 2026-12-23
 - Added: keep talking while a conversation is working. Your message is answered in a new Side chat tab on the right without interrupting the work, and only goes into the main conversation when it affects the work or you send it there.
 
