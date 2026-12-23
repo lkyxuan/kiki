@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.50 — 2026-12-24
+- Added: hover any link in a chat to get a Copy button for the full address, or select some text and copy it with one click. Right-click a link or a message to copy it too.
+- Fixed: copying text that includes a shortened link now gives you the full address.
+
 ## 1.3.49 — 2026-12-24
 - Fixed: the instructions shown for a coordinator now always match what it actually reads when it starts working.
 
