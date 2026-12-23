@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.44 — 2026-12-24
+- Added: members working through Claude Code, Codex, Antigravity and other engines now show the same live step checklist at the top of the conversation.
+
 ## 1.3.43 — 2026-12-24
 - Fixed: the × on image and file thumbnails now sits exactly in the center of its button.
 
