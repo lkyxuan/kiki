@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.75 — 2026-12-25
+- Fixed: when an AI account's sign-in expires, Kiki now gives you a link to sign in again. If you sign in on another computer, just send Kiki the address of the last page and it finishes the sign-in.
+- Fixed: reports from Kiki's helper conversations no longer show up as an English message from you.
+
 ## 1.3.74 — 2026-12-25
 - Fixed: the model you pick in the main Kiki chat is now used by the new conversations it opens, instead of falling back to the default.
 
