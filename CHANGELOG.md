@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.57 — 2026-12-24
+- Added: the right column now has two sides. Open a conversation to see exactly what was sent to the model on each turn, piece by piece, with real character counts and the original text. Open the coordinator to change its settings.
+- Changed: a coordinator's skills are no longer a wall of checkboxes. Its own skills are listed, and the ones it may borrow fold into one searchable line.
+
 ## 1.3.56 — 2026-12-24
 - Fixed: when you add a message while a member is working, its earlier answer no longer shows up twice.
 
