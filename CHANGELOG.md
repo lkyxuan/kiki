@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.62 — 2026-12-25
+- Changed: each coordinator now has a separate "Finding" note that Kiki reads only when deciding who should take a request. Working conversations no longer carry it, so you can make it as detailed as you like. Existing descriptions are split automatically, with a backup kept.
+
 ## 1.3.61 — 2026-12-24
 - Improved: a conversation's record now shows what each part costs. Every piece sent to the model lists its real token count with a proportion bar, followed by the tools used (how many times, how much they returned) and the skills that came along. Counts come from the model's own public tokenizer (DeepSeek today); models without one still show the reported total.
 
