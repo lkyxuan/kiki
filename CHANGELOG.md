@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.63 — 2026-12-25
+- Improved: Kiki now looks through all of a coordinator's open conversations when deciding which one your message continues, not just the latest eight. When there are too many coordinators or conversations to read at once, it first narrows them down to the closest ones with the on-device models.
+
 ## 1.3.62 — 2026-12-25
 - Changed: each coordinator now has a separate "Finding" note that Kiki reads only when deciding who should take a request. Working conversations no longer carry it, so you can make it as detailed as you like. Existing descriptions are split automatically, with a backup kept.
 
