@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.61 — 2026-12-24
+- Improved: a conversation's record now shows what each part costs. Every piece sent to the model lists its real token count with a proportion bar, followed by the tools used (how many times, how much they returned) and the skills that came along. Counts come from the model's own public tokenizer (DeepSeek today); models without one still show the reported total.
+
 ## 1.3.60 — 2026-12-24
 - Improved: an orchestrator's setup now looks the same everywhere. The orchestrator page and the right column of a conversation show the same boxes (rules, memory, tools and skills, config), with tabs on top to jump between them.
 
