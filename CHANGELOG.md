@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.69 — 2026-12-25
+- Improved: in a conversation's record, everything really sent to the model now shows in a code box with its true line numbers, and anything that could have been sent but wasn't is listed too.
+
 ## 1.3.68 — 2026-12-25
 - Improved: In the sidebar, click a coordinator's avatar or name to open that coordinator; click anywhere else on the row to open the conversation. Hovering now shows which one you are about to open.
 
