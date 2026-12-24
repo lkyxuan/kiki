@@ -6,6 +6,16 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.80 — 2026-12-25
+- Fixed: members running on Antigravity now see how each Kiki tool works, so checklists and hand-ins no longer fail on guessed arguments.
+- Fixed: a document handed in with a report always has a card to open, and is translated without an extra step.
+- Fixed: longer reports and documents no longer stay untranslated when the translation model is slow.
+- Fixed: stopping a conversation now also stops the command it was running.
+- Fixed: finished work is no longer marked as waiting for you just because the reply ends with a polite "let me know".
+- Fixed: documents saved outside the notes folder now show a card you can open.
+- Fixed: cards on the Kiki page show the conversation title instead of an internal name, and checklists tick off steps for every engine.
+- Fixed: Kiki no longer switches you to a newly started conversation after you've opened another one, or when you started it from a different window.
+
 ## 1.3.79 — 2026-12-25
 - Improved: the Orchestrators page now has an "All orchestrators" entry holding everything shared by all of them, and shared settings are edited only there; each orchestrator's page shows them read-only next to its own settings.
 - Added: an orchestrator's page now also lists its routines, the pull requests it is watching, the files it keeps and how often its instructions were changed.
