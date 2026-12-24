@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.77 — 2026-12-25
+- Added: when a subscription's usage limit runs out mid-task, Kiki now picks the job back up in the same conversation once the limit resets.
+
 ## 1.3.76 — 2026-12-25
 - Changed: background jobs now live in one place, Space › Background automations. Their switches moved out of Settings, and you can read the prompt behind each small job there.
 - Added: you can change what time the daily briefing arrives, and see where each part of it comes from.
