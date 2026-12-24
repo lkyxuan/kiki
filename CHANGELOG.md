@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.67 — 2026-12-25
+- Improved: In an orchestrator's settings, the notes for working and for finding now sit in one card with two tabs. Each shows its length and what is missing, and every section can be edited in place. Your corrections are listed separately and can be removed or undone.
+
 ## 1.3.66 — 2026-12-25
 - Fixed: translating a document no longer keeps failing when the model Kiki picked automatically has been taken down or can't write text; Kiki now switches to the next cheapest one.
 
