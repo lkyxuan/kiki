@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.73 — 2026-12-25
+- Fixed: Coordinators now start with what they remember and their notes list on every engine (Claude Code, Codex, Antigravity, Grok, DSH and others), not only on the built-in one.
+
 ## 1.3.72 — 2026-12-25
 - Security: background and notification programs that come with plugins now run in the same sandbox as the member they belong to, without access to your keys.
 - Security: members can no longer change the extensions Kiki loads by itself.
