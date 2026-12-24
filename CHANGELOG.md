@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.74 — 2026-12-25
+- Fixed: the model you pick in the main Kiki chat is now used by the new conversations it opens, instead of falling back to the default.
+
 ## 1.3.73 — 2026-12-25
 - Fixed: Coordinators now start with what they remember and their notes list on every engine (Claude Code, Codex, Antigravity, Grok, DSH and others), not only on the built-in one.
 
