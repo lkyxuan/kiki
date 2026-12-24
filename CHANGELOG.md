@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.70 — 2026-12-25
+- Improved: side chats now open in the right panel as soon as you send one, each shown as its own card with the same buttons as other cards.
+
 ## 1.3.69 — 2026-12-25
 - Improved: in a conversation's record, everything really sent to the model now shows in a code box with its true line numbers, and anything that could have been sent but wasn't is listed too.
 
