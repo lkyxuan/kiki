@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.72 — 2026-12-25
+- Security: background and notification programs that come with plugins now run in the same sandbox as the member they belong to, without access to your keys.
+- Security: members can no longer change the extensions Kiki loads by itself.
+- Security: members can no longer edit installed themes; installing from the store works as before.
+
 ## 1.3.71 — 2026-12-25
 - Fixed: when you ask for a post once, the same text is no longer posted twice on the same platform, even if the job is retried or picked up again after a restart. Ask again and it posts again.
 
