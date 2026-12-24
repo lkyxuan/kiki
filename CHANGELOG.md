@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.78 — 2026-12-25
+- Improved: giving a coordinator a new job now switches to the conversation right away. It opens in the background while a line shows what Kiki is doing at that moment.
+
 ## 1.3.77 — 2026-12-25
 - Added: when a subscription's usage limit runs out mid-task, Kiki now picks the job back up in the same conversation once the limit resets.
 
