@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.71 — 2026-12-25
+- Fixed: when you ask for a post once, the same text is no longer posted twice on the same platform, even if the job is retried or picked up again after a restart. Ask again and it posts again.
+
 ## 1.3.70 — 2026-12-25
 - Improved: side chats now open in the right panel as soon as you send one, each shown as its own card with the same buttons as other cards.
 
