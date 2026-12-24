@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.58 — 2026-12-24
+- Added: a conversation can now find another one by itself, ask it for something, wait for it and bring the result back, so a post that needs an image gets one without you passing messages around.
+- Added: every file a conversation makes is recorded with its own number, and Trace can find who made it, when and from what request, by file name or number.
+
 ## 1.3.57 — 2026-12-24
 - Added: the right column now has two sides. Open a conversation to see exactly what was sent to the model on each turn, piece by piece, with real character counts and the original text. Open the coordinator to change its settings.
 - Changed: a coordinator's skills are no longer a wall of checkboxes. Its own skills are listed, and the ones it may borrow fold into one searchable line.
