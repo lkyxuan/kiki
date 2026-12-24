@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.65 — 2026-12-25
+- Improved: when you ask for a new conversation, or a conversation needs help from elsewhere, Kiki now works out who it belongs to, asks you there if unsure, and leaves a link to where it went.
+
 ## 1.3.64 — 2026-12-25
 - Improved: easier reading in the four-column view, in light and dark. Headings now stand out, while long text, lists and conversation titles in the sidebar are softer and slightly smaller.
 
