@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.53 — 2026-12-24
+- Changed: opening a conversation from Space, Orchestrators, Trace, Library or Roundtables now always uses the full conversation view instead of a panel sliding in from the right. Closing it, or marking it done, takes you back to the page and card you came from.
+
 ## 1.3.52 — 2026-12-24
 - Added: everything a coordinator starts with — instructions, rules, what it remembers, notes, and what is shared about you — can now be read and edited in the right column.
 
