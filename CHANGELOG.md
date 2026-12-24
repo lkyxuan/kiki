@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.79 — 2026-12-25
+- Improved: the Orchestrators page now has an "All orchestrators" entry holding everything shared by all of them, and shared settings are edited only there; each orchestrator's page shows them read-only next to its own settings.
+- Added: an orchestrator's page now also lists its routines, the pull requests it is watching, the files it keeps and how often its instructions were changed.
+
 ## 1.3.78 — 2026-12-25
 - Improved: giving a coordinator a new job now switches to the conversation right away. It opens in the background while a line shows what Kiki is doing at that moment.
 
