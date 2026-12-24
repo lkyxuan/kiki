@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.59 — 2026-12-24
+- Fixed: Trace no longer lists engine session files as work, and a picture copied from another conversation shows as taken from there.
+
 ## 1.3.58 — 2026-12-24
 - Added: a conversation can now find another one by itself, ask it for something, wait for it and bring the result back, so a post that needs an image gets one without you passing messages around.
 - Added: every file a conversation makes is recorded with its own number, and Trace can find who made it, when and from what request, by file name or number.
