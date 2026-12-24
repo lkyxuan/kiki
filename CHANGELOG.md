@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.81 — 2026-12-25
+- Added: for conversations run by Claude Code or Codex, the record in the right-hand column now also shows the engine's built-in prompt, read-only.
+
 ## 1.3.80 — 2026-12-25
 - Fixed: members running on Antigravity now see how each Kiki tool works, so checklists and hand-ins no longer fail on guessed arguments.
 - Fixed: a document handed in with a report always has a card to open, and is translated without an extra step.
