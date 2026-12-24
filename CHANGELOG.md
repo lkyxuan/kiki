@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.66 — 2026-12-25
+- Fixed: translating a document no longer keeps failing when the model Kiki picked automatically has been taken down or can't write text; Kiki now switches to the next cheapest one.
+
 ## 1.3.65 — 2026-12-25
 - Improved: when you ask for a new conversation, or a conversation needs help from elsewhere, Kiki now works out who it belongs to, asks you there if unsure, and leaves a link to where it went.
 
