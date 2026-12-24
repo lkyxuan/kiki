@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.60 — 2026-12-24
+- Improved: an orchestrator's setup now looks the same everywhere. The orchestrator page and the right column of a conversation show the same boxes (rules, memory, tools and skills, config), with tabs on top to jump between them.
+
 ## 1.3.59 — 2026-12-24
 - Fixed: Trace no longer lists engine session files as work, and a picture copied from another conversation shows as taken from there.
 
