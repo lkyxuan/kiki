@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.82 — 2026-12-25
+- Fixed: a subagent's report no longer shows raw English and internal links in the conversation, and conversation titles keep people's names the way you wrote them.
+
 ## 1.3.81 — 2026-12-25
 - Added: for conversations run by Claude Code or Codex, the record in the right-hand column now also shows the engine's built-in prompt, read-only.
 
