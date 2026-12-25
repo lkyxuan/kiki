@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.89 — 2026-12-25
+- Changed: after you sign in to a model provider, you now land on a page with Kiki that tells you whether it worked and what to do next.
+
 ## 1.3.88 — 2026-12-25
 - Changed: Google's images, voice and video now have their own page under Settings › Providers › Tool services, with their monthly budget. The Google page under AI models is only about chat models.
 
