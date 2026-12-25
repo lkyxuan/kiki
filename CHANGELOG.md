@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.85 — 2026-12-25
+- Improved: the tabs at the top of the right column now switch sections: only the one you pick is shown. Same on All coordinators, a coordinator's page and a chat's record.
+
 ## 1.3.84 — 2026-12-25
 - Fixed: asking Kiki to set up a new orchestrator now goes straight to HR, which suggests a name on a card and creates it once you say yes, instead of ending with a request for a permission that doesn't exist. The conversation where you asked then moves to the new orchestrator.
 
