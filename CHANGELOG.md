@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.95 — 2026-12-26
+- Fixed: when you ask for a change to a suggestion card, such as a different name, the old card now closes when the new one appears.
+- Fixed: suggestion card titles no longer mix in English, and the text now names the buttons as they appear on the card.
+- Improved: you can answer a suggestion card by typing, for example "OK, build it", instead of clicking the button.
+- Fixed: a plugin's notification program that left something running in the background could keep Kiki waiting past its time limit.
+- Fixed: a message or card that just arrived in an open conversation could disappear, or show twice, until the page refreshed.
+
 ## 1.3.94 — 2026-12-25
 - Added: `kiki members`, `kiki memory`, `kiki schedule` and `kiki settings` let you see and change agents, what they remember, scheduled tasks and settings from Terminal.
 
