@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.90 — 2026-12-25
+- Improved: Creating an orchestrator no longer means planning it first. Say what you want one for and tap Yes: it is set up with sensible defaults, then opens its first conversation, tells you how it understands its role and asks only what it can't settle. Tap an option or just type; it updates its own instructions.
+
 ## 1.3.89 — 2026-12-25
 - Changed: after you sign in to a model provider, you now land on a page with Kiki that tells you whether it worked and what to do next.
 
