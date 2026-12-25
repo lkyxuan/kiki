@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.96 — 2026-12-26
+- Changed: keys for web search (Tavily, Brave, Exa), Google images/voice/video, external memory and cloud backup moved from Settings to the Connectors page, next to the one-click sign-ins. Monthly budgets and search order are there too; your saved keys keep working.
+
 ## 1.3.95 — 2026-12-26
 - Fixed: when you ask for a change to a suggestion card, such as a different name, the old card now closes when the new one appears.
 - Fixed: suggestion card titles no longer mix in English, and the text now names the buttons as they appear on the card.
