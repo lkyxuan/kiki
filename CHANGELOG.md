@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.93 — 2026-12-25
+- Added: a Connectors page in the sidebar. Sign in once to link official services like Cloudflare, Vercel, Supabase, Notion and Linear, and choose which orchestrators can use each one and whether they can make changes.
+- Changed: MCP servers you add yourself moved from Settings › Toolbox to the bottom of the Connectors page.
+
 ## 1.3.92 — 2026-12-25
 - Fixed: a new coordinator's first conversation now uses the model you had picked when you asked for it.
 
