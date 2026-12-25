@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.92 — 2026-12-25
+- Fixed: a new coordinator's first conversation now uses the model you had picked when you asked for it.
+
 ## 1.3.91 — 2026-12-25
 - Fixed: asking Kiki to create a coordinator, or starting a round table, now also uses the model you picked in the main chat.
 - Added: the `kiki` command. Open Kiki once, then type `kiki` in Terminal to chat, or `kiki -p "…"` to get one answer and exit, so scripts and other AI tools can use Kiki too.
