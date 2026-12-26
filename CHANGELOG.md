@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.98 — 2026-12-26
+- Fixed: when a member searches for a tool it can't use in that conversation, it is told so directly instead of getting unrelated suggestions.
+
 ## 1.3.97 — 2026-12-26
 - Added: Gmail on the Connectors page (read-only, using Google's own service). When Kiki signs in to a site for you and the site emails a code, Kiki now gets the code and fills it in instead of asking you. It only uses mail from that same site, never shows the code in the chat, and leaves banking, payment and password-change codes to you.
 
