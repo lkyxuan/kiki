@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.3.99 — 2026-12-26
+- Added: pick a thinking level for any model from the small arrow next to it in the model menu, for one conversation or as a coordinator's default.
+- Improved: the model menu shows Claude models by version like every other model, and shows which model Codex and other command-line agents are using.
+
 ## 1.3.98 — 2026-12-26
 - Fixed: when a member searches for a tool it can't use in that conversation, it is told so directly instead of getting unrelated suggestions.
 
