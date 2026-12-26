@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.13 — 2026-12-27
+- Improved: when an orchestrator builds an app, it now makes a page you can open first and fills in the features afterwards. A card for the app shows up in the conversation as soon as it starts, and the open page refreshes as it changes.
+- Improved: opening an app now floats it over the page you are on: the app on the left, the conversation that made it on the right. Say what to change and the app refreshes; close it and you are back where you were. More › “Change it in a new conversation” hands the app to a new conversation.
+- Improved: the Documents tab in the third column is now “Finished work” and lists apps too: the ones made in this conversation, or all apps of the orchestrator you are looking at.
+- Improved: jobs an app starts by itself belong to the app now. Find them under More › Past jobs; they no longer mix into the orchestrator's conversations unless one needs you.
+- Fixed: A click on the Connectors or Apps page could be lost if the page refreshed while the mouse button was down.
+
 ## 1.4.12 — 2026-12-27
 - Fixed: agents working on another computer can now open the images, files and folders you attach in a conversation.
 
