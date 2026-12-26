@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.8 — 2026-12-26
+- Added: Kiki can now save files from the web pages it opens: the original picture or video instead of a screenshot, and whatever a page's download button gives. Files go into the agent's own folder, up to 40 MB each. In Chrome this needs Kiki extension 0.1.21 or later.
+
 ## 1.4.7 — 2026-12-26
 - Added: pick the model for Codex, Grok, Qwen Code, Kimi Code, Copilot, Gemini CLI, Qoder and Antigravity right from the model menu. Open the small arrow next to the agent to see its own models and thinking levels, for one chat or as a coordinator's default.
 - Added: for a chat run by Droid, the same arrow opens its terminal with /model already typed, so you only have to pick.
