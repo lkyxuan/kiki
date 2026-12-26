@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.4 — 2026-12-26
+- Removed: installing looks from the Talent site. The site had no looks left to install. Looks you added to the themes folder yourself still work, and installing orchestrators from the site is unchanged.
+
 ## 1.4.3 — 2026-12-26
 - Improved: thinking levels in Settings › Models › By purpose now match what each model really offers.
 
