@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.1 — 2026-12-26
+- Improved: the thinking level menu now lists the levels each model really offers, such as Extra high and Max, instead of always Low, Medium, and High.
+
 ## 1.4.0 — 2026-12-26
 - Added: a coordinator can now make its own small apps with a page and a backend, and stays a normal coordinator. Sharing the coordinator brings its apps along but never your data.
 - Added: app pages can show images from their own data folder.
