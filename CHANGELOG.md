@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.10 — 2026-12-27
+- Fixed: every session on an orchestrator's page now says what state it is in, such as Completed, Needs input or Idle, instead of only an empty circle.
+- Removed: the "Follows Kiki's rules" strip at the top of an orchestrator's page. If the engine it uses can't do something, one line says so.
+- Fixed: Kiki's page no longer stops following the latest line when the area below the conversation opens and closes quickly.
+
 ## 1.4.9 — 2026-12-27
 - Fixed: asking for a new conversation no longer opens two. The new one starts talking with you right away, and saying it inside an older conversation still opens a new one.
 - Fixed: a conversation opened from another one now gets a proper title in your language instead of a cut-off English phrase.
