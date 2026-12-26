@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.9 — 2026-12-27
+- Fixed: asking for a new conversation no longer opens two. The new one starts talking with you right away, and saying it inside an older conversation still opens a new one.
+- Fixed: a conversation opened from another one now gets a proper title in your language instead of a cut-off English phrase.
+
 ## 1.4.8 — 2026-12-26
 - Added: Kiki can now save files from the web pages it opens: the original picture or video instead of a screenshot, and whatever a page's download button gives. Files go into the agent's own folder, up to 40 MB each. In Chrome this needs Kiki extension 0.1.21 or later.
 
