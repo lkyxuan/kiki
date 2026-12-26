@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.5 — 2026-12-26
+- Added: connect Gmail, iCloud, QQ or 163 mail under Connectors with an address and an app password, so Kiki can search and read your mail and fill in sign-in codes by itself. Kiki only reads; it never sends or deletes mail.
+- Changed: Gmail no longer needs an access file from Google. If you connected it that way before, sign in again with an app password.
+
 ## 1.4.4 — 2026-12-26
 - Removed: installing looks from the Talent site. The site had no looks left to install. Looks you added to the themes folder yourself still work, and installing orchestrators from the site is unchanged.
 
