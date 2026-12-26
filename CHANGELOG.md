@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.11 — 2026-12-27
+- Fixed: files dropped or picked in the Mac app now upload when it is connected to a remote Kiki. They used to fail with "the file is empty".
+- Added: drag or paste a whole folder into a conversation. The card shows how many files it has, its size and the upload progress, and asks first when it is large.
+- Fixed: files between 25 MB and 50 MB no longer fail to upload when you use Kiki through the remote relay.
+
 ## 1.4.10 — 2026-12-27
 - Fixed: every session on an orchestrator's page now says what state it is in, such as Completed, Needs input or Idle, instead of only an empty circle.
 - Removed: the "Follows Kiki's rules" strip at the top of an orchestrator's page. If the engine it uses can't do something, one line says so.
