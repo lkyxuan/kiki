@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.2 — 2026-12-26
+- Added: an Apps page in the sidebar lists every app your coordinators made, plus usage. Open one and it fills the main area, with its coordinator's chat on the right. You can restart its background program, share it or remove it; your data stays unless you say otherwise.
+- Fixed: Keyboard focus no longer jumps out of the model menu when the list finishes loading.
+
 ## 1.4.1 — 2026-12-26
 - Improved: the thinking level menu now lists the levels each model really offers, such as Extra high and Max, instead of always Low, Medium, and High.
 
