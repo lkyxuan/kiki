@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.12 — 2026-12-27
+- Fixed: agents working on another computer can now open the images, files and folders you attach in a conversation.
+
 ## 1.4.11 — 2026-12-27
 - Fixed: files dropped or picked in the Mac app now upload when it is connected to a remote Kiki. They used to fail with "the file is empty".
 - Added: drag or paste a whole folder into a conversation. The card shows how many files it has, its size and the upload progress, and asks first when it is large.
