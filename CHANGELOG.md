@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.18 — 2026-12-27
+- Improved: scheduled tasks that come with Kiki now carry a "System" tag, so you can tell them apart from the ones you added. You can still pause them.
+- Fixed: the tool install window now always closes with Esc, even after you click inside it.
+
 ## 1.4.17 — 2026-12-27
 - Fixed: opening an item in the conversation record panel no longer stays on "Loading…" while the conversation is running or when a request gets no reply.
 - Improved: the conversation record panel now uses the concise, consistent wording of professional developer tools, with explanations folded away by default.
