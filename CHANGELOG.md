@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.16 — 2026-12-27
+- Fixed: Kiki no longer freezes when it looks for finished files in a conversation that contains images.
+- Fixed: a terminal agent that was closed while Kiki was restarting no longer stays "waiting for you".
+
 ## 1.4.15 — 2026-12-27
 - Fixed: the daily briefing no longer lists outside agents you already dismissed under "Waiting for you".
 
