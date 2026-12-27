@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.19 — 2026-12-27
+- Improved: the conversation list, main conversation, input box and work panel now use concise, professional wording for status, buttons and error messages.
+
 ## 1.4.18 — 2026-12-27
 - Improved: scheduled tasks that come with Kiki now carry a "System" tag, so you can tell them apart from the ones you added. You can still pause them.
 - Fixed: the tool install window now always closes with Esc, even after you click inside it.
