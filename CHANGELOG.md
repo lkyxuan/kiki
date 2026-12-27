@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.20 — 2026-12-27
+- Improved: the Space, orchestrator, trace, Settings and Connectors pages, plus error messages, now use concise, professional wording for tabs, status, buttons and hints.
+- Fixed: the "write outside" row in Settings › Auto-approve no longer shows "undefined" as its description.
+
 ## 1.4.19 — 2026-12-27
 - Improved: the conversation list, main conversation, input box and work panel now use concise, professional wording for status, buttons and error messages.
 
