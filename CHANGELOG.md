@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.15 — 2026-12-27
+- Fixed: the daily briefing no longer lists outside agents you already dismissed under "Waiting for you".
+
 ## 1.4.14 — 2026-12-27
 - Improved: documents, web pages and images now open in the same floating window as apps, with the conversation that made them on the right.
 - Added: "Start a new conversation to change it" on any document, page or image; from then on it opens next to the new conversation.
