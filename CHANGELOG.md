@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.22 — 2026-12-29
+- Fixed: Kiki no longer freezes when a tool result or a reply contains very long unbroken text, such as an encoded image.
+
 ## 1.4.21 — 2026-12-27
 - Improved: when a conversation gets stuck, it now asks Kiki to find help first, and only comes to you when that does not solve it or only you can.
 
