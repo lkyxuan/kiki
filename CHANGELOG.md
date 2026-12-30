@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.26 — 2026-12-30
+- Added: a "By folder" view in the sidebar. Orchestrators show up under the folders you put them in, and a collapsed folder still tells you how many conversations are waiting on you.
+- Improved: an orchestrator's finished work is now grouped by conversation, and you can filter it by time and type.
+
 ## 1.4.25 — 2026-12-30
 - Changed: a folder is a coordinator only when it contains an `agent.json` file, so you can keep ordinary folders next to your coordinators. Existing coordinators get the file automatically.
 
