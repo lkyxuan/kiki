@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.23 — 2026-12-30
+- Added: everything an orchestrator makes now goes in the `artifacts` folder inside its own folder, with one subfolder per session named after its title and session ID, so finished files are always easy to find.
+- Added: right-click a session, or open its ⋯ menu, to copy its session ID.
+
 ## 1.4.22 — 2026-12-29
 - Fixed: Kiki no longer freezes when a tool result or a reply contains very long unbroken text, such as an encoded image.
 
