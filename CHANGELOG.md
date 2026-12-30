@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.25 — 2026-12-30
+- Changed: a folder is a coordinator only when it contains an `agent.json` file, so you can keep ordinary folders next to your coordinators. Existing coordinators get the file automatically.
+
 ## 1.4.24 — 2026-12-30
 - Fixed: Kiki now follows your computer's time zone everywhere. Times that were always shown in UTC+8 are now local, and if you change time zones, repeating tasks move to the same clock time in the new place without a restart.
 
