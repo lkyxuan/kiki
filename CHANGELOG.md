@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.29 — 2026-12-31
+- Fixed: chats that ask for a new coordinator, and roundtables, now get a short title that sums them up instead of the cut-off start of your message.
+
 ## 1.4.28 — 2026-12-31
 - Improved: Restarts no longer cut work off. When Kiki restarts for an update, a rename, a move or a restored backup, every chat pauses at its current step first and then continues in the same chat. Outside agents such as Claude Code get up to 5 minutes to finish their turn.
 - Improved: Work that keeps getting interrupted is now resumed as long as it makes progress. Kiki only stops to ask you after two interruptions in a row with no progress.
