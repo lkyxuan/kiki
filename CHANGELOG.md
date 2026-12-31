@@ -6,6 +6,13 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.31 — 2026-12-31
+- Fixed: clicking “All conversations” in the sidebar could do nothing if the sidebar refreshed at that moment.
+- Fixed: a name you give in your own language is kept as you wrote it instead of being turned into English.
+- Added: ask Kiki to rename a coordinator and it puts up a card; tap Yes and the new name is in place right away.
+- Improved: when Kiki picks the name of a new coordinator, the name is now in your interface language.
+- Improved: coordinator names can now be up to 48 characters long, in any language.
+
 ## 1.4.30 — 2026-12-31
 - Improved: Renaming a coordinator now takes effect at once, with no restart, even while it is working. Its folder is renamed the next time Kiki restarts for another reason.
 
