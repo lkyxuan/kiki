@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.32 — 2026-12-31
+- Added: coordinator names can contain spaces, such as "Travel Assistant". Rename one in its settings, or ask Kiki to do it.
+
 ## 1.4.31 — 2026-12-31
 - Fixed: clicking “All conversations” in the sidebar could do nothing if the sidebar refreshed at that moment.
 - Fixed: a name you give in your own language is kept as you wrote it instead of being turned into English.
