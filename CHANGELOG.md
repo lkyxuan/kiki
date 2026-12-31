@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.30 — 2026-12-31
+- Improved: Renaming a coordinator now takes effect at once, with no restart, even while it is working. Its folder is renamed the next time Kiki restarts for another reason.
+
 ## 1.4.29 — 2026-12-31
 - Fixed: chats that ask for a new coordinator, and roundtables, now get a short title that sums them up instead of the cut-off start of your message.
 
