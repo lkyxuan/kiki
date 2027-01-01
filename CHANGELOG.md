@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.38 — 2027-01-01
+- Added: Connect scoped official APIs for design, collaboration, calendars, email, analytics and deployments. Grant each orchestrator read or approved write access separately.
+
 ## 1.4.37 — 2027-01-01
 - Improved: Open the tool store from Connectors, see when Apple Calendar and Reminders share an installed component and keep their list permissions separate.
 - Added: Let selected orchestrators use official connectors in local external engines, with separate opt-in and write approvals.
