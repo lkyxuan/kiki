@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.39 — 2027-01-01
+- Fixed: members using Grok Build 2 can send a message again. Kiki still turns off Grok's own tools and uses Kiki's tools.
+
 ## 1.4.38 — 2027-01-01
 - Added: Connect scoped official APIs for design, collaboration, calendars, email, analytics and deployments. Grant each orchestrator read or approved write access separately.
 
