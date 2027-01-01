@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.44 — 2027-01-01
+- Added: Connect GitHub, choose a repository and link it to a coordinator. You can also choose a local folder.
+
 ## 1.4.43 — 2027-01-01
 - Added: Claude Code can now run through Anthropic's official Agent SDK instead of a terminal window. Choose it in Settings › Models, for one member, or for a single conversation; you can switch back to the command line at any time.
 - Changed: Claude Code in Kiki now uses either the account on this computer or a separate Kiki account that you sign in to with the official `claude auth login` command. Kiki stops if it cannot confirm a Claude subscription instead of using an API key.
