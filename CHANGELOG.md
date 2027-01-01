@@ -6,6 +6,11 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.37 — 2027-01-01
+- Improved: Open the tool store from Connectors, see when Apple Calendar and Reminders share an installed component and keep their list permissions separate.
+- Added: Let selected orchestrators use official connectors in local external engines, with separate opt-in and write approvals.
+- Added: Restrict external-engine queries to a Linear team, Sentry project, Supabase project, Neon branch or Vercel project.
+
 ## 1.4.36 — 2027-01-01
 - Added: Connect GitHub with your local GitHub CLI account or a personal access token, pick a project repository and let each coordinator read issues and checks or open pull requests and comment.
 
