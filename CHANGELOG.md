@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.48 — 2027-01-01
+- Improved: Expanded the GitHub connector to fetch and push feature branches, read and reply to inline PR review comments, inspect workflow runs, failed job logs, and releases, and merge ready PRs after passing checks and review gates, while preventing false-positive untrusted-recipient blocks on bound repository actions and monitoring inline PR review comments.
+
 ## 1.4.47 — 2027-01-01
 - Improved: Bound project folders automatically set the working directory and create isolated Git worktrees per task across engines without altering native-tool settings.
 
