@@ -6,6 +6,10 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.35 — 2027-01-01
+- Added: Link coordinators to a shared project so they start with its description, repository, local path and rules.
+- Fixed: Coordinators created by HR now receive only the MCP services chosen for them.
+
 ## 1.4.34 — 2026-12-31
 - Improved: Links in chat now show the website's own icon and title, like browser tabs. Subscription links and other long addresses are shown in full. Click a link to copy it, or hold ⌘ and click to open it.
 
