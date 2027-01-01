@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.46 — 2027-01-01
+- Added: Connect the Gemini Mac app from Connectors to draft plans, organize notes, edit copy, and write code with your signed-in account.
+
 ## 1.4.45 — 2027-01-01
 - Added: Open a GitHub pull request from chat to review its files and line changes alongside local changes.
 
