@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.50 — 2027-01-02
+- Improved: Find Computer control under This Mac in Connectors, or search for cua-driver. Its switch stays as you set it.
+
 ## 1.4.49 — 2027-01-02
 - Added: automatic light/strong model selection when starting a new conversation across built-in and CLI harnesses, keeping follow-up turns locked to the opening model.
 - Added: cross-engine and per-model subagent routing across all harnesses, with configurable simple-task and default subagent models in Settings › Models.
