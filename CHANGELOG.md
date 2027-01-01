@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.47 — 2027-01-01
+- Improved: Bound project folders automatically set the working directory and create isolated Git worktrees per task across engines without altering native-tool settings.
+
 ## 1.4.46 — 2027-01-01
 - Added: Connect the Gemini Mac app from Connectors to draft plans, organize notes, edit copy, and write code with your signed-in account.
 
