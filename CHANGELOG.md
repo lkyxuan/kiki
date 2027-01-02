@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.52 — 2027-01-02
+- Fixed: Uploaded images now appear as fixed-size thumbnails. Click to preview on the Kiki home page or view the full image alongside a chat.
+
 ## 1.4.51 — 2027-01-02
 - Improved: refreshed the interface across the shell, workspace views, settings, onboarding, splash, update screen, desk pet, and installer with the Quiet Atelier design system, calmer borders, unified typography and motion tokens, and clearer contrast.
 
