@@ -6,6 +6,9 @@ Every Kiki release, newest first. Kiki updates itself; you can also read this in
      (start with Added / Fixed / Improved / … ). No internal details, PR numbers or private names. PRs don't edit this file: each adds a note in changelog.d/,
      and on merge the release workflow bumps the version and assembles the notes into a new section here. -->
 
+## 1.4.53 — 2027-01-02
+- Fixed: New GitHub development tasks start from the latest code on the selected branch in a dedicated copy. Choose the branch in advanced project settings. Existing tasks and local projects stay unchanged.
+
 ## 1.4.52 — 2027-01-02
 - Fixed: Uploaded images now appear as fixed-size thumbnails. Click to preview on the Kiki home page or view the full image alongside a chat.
 
